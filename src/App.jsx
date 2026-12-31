@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Sidebar from './components/Sidebar';
 import KanbanColumn from './components/KanbanColumn';
+import SusPage from './components/sus/SusPage';
 import { icons } from './icons';
 import {
   STORAGE_KEY,
@@ -15,6 +16,7 @@ import {
 } from './data/studyData';
 import { exportProgressCsv, exportProgressJson } from './utils/exportProgress';
 import { accentClasses } from './utils/styles';
+import { sanitizarSus, susInicial } from './utils/susProgress';
 import { buildBacklogKanbanStatus, buildInitialKanbanStatus, buildKanbanOrderByColumn, parseProgressJsonImport } from './utils/importProgress';
 
 const VALID_KANBAN_COLUMNS = new Set(['backlog', 'inProgress', 'done']);
@@ -42,7 +44,7 @@ const {
 export default function App() {
   const importInputRef = useRef(null);
 
-  const [activeTab, setActiveTab] = useState('roadmap');
+  const [activeTab, setActiveTab] = useState('sus');
   const [showOnlyPending, setShowOnlyPending] = useState(false);
   const [search, setSearch] = useState('');
   const [routeTab, setRouteTab] = useState('minas');
@@ -61,6 +63,8 @@ export default function App() {
   const [importMessageType, setImportMessageType] = useState('success');
   const [checklistState, setChecklistState] = useState({});
   const [phaseNotes, setPhaseNotes] = useState({});
+  const [sus, setSus] = useState(susInicial);
+  const [isLoaded, setIsLoaded] = useState(false);
 
   const allCourses = useMemo(
     () =>
@@ -100,6 +104,7 @@ export default function App() {
   const courseById = useMemo(() => Object.fromEntries(allCourses.map((course) => [course.id, course])), [allCourses]);
 
   useEffect(() => {
+    setIsLoaded(true);
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) {
@@ -181,6 +186,7 @@ export default function App() {
       if (typeof parsed.scheduleView === 'string') setScheduleView(parsed.scheduleView);
       if (parsed.checklistState && typeof parsed.checklistState === 'object') setChecklistState(parsed.checklistState);
       if (parsed.phaseNotes && typeof parsed.phaseNotes === 'object') setPhaseNotes(parsed.phaseNotes);
+      setSus(sanitizarSus(parsed.sus));
     } catch {
       const fallbackStatus = buildBacklogKanbanStatus(studyPlan);
       setKanbanStatusById(fallbackStatus);
@@ -189,6 +195,8 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    // So grava depois de ler: senao o estado vazio inicial apaga o progresso salvo.
+    if (!isLoaded) return;
     localStorage.setItem(
       STORAGE_KEY,
       JSON.stringify({
@@ -203,9 +211,10 @@ export default function App() {
         scheduleView,
         checklistState,
         phaseNotes,
+        sus,
       })
     );
-  }, [activeTab, checklistState, completedIds, expandedPhases, isSidebarVisible, kanbanOrderByColumn, kanbanStatusById, phaseNotes, roadmapView, routeTab, scheduleView]);
+  }, [activeTab, checklistState, completedIds, expandedPhases, isLoaded, isSidebarVisible, kanbanOrderByColumn, kanbanStatusById, phaseNotes, roadmapView, routeTab, scheduleView, sus]);
 
   const totalCourses = allCourses.length;
   const totalHours = allCourses.reduce((sum, course) => sum + course.hours, 0);
@@ -279,7 +288,7 @@ export default function App() {
 
   const exportPayload = useMemo(
     () => ({
-      version: 6,
+      version: 7,
       exportedAt: new Date().toISOString(),
       progressPercent: progress,
       completedCourses: completedCount,
@@ -291,9 +300,10 @@ export default function App() {
       kanbanOrderByColumn,
       checklistState,
       phaseNotes,
+      sus,
       data: exportRows,
     }),
-    [checklistState, completedCount, completedHours, completedIds, exportRows, kanbanOrderByColumn, kanbanStatusById, phaseNotes, progress, totalCourses, totalHours]
+    [checklistState, completedCount, completedHours, completedIds, exportRows, kanbanOrderByColumn, kanbanStatusById, phaseNotes, progress, sus, totalCourses, totalHours]
   );
 
   const toggleCourse = (id) => {
@@ -344,6 +354,15 @@ export default function App() {
     }));
   };
 
+  const toggleSusItem = (id) => {
+    setSus((prev) => {
+      const feitos = { ...prev.feitos };
+      if (feitos[id]) delete feitos[id];
+      else feitos[id] = true;
+      return { ...prev, feitos };
+    });
+  };
+
   const togglePhase = (phaseId) => {
     setExpandedPhases((prev) => {
       const next = new Set(prev);
@@ -360,6 +379,7 @@ export default function App() {
     setKanbanOrderByColumn(buildKanbanOrderByColumn(studyPlan, fallbackStatus));
     setChecklistState({});
     setPhaseNotes({});
+    setSus(susInicial());
     setImportMessage('Progresso limpo com sucesso.');
     setImportMessageType('success');
   };
@@ -437,6 +457,7 @@ export default function App() {
       setKanbanOrderByColumn(imported.kanbanOrderByColumn ?? buildKanbanOrderByColumn(studyPlan, imported.kanbanStatusById));
       setChecklistState(imported.checklistState ?? {});
       setPhaseNotes(imported.phaseNotes ?? {});
+      if (imported.sus) setSus(imported.sus);
       setImportMessage(`Importacao concluida: ${imported.importedCourseCount} cursos marcados como concluidos.`);
       setImportMessageType('success');
     } catch (error) {
@@ -491,6 +512,15 @@ export default function App() {
         />
 
         <main className="flex-1 p-6 pt-16 md:p-10">
+          {activeTab === 'sus' && (
+            <SusPage
+              sus={sus}
+              onToggle={toggleSusItem}
+              onNota={(id, nota) => setSus((prev) => ({ ...prev, notas: { ...prev.notas, [id]: nota } }))}
+              onInicio={(inicio) => setSus((prev) => ({ ...prev, inicio }))}
+            />
+          )}
+
           {activeTab === 'roadmap' && (
             <div className="mx-auto max-w-7xl">
               <header className="mb-8">

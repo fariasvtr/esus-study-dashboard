@@ -1,3 +1,5 @@
+import { sanitizarSus } from './susProgress';
+
 const VALID_COLUMNS = new Set(['backlog', 'inProgress', 'done']);
 
 function normalizeColumn(value) {
@@ -226,6 +228,8 @@ export function parseProgressJsonImport(rawText, allCourses, studyPlan) {
     kanbanOrderByColumn,
     checklistState,
     phaseNotes,
+    // Arquivos antigos nao tem este campo: null preserva a trilha atual.
+    sus: parsed.sus ? sanitizarSus(parsed.sus) : null,
     importedCourseCount: completedIds.size,
   };
 }

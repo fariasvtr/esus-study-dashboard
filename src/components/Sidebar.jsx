@@ -59,7 +59,7 @@ export default function Sidebar({
       </div>
 
       <div className="mb-6 rounded-3xl border border-zinc-800 bg-zinc-950 p-5">
-        <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.2em] text-zinc-500">Progresso geral</p>
+        <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.2em] text-zinc-500">Cursos do Plano APS</p>
         <div className="mb-3 flex items-end justify-between gap-4">
           <div>
             <p className="text-3xl font-extrabold text-white">{progress}%</p>

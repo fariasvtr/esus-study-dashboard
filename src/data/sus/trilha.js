@@ -1,0 +1,578 @@
+// Trilha de estudo do SUS, do zero ao diagnóstico municipal.
+// Carga: 6 h por semana. `npm run check:sus` valida horas, ids e links.
+
+export const HORAS_POR_SEMANA = 6;
+
+const L = {
+  paim: 'https://www.livrosinterativoseditora.fiocruz.br/sus',
+  conassGestao: 'https://www.conass.org.br/biblioteca/pdf/A-GESTAO-DO-SUS.pdf',
+  conassDireito: 'https://www.conass.org.br/biblioteca/pdf/DIREITO-A-SAUDE.pdf',
+  conassRegulacao: 'https://www.conass.org.br/bibliotecav3/pdfs/colecao2011/livro_10.pdf',
+  conassFarmacia: 'https://www.conass.org.br/bibliotecav3/pdfs/colecao2011/livro_7.pdf',
+  manualGestor: 'https://www.conasems.org.br/wp-content/uploads/2021/02/manual_do_gestor_2021_F02-1.pdf',
+  giovanella: 'https://books.scielo.org/id/c5nm2',
+  enapSaude: 'https://www.escolavirtual.gov.br/curso/503',
+  enapOrcamento: 'https://www.escolavirtual.gov.br/curso/115/justrabalho',
+  enapRegulacao: 'https://www.escolavirtual.gov.br/curso/894',
+  fiocruzSus: 'https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/introducaosus',
+  fiocruzEconomia: 'https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/economiadasaude',
+  serGestor: 'https://mais.conasems.org.br/novidades/401_aprimore-sua-gestao-com-o-ser-gestor-sus-2025',
+  cf: 'https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html',
+  l8080: 'https://www.planalto.gov.br/ccivil_03/leis/l8080.htm',
+  l8142: 'https://www.planalto.gov.br/ccivil_03/leis/l8142.htm',
+  d7508: 'https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm',
+  lc141: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm',
+  pnab: 'https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html',
+  p3493: 'https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html',
+  p7799: 'https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356',
+  p10994: 'https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819',
+  p9262: 'https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477',
+  p6656: 'https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-6.656-de-7-de-marco-de-2025-616482574',
+  notaAps:
+    'https://conasems-ava-prod.s3.sa-east-1.amazonaws.com/institucional/orientacoes/nota-tecnica-conjunta-saps-conasems-conass-novo-financiamento-aps-versao-final-saps-03072024-1720464797.pdf',
+  fns: 'https://portalfns.saude.gov.br/consultas/',
+  siops: 'https://www.gov.br/saude/pt-br/acesso-a-informacao/siops/siops',
+  digisus: 'https://digisusgmp.saude.gov.br/',
+  tabnet: 'https://datasus.saude.gov.br/informacoes-de-saude-tabnet',
+  cnes: 'https://cnes.datasus.gov.br/',
+  sigtap: 'http://sigtap.datasus.gov.br/',
+  treino: 'https://sisaps.saude.gov.br/sistemas/esusaps/docs/manual/APOIO/Treinamento/',
+  manualEsus: 'https://sisaps.saude.gov.br/sistemas/esusaps/docs/manual/',
+  educaEsus: 'https://educaesusaps.medicina.ufmg.br/cursos/?id=4',
+  notasSiaps: 'https://sisaps.saude.gov.br/sistemas/siaps/docs/manual/notas-metodologicas/',
+  tcuConselheiros: 'https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial',
+};
+
+const ler = (id, titulo, trecho, min, url, tipo = 'Livro') => ({ id, titulo, trecho, min, url, tipo });
+const extra = (titulo, trecho, url) => ({ titulo, trecho, url });
+
+export const fases = [
+  {
+    id: 'volta',
+    titulo: 'Parte 1: a volta completa',
+    descricao:
+      'Em 8 semanas você passa por tudo uma vez, sem aprofundar: história, papéis, planejamento, fila, dinheiro e Ministério Público. No fim, consegue explicar o SUS inteiro.',
+  },
+  {
+    id: 'fundo',
+    titulo: 'Parte 2: aprofundamento',
+    descricao:
+      'Em 44 semanas você volta a cada assunto com a norma, o sistema e um produto prático. Termina com o diagnóstico completo de um município real.',
+  },
+];
+
+export const etapas = [
+  {
+    id: 'e1',
+    fase: 'volta',
+    semanas: 1,
+    titulo: 'De onde veio o SUS',
+    pergunta: 'Como era a saúde antes de 1988 e que problema o SUS veio resolver?',
+    porque:
+      'Quase toda regra do SUS responde a um problema antigo: hospital só para quem tinha carteira assinada, dinheiro concentrado em Brasília, ninguém responsável pelo território. Sabendo disso, as leis deixam de parecer arbitrárias.',
+    leituras: [
+      ler('e1-paim', 'O que é o SUS (Jairnilson Paim, Fiocruz)', 'Capítulo 1 (A questão saúde e o SUS) e capítulo 2 (O que tínhamos antes do SUS?)', 100, L.paim),
+      ler('e1-linha', 'Linha do tempo do SUS', 'Aba "Linha do tempo" deste painel, de 1923 a 1990', 20, 'painel:linha', 'Painel'),
+      ler('e1-cf', 'Constituição Federal', 'Artigos 196 a 200. Leia devagar, são cinco artigos', 30, L.cf, 'Lei'),
+      ler('e1-enap', 'Políticas Públicas de Saúde (ENAP, 10 h)', 'Primeiras 2 horas do curso', 120, L.enapSaude, 'Curso'),
+    ],
+    exercicio: {
+      titulo: 'Antes e depois',
+      min: 60,
+      passos: [
+        'Pegue três pessoas: um operário com carteira em 1975, uma trabalhadora rural em 1975 e a mesma trabalhadora hoje.',
+        'Escreva como cada uma conseguiria uma consulta e uma cirurgia.',
+        'Aponte qual artigo da Constituição mudou a situação da terceira.',
+      ],
+      entrega: 'Uma página com os três casos.',
+    },
+    autoteste: [
+      { p: 'Quem tinha direito à assistência médica do INAMPS?', r: 'Basicamente os trabalhadores com vínculo formal e contribuição previdenciária, e seus dependentes. Os demais dependiam de caridade, de serviços públicos limitados ou pagavam.' },
+      { p: 'O que o artigo 196 garante?', r: 'Que a saúde é direito de todos e dever do Estado, garantido por políticas sociais e econômicas, com acesso universal e igualitário.' },
+      { p: 'Quais são as três diretrizes do artigo 198?', r: 'Descentralização com direção única em cada esfera, atendimento integral com prioridade para a prevenção, e participação da comunidade.' },
+    ],
+    concluido: 'Você explica em dois minutos por que o SUS foi criado, sem citar número de lei.',
+    extras: [extra('Introdução ao SUS (Fiocruz, 60 h)', 'Aprofunda esta etapa e dá certificado', L.fiocruzSus), extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulos 10 e 11: a história de 1822 a 1990', L.giovanella)],
+  },
+  {
+    id: 'e2',
+    fase: 'volta',
+    semanas: 2,
+    titulo: 'Quem faz o quê',
+    pergunta: 'O que é responsabilidade do município, do estado e da União?',
+    porque:
+      'É a dúvida que mais trava quem trabalha com prefeitura. Pedir ao órgão errado custa meses. Aqui você aprende a descobrir quem decide, quem paga, quem executa e quem fiscaliza.',
+    leituras: [
+      ler('e2-enap', 'Políticas Públicas de Saúde (ENAP, 10 h)', 'As 8 horas restantes, até o certificado', 480, L.enapSaude, 'Curso'),
+      ler('e2-8080', 'Lei 8.080/1990', 'Artigos 7º a 9º (princípios e direção) e 16 a 19 (competências de cada esfera)', 50, L.l8080, 'Lei'),
+      ler('e2-8142', 'Lei 8.142/1990', 'Inteira, são sete artigos. Atenção ao artigo 4º: o que o município precisa ter para receber', 20, L.l8142, 'Lei'),
+      ler('e2-conass', 'A Gestão do SUS (Conass, 2015)', 'Capítulo 1, páginas 16 a 22 (legislação), e seção 2.5, páginas 79 a 84 (o que cabe a cada gestor)', 40, L.conassGestao),
+    ],
+    exercicio: {
+      titulo: 'A mesa do secretário',
+      min: 70,
+      passos: [
+        'Para cada situação, escreva quem você procuraria e qual documento abriria: unidade sem médico; fila de cardiologia de dois anos; repasse federal que diminuiu; equipe que não aparece nos indicadores federais.',
+        'Faça o mesmo para: vereador que pede a lista nominal de pacientes; contratação de laboratório; conselho que questiona uma despesa; prefeito que quer construir uma UBS.',
+        'Marque onde você chutou. Volte a essas linhas no fim da Parte 1.',
+      ],
+      entrega: 'Tabela de responsabilidades: situação, quem decide, quem paga, quem fiscaliza, documento.',
+    },
+    autoteste: [
+      { p: 'Quem dirige o SUS no município?', r: 'A secretaria municipal de saúde ou órgão equivalente (Lei 8.080, artigo 9º).' },
+      { p: 'Para que servem CIT, CIB e CIR?', r: 'São mesas de pactuação entre gestores. CIT: União, estados e municípios. CIB: o estado e seus municípios. CIR: os municípios de uma região com o estado.' },
+      { p: 'Qual a diferença entre a CIB e o Conselho de Saúde?', r: 'A CIB reúne gestores para pactuar. O conselho reúne usuários, trabalhadores, prestadores e governo para deliberar e fiscalizar.' },
+    ],
+    concluido: 'Você preenche a tabela inteira e consegue justificar cada linha com um artigo ou uma instância.',
+    extras: [extra('Manual do(a) Gestor(a) Municipal do SUS (Conasems, 2021)', 'Parte I, como leitura de apoio durante toda a trilha', L.manualGestor)],
+  },
+  {
+    id: 'e3',
+    fase: 'volta',
+    semanas: 1,
+    titulo: 'O que o município promete e entrega',
+    pergunta: 'Onde está escrito o que a prefeitura vai fazer na saúde, e quem confere?',
+    porque:
+      'Plano, programação e relatório são a memória oficial da gestão. É por eles que o conselho, o Tribunal de Contas e o Ministério Público começam a cobrar.',
+    leituras: [
+      ler('e3-conass', 'A Gestão do SUS (Conass, 2015)', 'Seção 2.2.1, a partir da página 37: instrumentos de planejamento. Pare quando começar a 2.2.2', 50, L.conassGestao),
+      ler('e3-lc141', 'Lei Complementar 141/2012', 'Artigos 30, 31 e 36: planejamento, transparência e relatórios', 20, L.lc141, 'Lei'),
+      ler('e3-rag', 'Documentos de um município real', 'Plano de Saúde e último Relatório de Gestão. Procure no site da prefeitura ou no DigiSUS', 120, L.digisus, 'Prática'),
+      ler('e3-ano', 'O ano do gestor', 'Aba "Linha do tempo", parte "O ano do gestor"', 20, 'painel:linha', 'Painel'),
+    ],
+    exercicio: {
+      titulo: 'Prometido e realizado',
+      min: 120,
+      passos: [
+        'Escolha o município que vai acompanhar durante toda a trilha.',
+        'Separe três metas do Plano de Saúde e encontre o resultado delas no relatório.',
+        'Para cada uma, anote a explicação dada e a que ficou faltando.',
+      ],
+      entrega: 'Tabela com meta, previsto, realizado e explicação.',
+    },
+    autoteste: [
+      { p: 'Qual a diferença entre Plano de Saúde e PAS?', r: 'O Plano vale quatro anos e dá a direção. A Programação Anual de Saúde detalha metas, ações e recursos de um ano.' },
+      { p: 'O que é o RDQA?', r: 'O relatório do quadrimestre anterior, apresentado em audiência pública na Câmara até o fim de fevereiro, maio e setembro.' },
+      { p: 'Até quando o Relatório de Gestão vai ao conselho?', r: 'Até 30 de março do ano seguinte.' },
+    ],
+    concluido: 'Você tem um município escolhido e três metas dele conferidas.',
+    extras: [],
+  },
+  {
+    id: 'e4',
+    fase: 'volta',
+    semanas: 1,
+    titulo: 'O caminho do paciente e a fila',
+    pergunta: 'O que acontece entre a consulta na UBS e a vaga no especialista?',
+    porque:
+      'A fila não é uma lista única por ordem de chegada. Ela depende de risco, protocolo, oferta contratada e pacto entre municípios. É aqui que tecnologia e gestão mais se encontram.',
+    leituras: [
+      ler('e4-7508', 'Decreto 7.508/2011', 'Artigos 2º a 13: regiões de saúde, portas de entrada e ordem de acesso', 40, L.d7508, 'Lei'),
+      ler('e4-fila', 'Regulação e listas de espera', 'Aba "Consulta", tema D, do início até "Diagnóstico da fila"', 60, 'painel:consulta:D', 'Painel'),
+      ler('e4-9262', 'Portaria GM/MS 9.262/2025', 'Artigos 36 a 40: gestão, transparência e publicidade das listas', 40, L.p9262, 'Portaria'),
+    ],
+    exercicio: {
+      titulo: 'Siga um pedido',
+      min: 150,
+      passos: [
+        'Invente um paciente com dor no peito, sem urgência, que precisa de cardiologista.',
+        'Desenhe o caminho: UBS, solicitação, regulação, prioridade, agendamento, consulta e retorno para a UBS.',
+        'Em cada etapa, anote quem decide, qual sistema registra e o que pode travar.',
+        'Faça a conta: fila de 300, entram 80, 60 são atendidos e 5 pedidos são cancelados com motivo válido. Quantos restam?',
+      ],
+      entrega: 'Fluxograma da fila com decisor, sistema e risco em cada etapa.',
+    },
+    autoteste: [
+      { p: 'Um caso novo pode passar na frente?', r: 'Sim, por risco ou vulnerabilidade, conforme protocolo e com justificativa registrada.' },
+      { p: 'No exercício, quantos pedidos restam?', r: '315: 300 + 80 − 60 − 5. Quem faltou e continua aguardando não sai da conta.' },
+      { p: 'Por que comprar mais consultas nem sempre reduz a fila?', r: 'Porque a fila também cresce com pedido duplicado, encaminhamento sem critério, falta do paciente, cadastro errado e exame que não retorna.' },
+    ],
+    concluido: 'Você aponta no seu desenho três pontos onde a fila trava e quem resolveria cada um.',
+    extras: [],
+  },
+  {
+    id: 'e5',
+    fase: 'volta',
+    semanas: 2,
+    titulo: 'O caminho do dinheiro',
+    pergunta: 'De onde vem o dinheiro, por que chega aquele valor e no que pode ser gasto?',
+    porque:
+      'Quem entende o repasse entende as decisões do secretário. E um cadastro errado no sistema vira dinheiro a menos, o que explica boa parte da pressão sobre quem implanta software.',
+    leituras: [
+      ler('e5-cf198', 'Constituição Federal', 'Artigo 198, parágrafos 1º a 3º: quem é obrigado a aplicar quanto', 20, L.cf, 'Lei'),
+      ler('e5-lc141', 'Lei Complementar 141/2012', 'Artigos 2º a 7º: o que conta e o que não conta como gasto em saúde, e os mínimos', 50, L.lc141, 'Lei'),
+      ler('e5-conass', 'A Gestão do SUS (Conass, 2015)', 'Capítulo 3, páginas 86 a 119. É de 2015: os valores e blocos mudaram, fique com a lógica', 120, L.conassGestao),
+      ler('e5-dinheiro', 'Dinheiro, produção e repasses', 'Aba "Consulta", tema B, até "Média e alta complexidade"', 90, 'painel:consulta:B', 'Painel'),
+    ],
+    exercicio: {
+      titulo: 'Quanto chegou no seu município',
+      min: 360,
+      passos: [
+        'No site do Fundo Nacional de Saúde, consulte os repasses do seu município no último ano fechado.',
+        'Separe por bloco (manutenção e estruturação) e por grupo (atenção primária, especializada, farmácia, vigilância e gestão).',
+        'Descubra quantas equipes de Saúde da Família o município tem e estime o valor mensal: equidade + vínculo + qualidade.',
+        'Compare a estimativa com o que foi pago e liste as hipóteses para a diferença.',
+      ],
+      entrega: 'Planilha com repasse por grupo e uma estimativa explicada da Atenção Primária.',
+    },
+    autoteste: [
+      { p: 'Quanto cada ente deve aplicar em saúde?', r: 'Municípios: no mínimo 15% da receita de impostos e transferências. Estados: 12%. União: 15% da receita corrente líquida. O Distrito Federal soma as regras de estado e município conforme a origem da receita.' },
+      { p: 'Repasse para manutenção pode comprar um aparelho de raio X?', r: 'Em regra, não. Equipamento permanente é investimento e pertence ao bloco de estruturação.' },
+      { p: 'Uma eSF em município de estrato 2, com vínculo e qualidade "bom", recebe quanto por mês?', r: 'R$ 28.000 nesses três componentes: 16.000 + 6.000 + 6.000.' },
+      { p: 'O dinheiro federal conta para os 15% do município?', r: 'Não. O mínimo municipal se cumpre com recursos próprios. O repasse federal é contado à parte.' },
+    ],
+    concluido: 'Você explica de onde veio cada grupo de repasse do seu município e por que a sua conta não bateu exatamente.',
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulo 13: financiamento e alocação de recursos', L.giovanella), extra('Consulta de repasses do Fundo Nacional de Saúde', 'Ferramenta do exercício', L.fns), extra('SIOPS', 'Receitas e gastos em saúde declarados pelo município', L.siops)],
+  },
+  {
+    id: 'e6',
+    fase: 'volta',
+    semanas: 1,
+    titulo: 'Quando o Ministério Público cobra',
+    pergunta: 'O que o promotor pode pedir, em que ordem, e como o município responde?',
+    porque:
+      'Você junta tudo: a fila, o dinheiro e o plano viram evidência. Responder bem depende mais de dado organizado do que de texto jurídico.',
+    leituras: [
+      ler('e6-mp', 'Ministério Público, controle e Justiça', 'Aba "Consulta", tema E, do início até "Responsabilidade pessoal"', 60, 'painel:consulta:E', 'Painel'),
+      ler('e6-7347', 'Lei 7.347/1985 (ação civil pública)', 'Artigos 5º, parágrafo 6º (TAC), 8º (requisição e inquérito civil) e 10', 20, 'https://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm', 'Lei'),
+    ],
+    exercicio: {
+      titulo: 'Responda ao ofício e apresente o SUS',
+      min: 220,
+      passos: [
+        'Situação: o promotor pede, em 10 dias úteis, o tamanho da fila de cardiologia, o tempo de espera e as providências.',
+        'Escreva a resposta: números com data da extração, critério de prioridade, oferta contratada, causa provável, plano com responsável e prazo.',
+        'Separe os dados pessoais em anexo restrito.',
+        'Feche a Parte 1: explique o SUS inteiro em 10 minutos para alguém, sem ler. Anote onde travou.',
+      ],
+      entrega: 'Ofício simulado e a lista dos seus pontos fracos.',
+    },
+    autoteste: [
+      { p: 'Recomendação e TAC são a mesma coisa?', r: 'Não. A recomendação orienta e adverte. O Termo de Ajustamento de Conduta é um acordo que pode ser executado na Justiça.' },
+      { p: 'O prefeito responde automaticamente por uma fila longa?', r: 'Não. A responsabilidade pessoal exige analisar conduta e, na improbidade, dolo. A obrigação de corrigir o serviço continua.' },
+      { p: 'O que não pode faltar em dado de fila enviado ao MP?', r: 'Data e critério da extração, sistema de origem, unidade de contagem (pessoas ou pedidos) e proteção dos dados pessoais.' },
+    ],
+    concluido: 'Você explicou o SUS em 10 minutos e sabe quais etapas da Parte 2 merecem mais atenção.',
+    extras: [],
+  },
+  {
+    id: 'e7',
+    fase: 'fundo',
+    semanas: 5,
+    titulo: 'Atenção Primária e o e-SUS APS por dentro',
+    pergunta: 'Como uma UBS funciona e como cada atendimento vira registro?',
+    porque: 'É a base do seu trabalho como consultor. Você instala um ambiente de treinamento e reproduz a rotina de uma unidade com pacientes fictícios.',
+    leituras: [
+      ler('e7-pnab', 'Política Nacional de Atenção Básica (Portaria 2.436/2017)', 'Anexo inteiro: tipos de equipe, atribuições, território. Hoje está na Portaria de Consolidação 2, anexo XXII', 240, L.pnab, 'Portaria'),
+      ler('e7-treino', 'Manual do e-SUS APS: instalação de treinamento', 'Instale a versão de treinamento. Ela não envia dados ao Ministério e apaga os registros periodicamente', 240, L.treino, 'Prática'),
+      ler('e7-manual', 'Manual do e-SUS APS', 'Cidadão, agenda, lista de atendimentos, prontuário e relatórios', 300, L.manualEsus, 'Manual'),
+      ler('e7-educa', 'Educa e-SUS APS: Pessoas na Gestão de Saúde', 'Módulos de perfis, lotação, agenda e relatórios (cerca de 8 das 80 horas)', 480, L.educaEsus, 'Curso'),
+    ],
+    exercicio: {
+      titulo: 'Uma semana na UBS fictícia',
+      min: 450,
+      passos: [
+        'Cadastre dez cidadãos fictícios, dois profissionais e uma equipe.',
+        'Registre acolhimento, consulta, vacina, visita e encaminhamento.',
+        'Provoque erros: cadastro duplicado, profissional sem vínculo, atendimento na equipe errada.',
+        'Emita os relatórios e documente como cada erro aparece.',
+      ],
+      entrega: 'Roteiro de implantação e de treinamento por perfil, com os erros mais prováveis.',
+    },
+    autoteste: [
+      { p: 'Qual a diferença entre eSF e eAP?', r: 'A eSF tem composição com agente comunitário e carga de 40 horas. A eAP tem composição mais enxuta e carga de 20 ou 30 horas, com valores menores.' },
+      { p: 'O que são CNES e INE?', r: 'CNES identifica o estabelecimento. INE identifica a equipe. Se um deles está errado, a produção pode não ser reconhecida.' },
+      { p: 'O ambiente de treinamento envia produção?', r: 'Não. Ele serve para simulação e seus documentos saem marcados como inválidos.' },
+    ],
+    concluido: 'Você treina uma recepcionista e um enfermeiro no sistema sem consultar o manual.',
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulo 16: Atenção Primária à Saúde', L.giovanella)],
+  },
+  {
+    id: 'e8',
+    fase: 'fundo',
+    semanas: 4,
+    titulo: 'Indicadores e qualidade do dado',
+    pergunta: 'Por que uma equipe que trabalha bem pode aparecer mal no indicador?',
+    porque: 'O componente de qualidade paga pelo resultado registrado. Saber achar o registro que não contou é uma habilidade rara e muito procurada.',
+    leituras: [
+      ler('e8-notas', 'Notas metodológicas do Siaps', 'Indicadores C1 a C7: numerador, denominador, janela de tempo e exclusões', 300, L.notasSiaps, 'Manual'),
+      ler('e8-cnes', 'CNES', 'Consulte unidades, equipes e profissionais do seu município', 90, L.cnes, 'Sistema'),
+      ler('e8-tabnet', 'TabNet', 'Internações por local de residência e por local de atendimento', 180, L.tabnet, 'Sistema'),
+      ler('e8-lgpd', 'Lei 13.709/2018 (LGPD)', 'Artigos 5º, 6º, 11, 23, 26 e 46: dado de saúde é dado sensível', 60, 'https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm', 'Lei'),
+    ],
+    exercicio: {
+      titulo: 'Calculadora de indicadores',
+      min: 690,
+      passos: [
+        'Escolha dois indicadores e transforme a nota metodológica em regras escritas.',
+        'Crie pacientes fictícios: um que conta, um duplicado, um fora do prazo e um sem vínculo.',
+        'Programe ou monte em planilha o cálculo e confira caso a caso.',
+        'Escreva a lista de pendências que você mandaria para a equipe.',
+      ],
+      entrega: 'Calculadora com casos de teste e relatório de pendências.',
+    },
+    autoteste: [
+      { p: 'O que medem os indicadores C1 a C7?', r: 'Mais acesso, desenvolvimento infantil, gestação e puerpério, diabetes, hipertensão, pessoa idosa e prevenção do câncer na mulher.' },
+      { p: 'Por que os números do TabNet mudam conforme o filtro de residência ou atendimento?', r: 'Porque pessoas se tratam fora da cidade onde moram. Um mostra a necessidade da população, o outro a produção do serviço.' },
+      { p: 'O que conferir primeiro quando uma equipe some do indicador?', r: 'Cadastro no CNES, INE, vínculo dos profissionais, envio da produção e prazo da competência.' },
+    ],
+    concluido: 'Você explica a uma equipe, com casos, por que um registro não entrou no indicador.',
+    extras: [],
+  },
+  {
+    id: 'e9',
+    fase: 'fundo',
+    semanas: 6,
+    titulo: 'Orçamento público',
+    pergunta: 'Por que ter dinheiro na conta não significa poder gastar?',
+    porque: 'Financiamento do SUS só faz sentido depois de entender PPA, LDO, LOA, empenho, liquidação e pagamento. É o idioma da prefeitura.',
+    leituras: [
+      ler('e9-enap', 'Básico em Orçamento Público (ENAP, 30 h)', 'Curso completo, 5 h por semana', 1800, L.enapOrcamento, 'Curso'),
+      ler('e9-4320', 'Lei 4.320/1964', 'Artigos 58 a 65: empenho, liquidação e pagamento', 30, 'https://www.planalto.gov.br/ccivil_03/leis/l4320.htm', 'Lei'),
+    ],
+    exercicio: {
+      titulo: 'A saúde dentro do orçamento',
+      min: 240,
+      passos: [
+        'Abra a LOA do seu município e localize o Fundo Municipal de Saúde.',
+        'Compare o orçado, o empenhado, o liquidado e o pago.',
+        'No SIOPS, confira o percentual próprio aplicado em saúde.',
+      ],
+      entrega: 'Planilha de execução com um parágrafo explicando a maior diferença.',
+    },
+    autoteste: [
+      { p: 'Qual a ordem da despesa pública?', r: 'Empenho reserva, liquidação confirma que foi entregue, pagamento transfere o dinheiro.' },
+      { p: 'PPA, LDO e LOA fazem o quê?', r: 'O PPA dá a direção de quatro anos, a LDO define prioridades e regras do ano seguinte, a LOA autoriza receitas e despesas.' },
+      { p: 'O que são restos a pagar?', r: 'Despesas empenhadas e não pagas até 31 de dezembro.' },
+    ],
+    concluido: 'Você lê a execução da saúde do seu município e aponta o que ficou parado e em qual etapa.',
+    extras: [],
+  },
+  {
+    id: 'e10',
+    fase: 'fundo',
+    semanas: 5,
+    titulo: 'Financiamento do SUS em detalhe',
+    pergunta: 'Consigo prever quanto o município vai receber e provar por quê?',
+    porque: 'Aqui você se diferencia: lê a portaria, calcula, compara com o pago e encontra a causa da diferença.',
+    leituras: [
+      ler('e10-nota', 'Nota técnica conjunta sobre o novo financiamento da APS', 'Inteira. É a explicação mais didática da Portaria 3.493', 120, L.notaAps, 'Manual'),
+      ler('e10-3493', 'Portaria GM/MS 3.493/2024', 'Artigos 9º a 12-R e anexos de valores', 150, L.p3493, 'Portaria'),
+      ler('e10-7799', 'Portarias GM/MS 7.799/2025 e 10.994/2026', 'O que mudou nos nomes, nas suspensões e no calendário até 2027', 120, L.p10994, 'Portaria'),
+      ler('e10-lc141', 'Lei Complementar 141/2012', 'Leitura completa', 150, L.lc141, 'Lei'),
+      ler('e10-emendas', 'Emendas e cofinanciamento de Minas', 'Aba "Consulta", tema B, seções de emendas, contas e Minas Gerais', 120, 'painel:consulta:B', 'Painel'),
+    ],
+    exercicio: {
+      titulo: 'Calculadora de repasses',
+      min: 1000,
+      passos: [
+        'Programe ou monte a calculadora: tipo de equipe, estrato, classificação e quadrimestre.',
+        'Simule a mudança de 2027: nove equipes, estrato 2, nota "suficiente". Compare com 2026.',
+        'Aplique ao seu município e concilie com o que o FNS pagou, mês a mês.',
+        'Liste as diferenças: suspensão, equipe não homologada, competência ou programa separado.',
+      ],
+      entrega: 'Calculadora por quadrimestre e relatório de conciliação de um semestre.',
+    },
+    autoteste: [
+      { p: 'O que muda em 2027 para uma equipe "suficiente"?', r: 'Em 2026 ela recebe na transição o valor de "bom" (R$ 6.000 por componente). Na regra plena, prevista para o 1º quadrimestre de 2027, passa ao valor de "suficiente" (R$ 4.000).' },
+      { p: 'No exercício, qual a perda mensal das nove equipes?', r: 'R$ 36.000: de R$ 252.000 para R$ 216.000, contando equidade, vínculo e qualidade.' },
+      { p: 'Emenda individual pode pagar folha?', r: 'Não. Para emendas de bancada e de comissão há hipóteses restritas. Confira a portaria do ano.' },
+    ],
+    concluido: 'Outra pessoa refaz a sua conta com os mesmos filtros e chega ao mesmo número.',
+    extras: [extra('Economia Política de Saúde para Todos (Fiocruz, 45 h)', 'Curso para quem quiser a visão econômica', L.fiocruzEconomia), extra('Portaria GM/MS 7.799/2025', 'Texto no Diário Oficial', L.p7799)],
+  },
+  {
+    id: 'e11',
+    fase: 'fundo',
+    semanas: 4,
+    titulo: 'Regulação e filas na prática',
+    pergunta: 'Como se administra uma fila com justiça e transparência?',
+    porque: 'A política nacional de regulação foi refeita no fim de 2025 e exige transparência da lista. Municípios vão precisar de quem entenda da regra e do sistema.',
+    leituras: [
+      ler('e11-conass', 'Regulação em Saúde (Conass, volume 10)', 'Capítulos 1 a 5: conceitos, complexo regulador, contratos, controle e programação entre municípios. É de 2011, a regra atual vem na próxima leitura', 300, L.conassRegulacao),
+      ler('e11-9262', 'Portaria GM/MS 9.262/2025', 'Inteira. É a regra atual e prevalece sobre o livro', 180, L.p9262, 'Portaria'),
+      ler('e11-6656', 'Portaria GM/MS 6.656/2025', 'Envio obrigatório dos dados de regulação', 60, L.p6656, 'Portaria'),
+      ler('e11-pate', 'Lei 15.233/2025 (Agora Tem Especialistas)', 'Artigos 1º a 5º. O resumo está na aba "Consulta", tema D', 60, 'https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15233.htm', 'Lei'),
+    ],
+    exercicio: {
+      titulo: 'Painel da fila',
+      min: 660,
+      passos: [
+        'Gere uma fila fictícia de 300 pedidos com data, especialidade, prioridade e situação.',
+        'Monte um painel: total, entradas, saídas, tempo mediano por prioridade e faltas.',
+        'Encontre duplicados e pedidos parados sem justificativa.',
+        'Desenhe a versão pública, sem dados que identifiquem o paciente.',
+      ],
+      entrega: 'Painel gerencial e proposta de página pública da fila.',
+    },
+    autoteste: [
+      { p: 'Quais são as três dimensões da regulação?', r: 'Regulação de sistemas de saúde, regulação da atenção à saúde e regulação do acesso.' },
+      { p: 'O município é obrigado a trocar de sistema?', r: 'A orientação do Ministério admite sistema próprio ou contratado, desde que integrado à RNDS.' },
+      { p: 'Os 100 e 180 dias do CNJ são prazo legal?', r: 'Não. São parâmetro de interpretação do Enunciado 93 para demora excessiva. Confira a redação vigente após junho de 2026.' },
+    ],
+    concluido: 'Você defende, diante de um promotor ou de um paciente, por que alguém foi atendido antes de outro.',
+    extras: [extra('Regulação de Sistemas de Saúde do SUS (ENAP, 30 h)', 'Curso já presente no Plano APS', L.enapRegulacao)],
+  },
+  {
+    id: 'e12',
+    fase: 'fundo',
+    semanas: 4,
+    titulo: 'Especialidades, hospitais e faturamento',
+    pergunta: 'Como hospitais, clínicas e laboratórios recebem do SUS?',
+    porque: 'É a resposta para "como ganham dinheiro". Mostra a diferença entre produzir, faturar, ser aprovado e receber.',
+    leituras: [
+      ler('e12-sih', 'Manual técnico do Sistema de Informação Hospitalar', 'Conceitos de AIH, regras gerais e críticas. Use como consulta, há versões mais novas de partes do texto', 240, 'https://bvsms.saude.gov.br/bvs/publicacoes/manual_tecnico_sistema_informacao_hospitalar_sus.pdf', 'Manual'),
+      ler('e12-sia', 'Manual operacional do SIA', 'BPA, APAC, ficha de programação e críticas. Edição de 2010, fique com a lógica', 180, 'http://www1.saude.rs.gov.br/dados/1273242960988Manual_Operacional_SIA2010.pdf', 'Manual'),
+      ler('e12-sigtap', 'SIGTAP', 'Pesquise cinco procedimentos: valor, instrumento de registro, habilitação e CBO', 120, L.sigtap, 'Sistema'),
+      ler('e12-quem', 'Prestadores, fornecedores e fiscalização', 'Aba "Consulta", tema C', 90, 'painel:consulta:C', 'Painel'),
+    ],
+    exercicio: {
+      titulo: 'Analisador de procedimentos',
+      min: 660,
+      passos: [
+        'Escolha cinco procedimentos e registre valor, instrumento, exigências e habilitação.',
+        'Monte produção fictícia com erros: CBO incompatível, falta de habilitação e quantidade acima do limite.',
+        'Aponte o que seria rejeitado e quanto o prestador deixaria de receber.',
+        'Compare tabela SUS, incentivo e contrato para um mesmo hospital.',
+      ],
+      entrega: 'Planilha ou programa que aponta rejeições e o valor perdido.',
+    },
+    autoteste: [
+      { p: 'Para que servem BPA, APAC e AIH?', r: 'BPA registra produção ambulatorial comum. APAC autoriza e registra procedimentos ambulatoriais de maior custo ou controle. AIH registra internação.' },
+      { p: 'O teto MAC é o valor que o hospital recebe?', r: 'Não. É o limite federal para média e alta complexidade do ente gestor. O hospital recebe conforme contrato, metas e incentivos.' },
+      { p: 'CEBAS paga alguma coisa ao hospital?', r: 'Não paga. É certificação ligada à imunidade de contribuições sociais.' },
+    ],
+    concluido: 'Você explica as fontes de receita de um hospital filantrópico da sua região.',
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulos 17 e 18: ambulatório especializado e hospitais', L.giovanella)],
+  },
+  {
+    id: 'e13',
+    fase: 'fundo',
+    semanas: 3,
+    titulo: 'Farmácia e vigilância',
+    pergunta: 'Quem compra o remédio, quem controla a epidemia e com qual dinheiro?',
+    porque: 'São áreas com sistema, dinheiro e regra próprios, e aparecem em quase toda ação judicial e auditoria.',
+    leituras: [
+      ler('e13-conass', 'Assistência Farmacêutica no SUS (Conass, volume 7)', 'Capítulos 1 a 4, páginas 10 a 111: ciclo do medicamento e os três componentes. É de 2011, fique com a lógica', 300, L.conassFarmacia),
+      ler('e13-regras', 'Farmácia, vigilância e SAMU', 'Aba "Consulta", tema B, seção de mesmo nome', 60, 'painel:consulta:B', 'Painel'),
+      ler('e13-8080', 'Lei 8.080/1990', 'Artigos 19-M a 19-U: incorporação de tecnologia e Conitec', 45, L.l8080, 'Lei'),
+    ],
+    exercicio: {
+      titulo: 'Mapa de sistemas e obrigações',
+      min: 580,
+      passos: [
+        'Escolha três medicamentos: um da farmácia básica, um estratégico e um especializado.',
+        'Para cada um, descubra quem compra, quem distribui e quem paga.',
+        'Liste os sistemas de informação que a vigilância do município alimenta e o prazo de cada um.',
+      ],
+      entrega: 'Mapa de sistemas, responsáveis, prazos e fonte de recurso.',
+    },
+    autoteste: [
+      { p: 'Quais são os três componentes da assistência farmacêutica?', r: 'Básico, estratégico e especializado. A oncologia ganhou componente próprio em 2025.' },
+      { p: 'O que faz a Conitec?', r: 'Assessora o Ministério da Saúde na incorporação, exclusão ou alteração de medicamentos e tecnologias no SUS.' },
+      { p: 'Por que a Conitec aparece em processos judiciais?', r: 'Porque o STF exige analisar a decisão ou a demora da Conitec quando se pede remédio não incorporado.' },
+    ],
+    concluido: 'Diante de um pedido de remédio, você sabe para qual ente encaminhar e por quê.',
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulos 21 a 23: farmácia, vigilância epidemiológica e sanitária', L.giovanella)],
+  },
+  {
+    id: 'e14',
+    fase: 'fundo',
+    semanas: 4,
+    titulo: 'Contratos, auditoria e controle',
+    pergunta: 'Como se contrata certo e como se descobre que algo está errado?',
+    porque: 'Consultoria também é contrato público. Você precisa conhecer a regra para vender o serviço, fiscalizar e não assinar o que não deve.',
+    leituras: [
+      ler('e14-14133', 'Lei 14.133/2021 (licitações)', 'Artigos 6º, 18, 23, 72, 74, 75, 92, 117 e 140', 180, 'https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm', 'Lei'),
+      ler('e14-tcu', 'Orientações para conselheiros de saúde (TCU)', 'Procure a 3ª edição, de 2026, na página de publicações', 240, L.tcuConselheiros, 'Manual'),
+      ler('e14-os', 'Lei 9.637/1998 e Acórdão TCU 2.057/2016', 'Organizações sociais: contrato de gestão, metas e falhas encontradas', 120, 'https://www.planalto.gov.br/ccivil_03/leis/l9637.htm', 'Lei'),
+    ],
+    exercicio: {
+      titulo: 'Relatório de fiscalização',
+      min: 760,
+      passos: [
+        'No portal da transparência do seu município, escolha um contrato da saúde.',
+        'Confira: justificativa, pesquisa de preço, objeto, fiscal designado, medições e pagamentos.',
+        'Escreva cada achado com fato, regra, evidência, risco e correção.',
+        'Escreva o termo de aceite que você exigiria para um software de saúde.',
+      ],
+      entrega: 'Relatório de uma auditoria simulada, sem acusar pessoas.',
+    },
+    autoteste: [
+      { p: 'Contratar uma organização social tira a responsabilidade do gestor?', r: 'Não. O poder público continua respondendo por metas, fiscalização e resultado.' },
+      { p: 'Como se escreve um bom achado de auditoria?', r: 'Situação encontrada, critério violado, evidência, causa, efeito e recomendação.' },
+      { p: 'O que prova que um exame foi feito?', r: 'O conjunto: solicitação, execução, laudo e rastreio até a medição. Uma tela de sistema sozinha não basta.' },
+    ],
+    concluido: 'Você lê um contrato da saúde e aponta os três maiores riscos.',
+    extras: [],
+  },
+  {
+    id: 'e15',
+    fase: 'fundo',
+    semanas: 4,
+    titulo: 'Direito sanitário e Justiça',
+    pergunta: 'Quando o juiz manda entregar, quem paga, e como evitar chegar lá?',
+    porque: 'Fecha o ciclo que começou na etapa 6, agora com os prazos, os temas do STF e a prevenção.',
+    leituras: [
+      ler('e15-conass', 'Direito à Saúde (Conass)', 'Os três capítulos: direito sanitário, sistema de Justiça e judicialização. É de 2015, anterior aos Temas 6 e 1234', 300, L.conassDireito),
+      ler('e15-guia', 'Guia rápido dos Temas 6 e 1234 (CNJ)', 'Inteiro: remédio não incorporado, competência e custeio', 60, 'https://www.cnj.jus.br/wp-content/uploads/2025/11/guia-rapido-tema-6-e-1234-versao-reduzida.pdf', 'Manual'),
+      ler('e15-cnmp', 'Recomendações CNMP 48/2016 e 68/2018', 'O que o próprio MP orienta cobrar em gasto mínimo e Atenção Básica', 60, 'https://www.cnmp.mp.br/portal/images/Recomendacoes/Recomendao-68.pdf', 'Manual'),
+      ler('e15-174', 'Resolução CNMP 174/2017', 'Notícia de fato e procedimento administrativo: prazos', 60, 'https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf', 'Lei'),
+      ler('e15-8429', 'Lei 8.429/1992 (improbidade)', 'Artigos 1º e 9º a 12, já com a mudança de 2021', 60, 'https://www.planalto.gov.br/ccivil_03/leis/l8429.htm', 'Lei'),
+    ],
+    exercicio: {
+      titulo: 'Plano contra a judicialização',
+      min: 720,
+      passos: [
+        'Monte dois casos fictícios: remédio não incorporado e cirurgia com espera longa.',
+        'Para cada um, escreva quem é competente, quem paga e quais provas o município precisa ter.',
+        'Refaça o ofício da etapa 6 e compare as duas versões.',
+        'Proponha três mudanças de processo ou de sistema que evitariam a ação.',
+      ],
+      entrega: 'Dois casos resolvidos e um plano de prevenção.',
+    },
+    autoteste: [
+      { p: 'O que tratam as Súmulas Vinculantes 60 e 61?', r: 'A 60 manda seguir os acordos do Tema 1234. A 61 manda seguir as teses do Tema 6 para remédio registrado e não incorporado.' },
+      { p: 'O que diz o Tema 698 do STF?', r: 'Que o Judiciário pode intervir quando há ausência ou deficiência grave do serviço. Em regra, aponta a finalidade e pede um plano, em vez de ditar medidas pontuais.' },
+      { p: 'Qual o corte para a Justiça Federal em remédio não incorporado?', r: 'Custo anual do tratamento igual ou superior a 210 salários mínimos, na regra geral do Tema 1234.' },
+    ],
+    concluido: 'Seu segundo ofício é claramente melhor que o primeiro, e você sabe dizer por quê.',
+    extras: [],
+  },
+  {
+    id: 'e16',
+    fase: 'fundo',
+    semanas: 5,
+    titulo: 'Projeto final: diagnóstico municipal',
+    pergunta: 'Consigo entrar em um município, entender a situação e propor algo viável?',
+    porque: 'É a peça do seu portfólio. Junta tudo o que você produziu sobre o mesmo município durante o ano.',
+    leituras: [
+      ler('e16-manual', 'Manual do(a) Gestor(a) Municipal do SUS (Conasems, 2021)', 'Leia como revisão, com a tabela da etapa 2 ao lado', 360, L.manualGestor, 'Manual'),
+      ler('e16-atualizacoes', 'Atualizações do ano', 'Aba "Consulta", atualizações, e o Diário Oficial: o que mudou desde que você começou', 90, 'painel:consulta:atualizacoes', 'Painel'),
+    ],
+    exercicio: {
+      titulo: 'Diagnóstico completo',
+      min: 1290,
+      passos: [
+        'Reúna: metas, repasses, orçamento, equipes, indicadores, fila e contratos do seu município.',
+        'Escolha um problema. Mostre tamanho, causa, custo e quem decide.',
+        'Proponha uma intervenção com prazo, responsável, fonte de recurso e indicador de sucesso.',
+        'Apresente em 15 minutos como se estivesse diante do secretário e do conselho.',
+      ],
+      entrega: 'Relatório de até 15 páginas e uma apresentação.',
+    },
+    autoteste: [
+      { p: 'O que torna uma proposta viável no SUS?', r: 'Estar no plano e no orçamento, ter fonte de recurso permitida, competência definida, pactuação quando envolve outros entes e indicador para medir.' },
+      { p: 'Como mostrar que um número é confiável?', r: 'Informando fonte, data da extração, filtros e limitações, de modo que outra pessoa consiga repetir.' },
+    ],
+    concluido: 'Você tem um trabalho pronto para mostrar a um secretário de saúde.',
+    extras: [extra('Ser Gestor SUS (Conasems, 180 h)', 'Bom passo seguinte, com certificado. Confira se há turma aberta', L.serGestor)],
+  },
+];
+
+export const itemExercicio = (etapa) => `${etapa.id}-exercicio`;
+export const itemTeste = (etapa) => `${etapa.id}-teste`;
+export const itensDaEtapa = (etapa) => [...etapa.leituras.map((l) => l.id), itemExercicio(etapa), itemTeste(etapa)];
+export const TOTAL_SEMANAS = etapas.reduce((soma, etapa) => soma + etapa.semanas, 0);
+export const minutosTeste = (etapa) => (etapa.semanas === 1 ? 30 : 60);
+export const minutosDaEtapa = (etapa) => etapa.leituras.reduce((soma, l) => soma + l.min, 0) + etapa.exercicio.min + minutosTeste(etapa);
