@@ -10,7 +10,7 @@ const L = {
   conassRegulacao: 'https://www.conass.org.br/bibliotecav3/pdfs/colecao2011/livro_10.pdf',
   conassFarmacia: 'https://www.conass.org.br/bibliotecav3/pdfs/colecao2011/livro_7.pdf',
   manualGestor: 'https://www.conasems.org.br/wp-content/uploads/2021/02/manual_do_gestor_2021_F02-1.pdf',
-  giovanella: 'https://directory.doabooks.org/handle/20.500.12854/95693',
+  giovanella: 'https://books.scielo.org/id/c5nm2',
   enapSaude: 'https://www.escolavirtual.gov.br/curso/503',
   enapOrcamento: 'https://www.escolavirtual.gov.br/curso/115/justrabalho',
   enapRegulacao: 'https://www.escolavirtual.gov.br/curso/894',
@@ -71,7 +71,7 @@ export const etapas = [
     porque:
       'Quase toda regra do SUS responde a um problema antigo: hospital só para quem tinha carteira assinada, dinheiro concentrado em Brasília, ninguém responsável pelo território. Sabendo disso, as leis deixam de parecer arbitrárias.',
     leituras: [
-      ler('e1-paim', 'O que é o SUS (Jairnilson Paim, Fiocruz)', 'Capítulos 1 e 2: a questão saúde e o que havia antes do SUS', 100, L.paim),
+      ler('e1-paim', 'O que é o SUS (Jairnilson Paim, Fiocruz)', 'Capítulo 1 (A questão saúde e o SUS) e capítulo 2 (O que tínhamos antes do SUS?)', 100, L.paim),
       ler('e1-linha', 'Linha do tempo do SUS', 'Aba "Linha do tempo" deste painel, de 1923 a 1990', 20, 'painel:linha', 'Painel'),
       ler('e1-cf', 'Constituição Federal', 'Artigos 196 a 200. Leia devagar, são cinco artigos', 30, L.cf, 'Lei'),
       ler('e1-enap', 'Políticas Públicas de Saúde (ENAP, 10 h)', 'Primeiras 2 horas do curso', 120, L.enapSaude, 'Curso'),
@@ -92,7 +92,7 @@ export const etapas = [
       { p: 'Quais são as três diretrizes do artigo 198?', r: 'Descentralização com direção única em cada esfera, atendimento integral com prioridade para a prevenção, e participação da comunidade.' },
     ],
     concluido: 'Você explica em dois minutos por que o SUS foi criado, sem citar número de lei.',
-    extras: [extra('Introdução ao SUS (Fiocruz, 60 h)', 'Aprofunda esta etapa e dá certificado', L.fiocruzSus)],
+    extras: [extra('Introdução ao SUS (Fiocruz, 60 h)', 'Aprofunda esta etapa e dá certificado', L.fiocruzSus), extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulos 10 e 11: a história de 1822 a 1990', L.giovanella)],
   },
   {
     id: 'e2',
@@ -106,7 +106,7 @@ export const etapas = [
       ler('e2-enap', 'Políticas Públicas de Saúde (ENAP, 10 h)', 'As 8 horas restantes, até o certificado', 480, L.enapSaude, 'Curso'),
       ler('e2-8080', 'Lei 8.080/1990', 'Artigos 7º a 9º (princípios e direção) e 16 a 19 (competências de cada esfera)', 50, L.l8080, 'Lei'),
       ler('e2-8142', 'Lei 8.142/1990', 'Inteira, são sete artigos. Atenção ao artigo 4º: o que o município precisa ter para receber', 20, L.l8142, 'Lei'),
-      ler('e2-conass', 'A Gestão do SUS (Conass, 2015)', 'Capítulo "Legislação estruturante", a partir da página 16', 40, L.conassGestao),
+      ler('e2-conass', 'A Gestão do SUS (Conass, 2015)', 'Capítulo 1, páginas 16 a 22 (legislação), e seção 2.5, páginas 79 a 84 (o que cabe a cada gestor)', 40, L.conassGestao),
     ],
     exercicio: {
       titulo: 'A mesa do secretário',
@@ -135,7 +135,7 @@ export const etapas = [
     porque:
       'Plano, programação e relatório são a memória oficial da gestão. É por eles que o conselho, o Tribunal de Contas e o Ministério Público começam a cobrar.',
     leituras: [
-      ler('e3-conass', 'A Gestão do SUS (Conass, 2015)', 'Seção "Instrumentos de Planejamento no SUS", no capítulo "Gestão e Planejamento"', 50, L.conassGestao),
+      ler('e3-conass', 'A Gestão do SUS (Conass, 2015)', 'Seção 2.2.1, a partir da página 37: instrumentos de planejamento. Pare quando começar a 2.2.2', 50, L.conassGestao),
       ler('e3-lc141', 'Lei Complementar 141/2012', 'Artigos 30, 31 e 36: planejamento, transparência e relatórios', 20, L.lc141, 'Lei'),
       ler('e3-rag', 'Documentos de um município real', 'Plano de Saúde e último Relatório de Gestão. Procure no site da prefeitura ou no DigiSUS', 120, L.digisus, 'Prática'),
       ler('e3-ano', 'O ano do gestor', 'Aba "Linha do tempo", parte "O ano do gestor"', 20, 'painel:linha', 'Painel'),
@@ -201,7 +201,7 @@ export const etapas = [
     leituras: [
       ler('e5-cf198', 'Constituição Federal', 'Artigo 198, parágrafos 1º a 3º: quem é obrigado a aplicar quanto', 20, L.cf, 'Lei'),
       ler('e5-lc141', 'Lei Complementar 141/2012', 'Artigos 2º a 7º: o que conta e o que não conta como gasto em saúde, e os mínimos', 50, L.lc141, 'Lei'),
-      ler('e5-conass', 'A Gestão do SUS (Conass, 2015)', 'Capítulo "Financiamento", a partir da página 86. Os valores mudaram, fique com a lógica', 120, L.conassGestao),
+      ler('e5-conass', 'A Gestão do SUS (Conass, 2015)', 'Capítulo 3, páginas 86 a 119. É de 2015: os valores e blocos mudaram, fique com a lógica', 120, L.conassGestao),
       ler('e5-dinheiro', 'Dinheiro, produção e repasses', 'Aba "Consulta", tema B, até "Média e alta complexidade"', 90, 'painel:consulta:B', 'Painel'),
     ],
     exercicio: {
@@ -222,7 +222,7 @@ export const etapas = [
       { p: 'O dinheiro federal conta para os 15% do município?', r: 'Não. O mínimo municipal se cumpre com recursos próprios. O repasse federal é contado à parte.' },
     ],
     concluido: 'Você explica de onde veio cada grupo de repasse do seu município e por que a sua conta não bateu exatamente.',
-    extras: [extra('Consulta de repasses do Fundo Nacional de Saúde', 'Ferramenta do exercício', L.fns), extra('SIOPS', 'Receitas e gastos em saúde declarados pelo município', L.siops)],
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulo 13: financiamento e alocação de recursos', L.giovanella), extra('Consulta de repasses do Fundo Nacional de Saúde', 'Ferramenta do exercício', L.fns), extra('SIOPS', 'Receitas e gastos em saúde declarados pelo município', L.siops)],
   },
   {
     id: 'e6',
@@ -285,7 +285,7 @@ export const etapas = [
       { p: 'O ambiente de treinamento envia produção?', r: 'Não. Ele serve para simulação e seus documentos saem marcados como inválidos.' },
     ],
     concluido: 'Você treina uma recepcionista e um enfermeiro no sistema sem consultar o manual.',
-    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulo sobre Atenção Primária, para aprofundar', L.giovanella)],
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulo 16: Atenção Primária à Saúde', L.giovanella)],
   },
   {
     id: 'e8',
@@ -389,7 +389,7 @@ export const etapas = [
     pergunta: 'Como se administra uma fila com justiça e transparência?',
     porque: 'A política nacional de regulação foi refeita no fim de 2025 e exige transparência da lista. Municípios vão precisar de quem entenda da regra e do sistema.',
     leituras: [
-      ler('e11-conass', 'Regulação em Saúde (Conass, volume 10)', 'Livro de 2011, 126 páginas. Use para conceitos e montagem do complexo regulador', 300, L.conassRegulacao),
+      ler('e11-conass', 'Regulação em Saúde (Conass, volume 10)', 'Capítulos 1 a 5: conceitos, complexo regulador, contratos, controle e programação entre municípios. É de 2011, a regra atual vem na próxima leitura', 300, L.conassRegulacao),
       ler('e11-9262', 'Portaria GM/MS 9.262/2025', 'Inteira. É a regra atual e prevalece sobre o livro', 180, L.p9262, 'Portaria'),
       ler('e11-6656', 'Portaria GM/MS 6.656/2025', 'Envio obrigatório dos dados de regulação', 60, L.p6656, 'Portaria'),
       ler('e11-pate', 'Lei 15.233/2025 (Agora Tem Especialistas)', 'Artigos 1º a 5º. O resumo está na aba "Consulta", tema D', 60, 'https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15233.htm', 'Lei'),
@@ -443,7 +443,7 @@ export const etapas = [
       { p: 'CEBAS paga alguma coisa ao hospital?', r: 'Não paga. É certificação ligada à imunidade de contribuições sociais.' },
     ],
     concluido: 'Você explica as fontes de receita de um hospital filantrópico da sua região.',
-    extras: [],
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulos 17 e 18: ambulatório especializado e hospitais', L.giovanella)],
   },
   {
     id: 'e13',
@@ -453,7 +453,7 @@ export const etapas = [
     pergunta: 'Quem compra o remédio, quem controla a epidemia e com qual dinheiro?',
     porque: 'São áreas com sistema, dinheiro e regra próprios, e aparecem em quase toda ação judicial e auditoria.',
     leituras: [
-      ler('e13-conass', 'Assistência Farmacêutica no SUS (Conass, volume 7)', 'Livro de 2011: ciclo do medicamento e os três componentes', 300, L.conassFarmacia),
+      ler('e13-conass', 'Assistência Farmacêutica no SUS (Conass, volume 7)', 'Capítulos 1 a 4, páginas 10 a 111: ciclo do medicamento e os três componentes. É de 2011, fique com a lógica', 300, L.conassFarmacia),
       ler('e13-regras', 'Farmácia, vigilância e SAMU', 'Aba "Consulta", tema B, seção de mesmo nome', 60, 'painel:consulta:B', 'Painel'),
       ler('e13-8080', 'Lei 8.080/1990', 'Artigos 19-M a 19-U: incorporação de tecnologia e Conitec', 45, L.l8080, 'Lei'),
     ],
@@ -473,7 +473,7 @@ export const etapas = [
       { p: 'Por que a Conitec aparece em processos judiciais?', r: 'Porque o STF exige analisar a decisão ou a demora da Conitec quando se pede remédio não incorporado.' },
     ],
     concluido: 'Diante de um pedido de remédio, você sabe para qual ente encaminhar e por quê.',
-    extras: [],
+    extras: [extra('Políticas e Sistema de Saúde no Brasil (Fiocruz)', 'Capítulos 21 a 23: farmácia, vigilância epidemiológica e sanitária', L.giovanella)],
   },
   {
     id: 'e14',
@@ -514,7 +514,7 @@ export const etapas = [
     pergunta: 'Quando o juiz manda entregar, quem paga, e como evitar chegar lá?',
     porque: 'Fecha o ciclo que começou na etapa 6, agora com os prazos, os temas do STF e a prevenção.',
     leituras: [
-      ler('e15-conass', 'Direito à Saúde (Conass)', 'Artigos sobre pactuação, judicialização e papel dos gestores', 300, L.conassDireito),
+      ler('e15-conass', 'Direito à Saúde (Conass)', 'Os três capítulos: direito sanitário, sistema de Justiça e judicialização. É de 2015, anterior aos Temas 6 e 1234', 300, L.conassDireito),
       ler('e15-guia', 'Guia rápido dos Temas 6 e 1234 (CNJ)', 'Inteiro: remédio não incorporado, competência e custeio', 60, 'https://www.cnj.jus.br/wp-content/uploads/2025/11/guia-rapido-tema-6-e-1234-versao-reduzida.pdf', 'Manual'),
       ler('e15-cnmp', 'Recomendações CNMP 48/2016 e 68/2018', 'O que o próprio MP orienta cobrar em gasto mínimo e Atenção Básica', 60, 'https://www.cnmp.mp.br/portal/images/Recomendacoes/Recomendao-68.pdf', 'Manual'),
       ler('e15-174', 'Resolução CNMP 174/2017', 'Notícia de fato e procedimento administrativo: prazos', 60, 'https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf', 'Lei'),
