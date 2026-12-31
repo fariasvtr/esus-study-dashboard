@@ -416,6 +416,7 @@ export const quickLabs = [
 ];
 
 export const tabs = [
+  { id: 'sus', label: 'Especialista SUS', icon: 'Landmark' },
   { id: 'roadmap', label: 'Plano APS', icon: 'BookOpen' },
   { id: 'comparison', label: 'IPM x e-SUS', icon: 'ArrowRightLeft' },
   { id: 'management', label: 'Rotas gerenciais', icon: 'Building2' },

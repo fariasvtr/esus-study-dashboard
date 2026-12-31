@@ -1,4 +1,5 @@
 import {
+  ArrowRight,
   ArrowRightLeft,
   BarChart3,
   BookOpen,
@@ -17,6 +18,7 @@ import {
   GraduationCap,
   Hospital,
   KanbanSquare,
+  Landmark,
   Layers3,
   Library,
   LayoutDashboard,
@@ -37,6 +39,7 @@ import {
 } from 'lucide-react';
 
 export const icons = {
+  ArrowRight,
   ArrowRightLeft,
   BarChart3,
   BookOpen,
@@ -55,6 +58,7 @@ export const icons = {
   GraduationCap,
   Hospital,
   KanbanSquare,
+  Landmark,
   Layers3,
   Library,
   LayoutDashboard,

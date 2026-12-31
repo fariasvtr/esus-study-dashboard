@@ -1,0 +1,4211 @@
+{
+ "geradoEm": "2026-12-31",
+ "blocos": [
+  {
+   "id": "A",
+   "titulo": "Base legal e quem decide",
+   "resumo": "O Sistema Único de Saúde (SUS) assegura acesso universal. A União, o estado e o município têm direção própria e precisam organizar juntos uma rede que atravesse as fronteiras municipais. Para configurar um serviço, identifique o responsável pelo cuidado, quem regula, quem paga e quem presta contas.",
+   "secoes": [
+    {
+     "titulo": "Direito à saúde e competências constitucionais",
+     "texto": "1. Leia a Constituição Federal (CF) como uma sequência de decisões. O art. 196 define o direito e a prevenção. O 197 torna as ações relevantes para o poder público, inclusive quando executadas por terceiros. O 198 exige rede regional, direção única em cada esfera, integralidade com prioridade preventiva e participação social. O 199 disciplina a assistência privada e a complementaridade. O 200 alcança vigilância, trabalhadores, alimentos, medicamentos, formação, saneamento e ambiente.\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+     "tipo": "norma",
+     "fontes": [
+      "A-N01"
+     ]
+    },
+    {
+     "titulo": "Direção do SUS",
+     "texto": "2. Identifique a direção. O Ministério da Saúde (MS) dirige a esfera federal e coordena políticas e sistemas nacionais. A secretaria estadual regionaliza, apoia os municípios, cofinancia e organiza referências. A municipal planeja, gere e executa os serviços locais, participa da rede e controla os contratos sob sua gestão. O Distrito Federal (DF) acumula competências. A responsabilidade comum convive com atribuições específicas.\nhttps://www.planalto.gov.br/ccivil_03/leis/l8080.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+     "tipo": "norma",
+     "fontes": [
+      "A-N02",
+      "A-N05",
+      "A-N10"
+     ]
+    },
+    {
+     "titulo": "Pactuação entre gestores",
+     "texto": "3. Localize a pactuação. A Comissão Intergestores Tripartite (CIT) reúne as três esferas. A Comissão Intergestores Bipartite (CIB) reúne estado e municípios. A Comissão Intergestores Regional (CIR) organiza referências dentro da região, segundo as diretrizes da CIB. O Conselho Nacional de Secretários de Saúde (Conass) representa estados e DF. O Conselho Nacional de Secretarias Municipais de Saúde (Conasems) e os Conselhos de Secretarias Municipais de Saúde (Cosems) representam gestores municipais nas respectivas instâncias.\nhttps://www.planalto.gov.br/ccivil_03/leis/l8080.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+     "tipo": "norma",
+     "fontes": [
+      "A-N02",
+      "A-N05"
+     ]
+    },
+    {
+     "titulo": "Controle social",
+     "texto": "4. Separe o controle social. A conferência avalia e propõe diretrizes. O conselho permanente e deliberativo reúne governo, prestadores, profissionais e usuários, atua na formulação e acompanha a execução inclusive financeira. As decisões passam por homologação do chefe do poder legalmente constituído. A lei prevê paridade dos usuários em relação ao conjunto dos demais segmentos.\nhttps://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+     "tipo": "norma",
+     "fontes": [
+      "A-N03"
+     ]
+    },
+    {
+     "titulo": "Portas de entrada e atenção básica",
+     "texto": "5. A Atenção Primária à Saúde (APS) e a Atenção Básica são termos equivalentes na Política Nacional de Atenção Básica (PNAB). A Unidade Básica de Saúde (UBS) coordena cuidado e acompanha o território. Urgência, atenção psicossocial e serviços especiais de acesso aberto também são portas de entrada. A ordenação do acesso conjuga gravidade, cronologia e proteção especial.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html\nhttps://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+     "tipo": "norma",
+     "fontes": [
+      "A-N05",
+      "A-N07",
+      "A-N10"
+     ]
+    },
+    {
+     "titulo": "Consulta às Portarias de Consolidação",
+     "texto": "6. Para pesquisar uma Portaria de Consolidação (PRC), confira emissor, livro, anexo e redação em vigor. GM/MS designa o Gabinete do Ministro da Saúde. Uma portaria de alteração pode ter poucos artigos e modificar dezenas de regras em outra. Confira a data de efeito financeiro separadamente.\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/institucional/legislacao/como-consultar/normas-consolidadas",
+     "tipo": "interpretacao",
+     "fontes": [
+      "A-N06",
+      "A-N07",
+      "A-N08",
+      "A-N09"
+     ]
+    },
+    {
+     "titulo": "Prática documentada",
+     "texto": "A ata da CIT registra separadamente a pactuação do plano de regulação e da minuta de financiamento da APS. A primeira organiza atividades. Para mudar a regra de pagamento, procure também o ato publicado e sua competência de aplicação.\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2026/abril/resumo-executivo-4a-reuniao-ordinaria.pdf#page=6\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819",
+     "tipo": "pratica",
+     "fontes": [
+      "B-N09",
+      "D-N01"
+     ]
+    },
+    {
+     "titulo": "Interpretação e exemplo prático",
+     "texto": "Uma cidade sem neurologista pode referenciar para o polo. Levante o protocolo de entrada, a pactuação regional, o contrato de oferta, a regra de regulação e a devolutiva à UBS. Criar uma agenda local antes de definir esses responsáveis pode deixar pedidos sem destino.",
+     "tipo": "interpretacao",
+     "fontes": [
+      "A-N05",
+      "D-N01"
+     ]
+    }
+   ],
+   "perguntas": [
+    {
+     "pergunta": "Quem dirige o SUS municipal?",
+     "resposta": "A secretaria municipal ou órgão equivalente."
+    },
+    {
+     "pergunta": "Só a UBS é porta de entrada?",
+     "resposta": "Há também urgência, atenção psicossocial e serviços especiais de acesso aberto."
+    },
+    {
+     "pergunta": "A CIR fiscaliza contas no lugar do conselho?",
+     "resposta": "Cada instância tem papel próprio. A CIR pactua e o conselho exerce controle social."
+    },
+    {
+     "pergunta": "Onde procurar a PNAB?",
+     "resposta": "PRC GM/MS 2, anexo XXII."
+    },
+    {
+     "pergunta": "Quem deve organizar uma referência regional?",
+     "resposta": "Os gestores envolvidos, pelas instâncias de pactuação, com apoio e coordenação estadual."
+    }
+   ],
+   "lacunas": [
+    "Substituição integral da PNAB de 2017 até o corte — NÃO CONFIRMADO. O índice ainda remete ao anexo XXII. A tabela identifica alterações relevantes e não certifica o histórico completo de cada anexo nem a adesão de todo município a um contrato regional."
+   ]
+  },
+  {
+   "id": "B",
+   "titulo": "Dinheiro, produção e repasses",
+   "resumo": "O piso próprio é uma responsabilidade fiscal. O repasse federal tem finalidade, competência e beneficiário. O contrato define quanto o prestador pode receber. Concilie essas três contas separadamente. A estimativa municipal no fim deste bloco cobre apenas as parcelas especificadas.",
+   "secoes": [
+    {
+     "titulo": "Da arrecadação à conta",
+     "texto": "1. Da arrecadação à conta. Impostos e contribuições alimentam o orçamento. O Executivo propõe o planejamento e o Legislativo autoriza dotações. Confira no programa de trabalho a ação, a fonte e a natureza de despesa. O Fundo Nacional de Saúde (FNS) executa transferências, inclusive regulares e automáticas ao fundo estadual ou municipal de saúde. A União também executa despesas diretamente. Um repasse federal pode ir direto ao município, sem passar pela conta do estado.\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/l4320.htm\nhttps://portalfns.saude.gov.br/consultas/",
+     "tipo": "norma",
+     "fontes": [
+      "A-N04",
+      "B-N01"
+     ]
+    },
+    {
+     "titulo": "Execução municipal e prestação de contas",
+     "texto": "2. No município, compare portaria de habilitação, extrato do FNS, conta, receita contabilizada e dotação. Vincule proposta, empenho prévio, contrato, prestação e nota fiscal. Liquidação é a conferência do direito do credor, da entrega, do valor e do beneficiário. A autoridade ordena o pagamento, a tesouraria paga e a contabilidade concilia. O relatório de gestão e a documentação bancária e assistencial sustentam a prestação de contas. A transferência já foi despesa na União e ainda precisa ser executada localmente.\nhttps://www.planalto.gov.br/ccivil_03/leis/l4320.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html",
+     "tipo": "pratica",
+     "fontes": [
+      "A-N04",
+      "B-N01",
+      "A-N06"
+     ]
+    },
+    {
+     "titulo": "Piso federal",
+     "texto": "3. Piso. Para a União use a receita corrente líquida (RCL) do exercício com os ajustes legalmente aplicáveis. A LC 235 excluiu, sob condição original, receita do art. 46 da Lei 12.351/2010. A LC 239 retirou a condição de déficit na nova redação até 2030 e incluiu a receita do imposto de exportação de óleos brutos de petróleo ou minerais betuminosos. O percentual constitucional permanece. O parecer setorial mostra o efeito na proposta de 2027.\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html\nhttps://planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm\nhttps://legis.senado.gov.br/sdleg-getter/documento/download/1401106f-adc9-45ee-acfe-0629f65a099b?disposition=inline&ts=1797971505686#page=19",
+     "tipo": "norma",
+     "fontes": [
+      "A-N01",
+      "B-N03"
+     ]
+    },
+    {
+     "titulo": "Bases de estados, municípios e DF",
+     "texto": "4. Para o estado some as receitas da CF, arts. 155, 157, 159 I a e II, e a arrecadação distribuída estadual do Imposto sobre Bens e Serviços (IBS), art. 156-A, deduzindo as transferências municipais. Para município use arts. 156, 158, 159 I b e § 3º, mais a distribuição municipal do IBS. Observe dívida ativa, multas, juros e compensações do art. 9º da LC 141. No DF separe competências e aplique o art. 8º sobre impostos inseparáveis. Não some todo o orçamento ou o repasse federal ao esforço próprio.\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.pdf#page=1",
+     "tipo": "norma",
+     "fontes": [
+      "A-N04",
+      "B-N02"
+     ]
+    },
+    {
+     "titulo": "Ações e serviços públicos de saúde",
+     "texto": "5. Ações e serviços públicos de saúde (ASPS) devem ser universais, compatíveis com o plano, de responsabilidade sanitária e financiados pelo fundo. Exemplos elegíveis incluem vigilância, assistência integral, medicamentos, formação de pessoal do SUS, pessoal ativo em saúde e investimento na rede. Exclua aposentadorias, merenda escolar, limpeza urbana, assistência social e obras gerais. Saneamento só nas hipóteses legais. Para restos a pagar, verifique disponibilidade de caixa e eventual reposição após cancelamento.\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
+     "tipo": "norma",
+     "fontes": [
+      "A-N04"
+     ]
+    },
+    {
+     "titulo": "Manutenção e estruturação",
+     "texto": "6. Manutenção sustenta atendimento, insumos, funcionamento, reparos e adaptações classificados como serviços. Restrições incluem inativos, servidores ativos fora da exceção legal, gratificações comissionadas fora do plano, consultoria de servidor do próprio quadro e construção ou ampliação. Estruturação atende equipamentos permanentes e obras elegíveis, inclusive reforma, conforme ato de origem. Não use para folha, consumo rotineiro ou unidade exclusivamente administrativa. Uma conta por bloco na regra geral não autoriza trocar finalidade. Há contas específicas para emendas.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt3992_28_12_2017.html\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt0828_24_04_2020.html\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.252-de-29-de-setembro-de-2026-735410971",
+     "tipo": "norma",
+     "fontes": [
+      "B-N04",
+      "B-N05",
+      "B-N11"
+     ]
+    },
+    {
+     "titulo": "Componentes da APS",
+     "texto": "7. APS. Leia seis componentes. Equidade e implantação, vínculo e acompanhamento territorial, qualidade, programas e outras equipes, saúde bucal e base populacional. O Índice de Equidade e Dimensionamento (IED) classifica o município. O desempenho classifica a equipe. A equipe de Saúde da Família (eSF) e a equipe de Atenção Primária (eAP) têm tabelas distintas. Há ainda equipe de Saúde Bucal (eSB), equipe multiprofissional (eMulti), equipe de Saúde da Família Ribeirinha (eSFR), equipe de Consultório na Rua (eCR) e equipe de Atenção Primária Prisional (eAPP).\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html\nhttps://cnm.org.br/storage/midia/Link/PortariaGM_MS.pdf#page=1",
+     "tipo": "norma",
+     "fontes": [
+      "B-N06",
+      "B-N08"
+     ]
+    },
+    {
+     "titulo": "Cadastro, vínculo e acompanhamento",
+     "texto": "8. Valide credenciamento, homologação, Cadastro Nacional de Estabelecimentos de Saúde (CNES), Identificador Nacional de Equipe (INE), categorias, horas e produção aceita. O vínculo envolve cadastro e acompanhamento, parâmetros populacionais, vulnerabilidade e perfil demográfico. Uma ficha transmitida pode ser rejeitada ou ficar fora da janela computada. Confira a nota metodológica da competência antes de modificar a rotina do e-SUS APS, estratégia eletrônica de informação da atenção primária.\nhttps://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html\nhttps://cnm.org.br/storage/midia/Link/PortariaGM_MS.pdf#page=1",
+     "tipo": "pratica",
+     "fontes": [
+      "B-N06",
+      "B-N08"
+     ]
+    },
+    {
+     "titulo": "Indicadores de qualidade",
+     "texto": "9. Qualidade. Para eSF/eAP, C1 acesso, C2 desenvolvimento infantil, C3 gestação e puerpério, C4 diabetes, C5 hipertensão, C6 pessoa idosa e C7 prevenção de câncer na mulher. Para eSB, primeira consulta programada, conclusão, exodontias, escovação supervisionada, prevenção e restauração atraumática. Para eMulti, média de atendimentos por pessoa e ações interprofissionais. A tabela de 2025 também traz recortes de acesso, gestação e rastreamento de infecções sexualmente transmissíveis para eCR e eAPP, entre outros.\nhttps://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia\nhttps://cnm.org.br/storage/midia/Link/PortariaGM_MS.pdf#page=1",
+     "tipo": "norma",
+     "fontes": [
+      "B-N08",
+      "B-N07"
+     ]
+    },
+    {
+     "titulo": "Suspensões",
+     "texto": "10. Suspensões. Pelo anexo C de 2025, por duas competências consecutivas, falta de técnico/auxiliar ou agente comunitário isolado reduz equidade em um quarto. Médico ou enfermeiro isolado, ou a dupla técnico e agente, reduz pela metade. Um dos dois profissionais de nível superior com técnico ou agente reduz em três quartos. Ausência de três categorias ou da dupla médico e enfermeiro atinge toda a equidade da eSF. Diferencie suspensão do incentivo inteiro por produção, jornada, inatividade ou controle. Regularize a causa e confira a competência de retorno.\nhttps://cnm.org.br/storage/midia/Link/PortariaGM_MS.pdf#page=1",
+     "tipo": "norma",
+     "fontes": [
+      "B-N08"
+     ]
+    },
+    {
+     "titulo": "Média e alta complexidade",
+     "texto": "11. Média e alta complexidade (MAC). O teto MAC é um limite financeiro pactuado com incentivos. O Fundo de Ações Estratégicas e Compensação (FAEC) financia ações definidas após apuração da produção. No Sistema de Informações Ambulatoriais (SIA) use, conforme o procedimento, Boletim de Produção Ambulatorial (BPA) consolidado ou individualizado ou Autorização de Procedimentos Ambulatoriais (APAC). No Sistema de Informações Hospitalares (SIH), a internação é documentada na Autorização de Internação Hospitalar (AIH).\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/programacao-regulacao-controle-e-financiamento-da-mac/financiamento-da-media-e-alta-complexidades-mac\nhttps://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-pmae-registro-da-producao-controle-e-avaliacao.pdf/%40%40download/file#page=35\nhttps://webatendimento.saude.gov.br/faq/sigtap",
+     "tipo": "pratica",
+     "fontes": [
+      "C-N06"
+     ]
+    },
+    {
+     "titulo": "Conferência no SIGTAP",
+     "texto": "12. Confira a competência no Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e Órteses, Próteses e Materiais Especiais do SUS (SIGTAP). Verifique instrumento, modalidade, financiamento, ocupação, habilitação, idade, quantidade e compatibilidades. Depois compare o realizado com o apresentado, aprovado, glosado e pago. Uma autorização de acesso e uma autorização de faturamento podem ser registros diferentes.\nhttps://webatendimento.saude.gov.br/faq/sigtap\nhttps://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-pmae-registro-da-producao-controle-e-avaliacao.pdf/%40%40download/file#page=35\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/programacao-regulacao-controle-e-financiamento-da-mac/financiamento-da-media-e-alta-complexidades-mac",
+     "tipo": "pratica",
+     "fontes": []
+    },
+    {
+     "titulo": "Farmácia, vigilância e SAMU",
+     "texto": "13. Farmácia. Diferencie o Componente Básico da Assistência Farmacêutica (CBAF), o Estratégico (CESAF) e o Especializado (CEAF). No básico há aquisição descentralizada e itens centralizados. O Índice de Desenvolvimento Humano Municipal orienta os valores federais. Veja a lista nacional aplicável, as contrapartidas e o pacto de compra. No especializado verifique grupo e responsável pela compra. Oncologia tem regras próprias no bloco E. Na vigilância, identifique o Piso Fixo de Vigilância em Saúde (PFVS), incentivos e alterações temporárias da CIB. Para o Serviço de Atendimento Móvel de Urgência (SAMU 192), confira habilitação, qualificação, unidade e central.\nhttps://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1\nhttps://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/medicamentos-e-insumos-de-aquisicao-descentralizada/medicamentos-e-insumos-de-aquisicao-descentralizada\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.510-de-16-de-novembro-de-2026-744735918\nhttps://www.gov.br/saude/pt-br/composicao/saes/samu-192/publicacoes/incentivo-de-custeio#page=1",
+     "tipo": "norma",
+     "fontes": [
+      "B-N22",
+      "E-N15",
+      "B-N21",
+      "B-N13"
+     ]
+    },
+    {
+     "titulo": "Enfermagem, ACS e ACE",
+     "texto": "14. Folha. Separe o piso da enfermagem da assistência financeira complementar da União. Na referência ministerial, o salário é proporcional à jornada de 44 horas semanais, conforme regime e negociação aplicáveis. A gestão verifica vínculos e elegibilidade por estabelecimento, inclusive prestação própria contratualizada. Para agente comunitário de saúde (ACS) e agente de combate às endemias (ACE), distinga o vencimento constitucional do mecanismo de assistência e incentivos. Não use o percentual de assistência como desconto no salário.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12028_27_07_2026.html\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14434.htm\nhttps://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2026/cartilha-piso-da-enfermagem.pdf/%40%40download/file#page=15\nhttps://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/convenios-e-transferencias/financiamento-ace/financiamento-ace",
+     "tipo": "norma",
+     "fontes": [
+      "B-N15",
+      "B-N16",
+      "B-N17",
+      "A-N01"
+     ]
+    },
+    {
+     "titulo": "Modalidades de emendas e pessoal",
+     "texto": "15. Emendas. Identificador de resultado primário (RP) 6 é individual, 7 é bancada e 8 é comissão. A individual impositiva admite transferência especial ou com finalidade definida. É vedado pagar pessoal e encargos com a individual. Bancada e comissão admitem pessoal ativo na complementação de transferências automáticas e regulares aos fundos para custeio da APS e MAC, com atuação direta no serviço, continuidade, rastreabilidade e transparência. Exija plano, enquadramento e lastro na folha.\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html\nhttps://portalfns.saude.gov.br/wp-content/uploads/2026/03/Portaria-GM_MS-No-10.297-DE-27-DE-fevereiro-DE-2026-Portaria-GM_MS-No-10.297-DE-27-DE-fevereiro-DE-2026-DOU-Imprensa-Nacional.pdf#page=5\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10352_18_03_2026.html\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.252-de-29-de-setembro-de-2026-735410971",
+     "tipo": "norma",
+     "fontes": [
+      "A-N01",
+      "B-N10",
+      "B-N11"
+     ]
+    },
+    {
+     "titulo": "Contas, transparência e rastreabilidade",
+     "texto": "16. Conta específica por modalidade coletiva em banco público federal, sem circular por outras contas. Publique mensalmente relação nominal e valores em dados abertos. Em 2026 o art. 40-B menciona Cadastro de Pessoas Físicas (CPF) parcialmente mascarado. Em 2027 o art. 32 exige observar proteção de dados e individualizar emenda, objeto, beneficiário, profissionais e pagamentos. Confira a classificação orçamentária. A redação não autoriza expor CPF integral indiscriminadamente.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt10352_18_03_2026.html\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.252-de-29-de-setembro-de-2026-735410971\nhttps://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "tipo": "norma",
+     "fontes": [
+      "B-N10",
+      "B-N11",
+      "C-N08"
+     ]
+    },
+    {
+     "titulo": "Cofinanciamento em Minas Gerais",
+     "texto": "17. Minas Gerais (MG). Procure a deliberação da CIB do SUS em Minas Gerais (CIB-SUS/MG), a resolução da Secretaria de Estado de Saúde de Minas Gerais (SES-MG), o anexo municipal, a adesão e a produção. A Política Estadual de Financiamento da APS (PEFAPS) combina componente fixo per capita e indicadores de equipes de saúde bucal, eSF/eAP pagas frente ao teto, acesso e cuidado integral. O Fundo Estadual de Saúde repassa aos fundos municipais em conta do bloco de APS e Vigilância Epidemiológica. São despesas correntes da APS, vedados capital e outros níveis. O art. 4º § 3º exige disponibilizar pesquisa de satisfação em cada estabelecimento de APS. Valora Minas organiza a política hospitalar. No Opera Mais, a regra original reúne qualificação e bonificação por meta. Há ainda cofinanciamento para promoção, práticas integrativas e equidade.\nhttps://www.saude.mg.gov.br/estruturacao-e-financiamento-da-atencao-primaria-a-saude/\nhttps://www.mpmg.mp.br/data/files/A6/E7/53/ED/C5C8D910423798D9B9A8F9C2/res_ses_11011_2026.pdf#page=2\nhttps://www.saude.mg.gov.br/wp-content/uploads/2026/06/RESOLUCAO-CIB-11.010-2.pdf#page=1\nhttps://www.saude.mg.gov.br/wp-content/uploads/2026/11/Res-11717-SUBRAS-Altera-Res-11.010_Opera_-1.pdf\nhttps://seslegis.saude.mg.gov.br/api/v1/normatives/public/148/download#page=31",
+     "tipo": "norma",
+     "fontes": [
+      "B-N18",
+      "B-N19"
+     ]
+    },
+    {
+     "titulo": "Componente federal de base populacional",
+     "texto": "18. Componente federal de base populacional. A Portaria 10.254 usa a estimativa de 1º de julho de 2025 do Instituto Brasileiro de Geografia e Estatística (IBGE). Para crescimento ou estabilidade, confira o anexo I. Para queda, a regra de 2026 preserva o valor nominal anterior no anexo II. A parcela de cada ente está no anexo.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429",
+     "tipo": "norma",
+     "fontes": [
+      "B-N20"
+     ]
+    },
+    {
+     "titulo": "Prática documentada",
+     "texto": "Os valores de qualidade e vínculo estão na ordem ótimo, bom, suficiente e regular. Em eSB, Quil/Assent indica quilombolas ou assentamentos. A qualidade é recalculada por quadrimestre. O adicional anual do art. 12-D § 3º usa a média de resultados, com parcela no mês após o último quadrimestre. A transição da 10.994 nomeia eSF, eAP, eSB de 40 horas e eMulti na qualidade, e eSF/eAP no vínculo. Não extrapole para todas as equipes.\nhttps://cnm.org.br/storage/midia/Link/PortariaGM_MS.pdf#page=1\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819",
+     "tipo": "pratica",
+     "fontes": [
+      "B-N08",
+      "B-N09"
+     ]
+    },
+    {
+     "titulo": "Interpretação e exemplo prático",
+     "texto": "Município fictício, setembro a dezembro de 2026. Hipóteses de 30.000 habitantes, nove eSF já homologadas, estrato 2, sem suspensão, todas com qualidade e vínculo suficientes. 1) Parâmetro agregado de 9 × 2.500 = 22.500 pessoas. Limite aritmético de 9 × 3.750 = 33.750, conferido por equipe. 2) Equidade de 9 × R$ 16.000 = R$ 144.000/mês. 3) Transição paga bom em cada variável, 9 × R$ 6.000 = R$ 54.000 por componente ao mês. 4) Total parcial de R$ 252.000/mês ou R$ 1.008.000 no quadrimestre. 5) Mantida a regra plena e a mesma classificação em 2027, 9 × (16.000 + 4.000 + 4.000) = R$ 216.000/mês. Diferença mensal de R$ 36.000. 6) Se a base própria anual fosse R$ 100 milhões, o mínimo próprio seria R$ 15 milhões, independentemente da simulação federal.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html\nhttps://cnm.org.br/storage/midia/Link/PortariaGM_MS.pdf#page=1\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\n\n7) Como exercício separado, aplique R$ 5,95 × 30.000 = R$ 178.500/ano ou R$ 14.875/mês, se a população for estável e o cálculo simples coincidir com a parcela do anexo. O subtotal de 2026 com essa hipótese passa a R$ 266.875/mês. Não extrapole o per capita de 2026 para 2027.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429\n\nCaso real para conferir. No anexo I, Ribeirão das Neves tem R$ 172.039,79 × 12 = R$ 2.064.477,48. Já 344.828 habitantes × R$ 5,95 = R$ 2.051.726,60. A diferença anual de R$ 12.750,88 é aritmética. A razão é NÃO CONFIRMADO. O art. 4º repete a menção à divisão por 12. Para conciliar, use o código 315460, localize a ação 219A e o componente de base populacional no FNS, extraia parcelas e estornos e solicite a memória ao MS se a divergência persistir. Não conclua perda ou pagamento indevido pela multiplicação isolada.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429\nhttps://portalfns.saude.gov.br/consultas/",
+     "tipo": "interpretacao",
+     "fontes": [
+      "B-N06",
+      "B-N08",
+      "B-N09",
+      "A-N04",
+      "B-N20"
+     ]
+    },
+    {
+     "titulo": "Simule o repasse mensal das eSF",
+     "texto": "Equipes com o mesmo perfil. Apenas equidade, vínculo e qualidade. Bases B-N06, B-N08 e B-N09. A simulação não inclui suspensões.\nEquipes e estrato (1, 2, 3, 4). Vínculo e qualidade (ótimo, bom, suficiente, regular). Regra (jan–abr/2026, mai–ago/2026, set–dez/2026, plena prevista em 2027).\nResultado do exemplo em 2026 · R$ 252.000,00/mês",
+     "tipo": "interpretacao",
+     "fontes": [
+      "B-N06",
+      "B-N08",
+      "B-N09"
+     ]
+    },
+    {
+     "titulo": "Quanto uma equipe de Saúde da Família pode receber?",
+     "texto": "Confirmei os seguintes valores mensais de referência para uma equipe de Saúde da Família (eSF).\n\nComponente de equidade | Valor mensal\nEstrato 1 | R$ 18.000\nEstrato 2 | R$ 16.000\nEstrato 3 | R$ 14.000\nEstrato 4 | R$ 12.000\n\nClassificação | Vínculo | Qualidade\nÓtimo | R$ 8.000 | R$ 8.000\nBom | R$ 6.000 | R$ 6.000\nSuficiente | R$ 4.000 | R$ 4.000\nRegular | R$ 2.000 | R$ 2.000\n\nA Portaria 7.799/2025 mudou a nomenclatura do antigo componente fixo para componente de equidade.\nUma eSF pode alcançar R$ 34.000 mensais nesses três componentes, considerando estrato 1 e classificação ótima nos dois componentes variáveis.\n\nSimulação do município de 30 mil habitantes\n\nConsiderei nove equipes, estrato 2, com classificação suficiente nos dois componentes variáveis, sem suspensões.\nComponente | Dezembro/2026 | Regra plena prevista para 2027\nEquidade | R$ 144.000 | R$ 144.000\nVínculo | R$ 54.000 | R$ 36.000\nQualidade | R$ 54.000 | R$ 36.000\nTotal mensal | R$ 252.000 | R$ 216.000\nDiferença mensal | | − R$ 36.000\n\nCom a implementação plena prevista, o impacto anualizado seria de R$ 432.000 a menos, mantidas essas condições durante doze meses.\nA simulação considera exclusivamente os três componentes apresentados.\n\nUma descoberta interessante em Ribeirão das Neves\n\nEncontrei uma divergência no próprio anexo oficial da Portaria 10.254/2026, referente ao financiamento populacional da APS.\nInformação | Valor\nPopulação considerada | 344.828 habitantes\nValor anual por habitante | R$ 5,95\nResultado da multiplicação | R$ 2.051.726,60\nValor anual publicado no anexo | R$ 2.064.477,48\nDiferença | R$ 12.750,88\n\nA divergência aritmética existe. O motivo está NÃO CONFIRMADO. Isso, isoladamente, não comprova irregularidade financeira.\nÉ um excelente caso real para você aprender a confrontar portarias, memória de cálculo e pagamentos do Fundo Nacional de Saúde.\n\nFinanciamento estadual de Minas Gerais\n\nLocalizei a Resolução SES/MG 11.012, de 9 de abril de 2026, que regulamenta a Política Estadual de Financiamento da Atenção Primária à Saúde.\nInformação | Valor\nValor anual previsto | R$ 437.122.406,90\nRepasses previstos para 2026 pelas novas regras | R$ 309.963.108,02\nPeriodicidade | 3 parcelas anuais\nA resolução contempla indicadores de equipes financiadas, saúde bucal, acesso, cuidado integral e componente per capita. Também estabelece restrições à utilização dos recursos.",
+     "tipo": "interpretacao",
+     "fontes": [
+      "B-N06",
+      "B-N08",
+      "B-N09",
+      "B-N18",
+      "B-N20"
+     ]
+    }
+   ],
+   "perguntas": [
+    {
+     "pergunta": "Equidade depende da nota da equipe?",
+     "resposta": "Depende do estrato municipal do IED e do tipo de equipe."
+    },
+    {
+     "pergunta": "O teto MAC é o preço contratado?",
+     "resposta": "É limite financeiro. Confira o instrumento assinado e as metas."
+    },
+    {
+     "pergunta": "Qual conta usar para equipamento permanente?",
+     "resposta": "Estruturação quando o objeto e a autorização o permitem."
+    },
+    {
+     "pergunta": "Emenda individual pode pagar enfermeiro na folha?",
+     "resposta": "Não. Verifique modalidade e art. 166 § 10 da CF."
+    },
+    {
+     "pergunta": "Suficiente em dezembro de 2026 paga quanto na eSF?",
+     "resposta": "Na transição verificada, R$ 6.000 mensais por componente variável, sem suspensão."
+    }
+   ],
+   "lacunas": [
+    "A simulação principal exclui per capita, implantação, adicional anual, programas, folha, emendas e cofinanciamento estadual. NÃO CONFIRMADO para vínculo monetário específico da eSFR, custeios de todas as modalidades fora das tabelas, anexo municipal PEFAPS e fechamento orçamentário final. O § 4º da 10.994 remete a XCIX-B para vínculo, enquanto o inciso I remete a XCIX-A. Os valores de eSF/eAP coincidem nas tabelas consultadas. Há também remissões a anexos na 7.799 que não coincidem com os títulos impressos. Para auditar, preserve a página, o título e a competência."
+   ]
+  },
+  {
+   "id": "C",
+   "titulo": "Prestadores, fornecedores e fiscalização",
+   "resumo": "O centro da análise é o instrumento jurídico. O mesmo hospital pode combinar orçamento, contrato, incentivo e complementação. Para evitar duplicidade, ligue cada fonte a uma entrega e a um responsável pelo aceite.",
+   "secoes": [
+    {
+     "titulo": "Participação complementar",
+     "texto": "1. Determine se o ente gere diretamente, compra serviço, contrata participação complementar ou transfere gestão. A Lei 8.080 permite recorrer à rede privada quando a capacidade pública é insuficiente e dá preferência a filantrópicas e entidades sem fins lucrativos. O vínculo deve ser formalizado e fiscalizado.\nhttps://www.planalto.gov.br/ccivil_03/leis/l8080.htm\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+     "tipo": "norma",
+     "fontes": [
+      "C-N01",
+      "A-N01"
+     ]
+    },
+    {
+     "titulo": "Compra pública",
+     "texto": "2. Na compra pública, documente necessidade, alternativas, quantitativos, estimativa de preços, critérios de aceitação e seleção. Serviços comuns admitem pregão segundo os requisitos legais. Credenciamento é procedimento auxiliar para hipóteses próprias. A contratação direta exige instrução com justificativa de preço e escolha, entre outros elementos. Uma única marca conhecida ou uma demonstração comercial não comprovam exclusividade.\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "tipo": "pratica",
+     "fontes": [
+      "C-N02"
+     ]
+    },
+    {
+     "titulo": "Contratualização hospitalar",
+     "texto": "3. Na contratualização hospitalar, leia instrumento e documento descritivo. Identifique metas, indicadores e comissão de acompanhamento. Pode haver parcela pré-fixada, parte pós-fixada por produção autorizada e orçamento global conforme ajuste. O valor do SIGTAP precisa ser lido junto do contrato e da fonte. A adoção de tabela diferenciada pelo gestor, na hipótese do art. 1140, exige recursos próprios estaduais ou municipais. Um incentivo federal específico segue seu ato.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/5858.html\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/4789.html",
+     "tipo": "norma",
+     "fontes": [
+      "C-N06",
+      "C-N07"
+     ]
+    },
+    {
+     "titulo": "Certificação beneficente",
+     "texto": "4. A Certificação de Entidades Beneficentes de Assistência Social (CEBAS) relaciona-se à imunidade de contribuições sociais sob requisitos legais. Na saúde, há vias distintas de certificação. A via por prestação ao SUS exige instrumento e comprovação anual. A certificação por si só não gera crédito por internação.\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp187.htm",
+     "tipo": "norma",
+     "fontes": [
+      "C-N05"
+     ]
+    },
+    {
+     "titulo": "Terceirização e organizações sociais",
+     "texto": "5. Terceirização exige especificação do serviço, responsável técnico quando cabível, escalas e fiscalização. A contratação de organização social (OS) exige analisar qualificação, seleção objetiva, lei do ente, custos e metas. A responsabilidade pública pela garantia do serviço permanece.\nhttps://www.planalto.gov.br/ccivil_03/leis/l9637.htm\nhttps://portal.tcu.gov.br/data/files/B2/17/4C/F4/363965105F3FD1652A2818A8/__%20023.410.pdf#page=17\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+     "tipo": "norma",
+     "fontes": [
+      "C-N03",
+      "C-N09",
+      "C-N02"
+     ]
+    },
+    {
+     "titulo": "Quem recebe e qual prova exigir",
+     "texto": "Agente | Instrumento e remuneração | Quem confere e risco prioritário | Fonte\n\nHospital público direto | Orçamento do ente, folha e compras. Produção alimenta o gestor | Direção, controle interno e auditoria. Evitar contar produção como nova receita automática\nhttps://www.planalto.gov.br/ccivil_03/leis/l4320.htm\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/programacao-regulacao-controle-e-financiamento-da-mac/financiamento-da-media-e-alta-complexidades-mac\n\nFilantrópico | Contrato ou convênio cabível, metas, produção e incentivos | Gestor, comissão, auditoria e certificador em sua competência. Verificar produção duplicada e compromissos SUS\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/5858.html\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp187.htm\n\nHospital privado contratado | Participação complementar formal, licitação ou credenciamento cabível, pagamento medido | Fiscal e gestor. Evitar cobrança simultânea do paciente e do SUS pelo mesmo atendimento coberto\nhttps://www.planalto.gov.br/ccivil_03/leis/l8080.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm\n\nOrganização social | Contrato de gestão com programa, metas e cronograma | Órgão supervisor e comissão de avaliação. Verificar custos, partes relacionadas e metas sem evidência\nhttps://www.planalto.gov.br/ccivil_03/leis/l9637.htm\nhttps://portal.tcu.gov.br/data/files/B2/17/4C/F4/363965105F3FD1652A2818A8/__%20023.410.pdf#page=17\n\nConsórcio público | Protocolo ratificado, contrato de rateio e, se aplicável, contrato de programa | Entes, assembleia e tribunal competente. Separar rateio de compra de vagas e evitar despesa genérica\nhttps://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm\n\nLaboratório | Contrato ou credenciamento, conforme objeto. Medição por exame elegível e laudo | Fiscal, responsável técnico e controle da produção. Checar amostra, resultado, repetição e pagamento\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm\nhttps://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-pmae-registro-da-producao-controle-e-avaliacao.pdf/%40%40download/file#page=35\n\nFornecedor de insumos | Licitação, eventual registro de preços, contrato ou instrumento equivalente e entrega | Fiscal, almoxarifado e farmácia. Lote, validade, unidade, preço e entrega inferior\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm\nhttps://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/337e0a7f-4a04-4384-9b0c-69d7e3be586a/content#page=1\n\nEmpresa de software | Licença, serviço em nuvem, suporte e implantação segundo contrato | Fiscal técnico, gestor e encarregado de dados. Testar migração, exportação, trilha de acessos, continuidade e aceite\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm\n\nConsultoria | Escopo, entregas e marcos de pagamento. Inexigibilidade somente se preenchidos os requisitos | Fiscal e controle interno. Relatório genérico, pagamento duplicado e conflito de interesses\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt3992_28_12_2017.html",
+     "tipo": "pratica",
+     "fontes": [
+      "C-N01",
+      "C-N02",
+      "C-N03",
+      "C-N04",
+      "C-N05",
+      "C-N06",
+      "C-N08",
+      "C-N09",
+      "C-N10",
+      "B-N01"
+     ]
+    },
+    {
+     "titulo": "Prática documentada",
+     "texto": "O TCU apontou a necessidade de demonstrar por que transferir gestão a uma OS seria vantajoso. A CGU documentou conluio e documentos falsos em insumos hospitalares, conforme decisões e nota institucional explicativa. O DenaSUS encontrou falhas de comprovação em procedimentos oncológicos. Relatório de auditoria pode gerar recomendações e apuração. A sanção exige processo próprio.\nhttps://portal.tcu.gov.br/data/files/B2/17/4C/F4/363965105F3FD1652A2818A8/__%20023.410.pdf#page=17\nhttps://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/337e0a7f-4a04-4384-9b0c-69d7e3be586a/content#page=1\nhttps://www.gov.br/cgu/pt-br/assuntos/noticias/2024/01/cgu-aplica-sancoes-anticorrupcao-a-tres-empresas-da-area-de-saude\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/auditorias/raint/relatorio-anual-de-auditoria-interna-raint-2025.pdf/%40%40download/file#page=11",
+     "tipo": "pratica",
+     "fontes": [
+      "C-N09",
+      "C-N10"
+     ]
+    },
+    {
+     "titulo": "Interpretação e exemplo prático",
+     "texto": "No aceite de uma migração, exija totais por unidade e mês antes e depois, amostra com histórico, relatório de rejeições, restauração testada e extração legível. Se um exame aparece em duas bases, confira identificador da solicitação, coleta e laudo antes de pagar ou glosar.",
+     "tipo": "interpretacao",
+     "fontes": [
+      "C-N02",
+      "C-N08"
+     ]
+    }
+   ],
+   "perguntas": [
+    {
+     "pergunta": "CEBAS paga mensalidade?",
+     "resposta": "Não. É certificação ligada à imunidade."
+    },
+    {
+     "pergunta": "Uma ata de preços gera pagamento?",
+     "resposta": "Não. Exija contratação, entrega e liquidação."
+    },
+    {
+     "pergunta": "OS elimina o dever do gestor?",
+     "resposta": "O poder público continua responsável por resultados e supervisão."
+    },
+    {
+     "pergunta": "É permitido complementar tabela local com qualquer repasse?",
+     "resposta": "O art. 1140 exige fonte própria na sua hipótese."
+    },
+    {
+     "pergunta": "Qual prova é melhor que uma tela de exame concluído?",
+     "resposta": "Solicitação, execução, laudo e rastreio até a medição, em conjunto."
+    }
+   ],
+   "lacunas": [
+    "Os exemplos documentam riscos recorrentes, sem ranking estatístico nacional. Decisão individual sancionadora do DenaSUS para os casos da ação de oncologia é NÃO CONFIRMADO. É preciso verificar a lei local de OS, os aditivos e a norma de cada incentivo."
+   ]
+  },
+  {
+   "id": "D",
+   "titulo": "Regulação e listas de espera",
+   "resumo": "A fila tem prioridade clínica, vulnerabilidade, tempo e oferta pactuada. A Política Nacional de Regulação em Saúde do SUS (PNR-SUS) exige meios de acompanhamento individual e publicidade geral. O projeto de lei sobre listas ainda aparece em tramitação. O município já tem deveres de transparência.",
+   "secoes": [
+    {
+     "titulo": "Entrada pela UBS",
+     "texto": "1. Na UBS, o profissional avalia o caso, registra hipótese, sinais de alerta, exames já realizados, tratamentos e pergunta clínica. Confira telefone, unidade e protocolo. Urgência exige fluxo próprio. Guarde data do pedido, inclusão eletrônica e eventuais devoluções separadamente.\nhttps://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "pratica",
+     "fontes": [
+      "A-N05",
+      "D-N01"
+     ]
+    },
+    {
+     "titulo": "Regulação e autorização",
+     "texto": "2. A unidade formula a solicitação. A central atua conforme sua abrangência, carteira, protocolo e grade de referências. O profissional regulador habilitado para o caso avalia critérios, pode solicitar complementação ou reclassificar com justificativa. A autoridade autorizadora depende do procedimento e do desenho local. A equipe administrativa executa agendamento dentro das permissões. Acolhimento clínico, análise regulatória e autorização financeira são atos distintos.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "pratica",
+     "fontes": [
+      "D-N01"
+     ]
+    },
+    {
+     "titulo": "Referências entre municípios",
+     "texto": "3. A Programação Pactuada e Integrada (PPI) registra referências entre municípios. Consulte o pacto regional aplicável, o executor, a especialidade, a população de origem, os limites físicos, financeiros e a oferta efetivamente liberada. Um limite financeiro anual sozinho não informa quantas vagas mensais estão livres.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/saes/2022/prc0001_31_03_2022_comp.html\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "pratica",
+     "fontes": [
+      "D-N03",
+      "D-N01"
+     ]
+    },
+    {
+     "titulo": "Consulta, exame e cirurgia",
+     "texto": "4. O prestador confirma a consulta, executa e devolve o plano à UBS. Um exame pode depender de outra autorização. Cirurgia eletiva pode exigir avaliação do cirurgião, pré-operatório, disponibilidade de sala, leito e material. Registre cada pendência, quem ficou responsável e qual etapa terminou.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "pratica",
+     "fontes": [
+      "D-N01"
+     ]
+    },
+    {
+     "titulo": "Tratamento Fora de Domicílio",
+     "texto": "5. Tratamento Fora de Domicílio (TFD). Esgotadas as opções locais, confirme referência pactuada, data e horário. Médico assistente vinculado ao SUS solicita e comissão designada pelo gestor autoriza. Transporte, alimentação e pernoite dependem da regra e orçamento. Acompanhante exige justificativa médica. A restrição federal de pagamento em região metropolitana importa para Ribeirão das Neves e Belo Horizonte. Verifique também transporte sanitário local, que tem regime próprio.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/saes/2022/prc0001_31_03_2022_comp.html\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "norma",
+     "fontes": [
+      "D-N03",
+      "D-N01"
+     ]
+    },
+    {
+     "titulo": "SISREG, e-SUS Regulação e SUSfácilMG",
+     "texto": "6. Sistemas. O Sistema Nacional de Regulação (SISREG) é substituído gradualmente pelo e-SUS Regulação. Para migração assistida, o MS informa que migra solicitações pendentes. Preserve o histórico e reconcilie totais por etapa. Em MG, o tutorial SUSfácilMG consultado trata da internação e transferência. Não presuma que mostre a posição de toda consulta municipal.\nhttps://webatendimento.saude.gov.br/faq/esusregulacao\nhttps://www.saude.mg.gov.br/wp-content/uploads/2023/12/Tutorial-SUSfacilMG-Estabelecimento-Solicitante-3fa.pdf#page=5",
+     "tipo": "pratica",
+     "fontes": [
+      "D-N02"
+     ]
+    },
+    {
+     "titulo": "Integração com a RNDS",
+     "texto": "7. A Rede Nacional de Dados em Saúde (RNDS) recebe dados no Modelo de Informação da Regulação Assistencial (MIRA). O MS prevê SISREG, e-SUS Regulação, e-SUS Captação de Filas e soluções próprias ou contratadas integradas. Informar os pedidos é obrigatório. A orientação ministerial ressalva a informação de status internado ou atendido e a data de execução. O art. 9º da Portaria 6.656 prevê plano de implementação próprio e possível impedimento de adesão a programas de cirurgias eletivas se o prazo de envio for descumprido. Confira esse instrumento separadamente do plano da PNR-SUS. Teste inclusão, atualização, cancelamento, reclassificação e rejeição de mensagens.\nhttps://www.gov.br/saude/pt-br/composicao/saes/drac/regulacao/regulacao-do-acesso/compartilhamento-de-dados-com-a-rnds\nhttps://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-6.656-de-7-de-marco-de-2025-616482574\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "norma",
+     "fontes": [
+      "D-N01",
+      "D-N02"
+     ]
+    },
+    {
+     "titulo": "Diagnóstico da fila",
+     "texto": "8. Diagnóstico. Estoque final = estoque inicial + novos pedidos + reaberturas − atendidos − outras baixas válidas. Separe falta à consulta, vaga que ninguém marcou, cancelamento do serviço, pedido devolvido e ausência de oferta. Compare pessoas únicas com solicitações distintas. Antes de unificar, confira lateralidade, episódio, especialidade e indicação. Registre quem corrigiu e por quê.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "interpretacao",
+     "fontes": [
+      "D-N01"
+     ]
+    },
+    {
+     "titulo": "Consulta pelo cidadão",
+     "texto": "9. Consulta pelo cidadão. Peça à UBS ou central protocolo, data de entrada, prioridade, pendência, posição se disponível e data de atualização. Verifique portal local e Meu SUS Digital onde houver integração. Se o pedido sumiu, protocole solicitação pela ouvidoria. Para estatísticas, use a Lei de Acesso à Informação (LAI) e solicite dados agregados. Não divulgue nome, diagnóstico ou identificador pessoal em lista pública.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477\nhttps://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+     "tipo": "pratica",
+     "fontes": [
+      "D-N01",
+      "D-N04",
+      "C-N08"
+     ]
+    },
+    {
+     "titulo": "Agora Tem Especialistas",
+     "texto": "10. O Agora Tem Especialistas combina estratégias. Uma Oferta de Cuidados Integrados (OCI) reúne etapas para resolver uma necessidade clínica. Confira procedimento principal, obrigatórios e compatíveis, instrumento, prazo da oferta e regra de conclusão. No componente de créditos, o hospital aderente presta atendimento validado e pode compensar tributos federais. O limite financeiro de ambulatório e cirurgia é outra rubrica.\nhttps://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15233.htm\nhttps://www.gov.br/saude/pt-br/composicao/saes/agora-tem-especialistas/componente-ambulatorial/tabelas-de-valoracao/tabela-de-valoracao-oci.pdf#page=2\nhttps://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2024/manual-pmae-registro-da-producao-controle-e-avaliacao.pdf/%40%40download/file#page=35\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723",
+     "tipo": "norma",
+     "fontes": [
+      "D-N05",
+      "D-N06"
+     ]
+    },
+    {
+     "titulo": "Prática documentada",
+     "texto": "O plano pactuado e a ata demonstram implantação institucional. O balanço oficial distingue produção de 2025 e projeção de 2026. Ele não permite atribuir toda variação ao programa nem inferir redução da fila municipal. Para medir acesso, compare tempos medianos e o percentil 90 por prioridade e especialidade, incluindo quem ainda espera.\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2026/abril/resumo-executivo-4a-reuniao-ordinaria.pdf#page=6\nhttps://www.gov.br/saude/pt-br/composicao/saes/drac/regulacao-do-acesso/publicacoes/plano-operativo-da-pnrs-do-sus.pdf/%40%40download/file#page=1\nhttps://www.gov.br/saude/pt-br/assuntos/balancos/2026/agora-tem-especialistas/agora-tem-especialistas",
+     "tipo": "pratica",
+     "fontes": [
+      "D-N01",
+      "D-N05"
+     ]
+    },
+    {
+     "titulo": "Interpretação e exemplo prático",
+     "texto": "Fila fictícia de 300 pedidos. Entram 80, são atendidos 60 e há 5 cancelamentos válidos. Restam 315. Se houve 10 faltas e todos os faltosos permanecem aguardando, não subtraia 10 de novo. Para o painel público, sugiro total por serviço, data-base, entradas, saídas e tempos por prioridade. O art. 38 exige publicidade de listas e tempos médios, mas não fixa literalmente um campo universal de total ou uma posição imutável.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "interpretacao",
+     "fontes": [
+      "D-N01"
+     ]
+    }
+   ],
+   "perguntas": [
+    {
+     "pergunta": "Um caso novo pode passar à frente?",
+     "resposta": "Sim, por risco ou vulnerabilidade conforme protocolo, com justificativa."
+    },
+    {
+     "pergunta": "Qual sistema substitui gradualmente o SISREG?",
+     "resposta": "e-SUS Regulação."
+    },
+    {
+     "pergunta": "A integração obriga trocar o sistema contratado?",
+     "resposta": "A orientação admite sistema próprio ou contratado integrado à RNDS."
+    },
+    {
+     "pergunta": "O limite zero de MT extingue todo o programa no estado?",
+     "resposta": "Não. A linha se refere aos dois componentes especificados em 2026."
+    },
+    {
+     "pergunta": "O enunciado 93 é uma lei de prazo máximo?",
+     "resposta": "Não. É orientação interpretativa. Procure normas específicas e reavalie risco."
+    }
+   ],
+   "lacunas": [
+    "Texto consolidado do enunciado após a VIII Jornada, portal único de posição em todos os municípios mineiros e cota por município sem pacto identificado são NÃO CONFIRMADO. A tabela ministerial de OCI foi aberta. A consulta direta de uma competência de dezembro no SIGTAP não foi confirmada. Não use o valor isolado para faturar."
+   ]
+  },
+  {
+   "id": "E",
+   "titulo": "Ministério Público, controle e Justiça",
+   "resumo": "Uma representação pode gerar apuração, solução consensual ou ação. Os prazos são de atos distintos. Para responder bem, identifique o procedimento, o pedido e a autoridade competente. Em medicamentos, separe direito material, competência judicial, custeio e ressarcimento.",
+   "secoes": [
+    {
+     "titulo": "MP e Defensoria",
+     "texto": "1. O Ministério Público (MP) estadual atua em interesses coletivos e individuais indisponíveis sob sua atribuição, inclusive serviços municipais. O Ministério Público Federal (MPF) trata das matérias federais de sua atribuição. A origem federal de uma parcela do SUS isoladamente não resolve todas as questões de competência. A Defensoria presta assistência jurídica e pode ajuizar ação coletiva.\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html\nhttps://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm\nhttps://www.planalto.gov.br/ccivil_03/leis/l8625.htm\nhttps://planalto.gov.br/ccivil_03/leis/lcp/lcp75.htm",
+     "tipo": "norma",
+     "fontes": [
+      "E-N01",
+      "E-N02",
+      "E-N03"
+     ]
+    },
+    {
+     "titulo": "Controle externo, controle interno e auditoria",
+     "texto": "2. TCU e tribunal de contas estadual (TCE) atuam no controle externo das respectivas contas e recursos. A CGU faz controle interno federal e responsabilização administrativa dentro de suas atribuições. O DenaSUS audita a aplicação e a assistência. O conselho acompanha políticas e contas, sem expedir ordens judiciais. Um mesmo atendimento pode ser examinado por diferentes órgãos.\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://portal.tcu.gov.br/data/files/B2/17/4C/F4/363965105F3FD1652A2818A8/__%20023.410.pdf#page=17\nhttps://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/337e0a7f-4a04-4384-9b0c-69d7e3be586a/content#page=1\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/auditorias/raint/relatorio-anual-de-auditoria-interna-raint-2025.pdf/%40%40download/file#page=11\nhttps://www.planalto.gov.br/ccivil_03/leis/l8142.htm",
+     "tipo": "norma",
+     "fontes": [
+      "E-N01",
+      "A-N04",
+      "C-N09",
+      "C-N10",
+      "A-N03"
+     ]
+    },
+    {
+     "titulo": "Notícia de fato",
+     "texto": "3. A notícia de fato é a entrada da demanda. Na triagem ordinária, o membro pode colher informação preliminar imprescindível, mas há vedação de expedir requisição nessa fase. Confira o procedimento efetivo se um ofício mencionar notícia de fato. Encaminhe dúvida ao jurídico e responda no que for possível, preservando prazos.\nhttps://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3\nhttps://www.cnmp.mp.br/portal/images/noticias/2026/Dezembro/Resolucao_342_2026.pdf#page=2",
+     "tipo": "norma",
+     "fontes": [
+      "E-N04",
+      "E-N05"
+     ]
+    },
+    {
+     "titulo": "Procedimento administrativo e inquérito civil",
+     "texto": "4. O procedimento administrativo acompanha políticas, instituições, compromissos ou direitos individuais indisponíveis nas hipóteses próprias. O inquérito civil investiga fatos para tutela coletiva. Pode haver procedimento preparatório. Esse conjunto não constitui uma sequência obrigatória. O MP pode requisitar dados na via adequada e emitir recomendação fundamentada.\nhttps://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3\nhttps://www.cnmp.mp.br/portal/images/Resolucoes/2021/Resoluo-0231.pdf#page=1\nhttps://www.cnmp.mp.br/portal/images/Resolucoes/Resolu%C3%A7%C3%A3o-164.pdf#page=4\nhttps://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm",
+     "tipo": "norma",
+     "fontes": [
+      "E-N04",
+      "E-N06",
+      "E-N07",
+      "E-N03"
+     ]
+    },
+    {
+     "titulo": "Recomendação, TAC e ação civil pública",
+     "texto": "5. Uma recomendação não tem a força de sentença. O termo de ajustamento de conduta (TAC) firmado gera título executivo extrajudicial. Identifique entregas, prazo, comprovação e cominação. A ação civil pública (ACP) pode buscar obrigação de fazer e liminar. Multa coercitiva e bloqueio dependem de fundamento e decisão competente. O Superior Tribunal de Justiça (STJ) admite bloqueio fundamentado se necessário em fornecimento de medicamento. Não existe dia fixo de bloqueio por fila atrasada.\nhttps://www.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-179-alt-res-326.pdf#page=2\nhttps://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm\nhttps://scon.stj.jus.br/SCON/GetPDFSelecaoJT?selecao_edicao=168#page=5",
+     "tipo": "norma",
+     "fontes": [
+      "E-N08",
+      "E-N03",
+      "E-N09",
+      "E-N17"
+     ]
+    },
+    {
+     "titulo": "Responsabilidade pessoal",
+     "texto": "6. Responsabilidade pessoal. Separe falha do serviço, dano, dever funcional, capacidade de agir, conduta e elemento subjetivo de cada gestor. Na improbidade, a Lei 14.230 exige dolo, com vontade de alcançar o resultado ilícito tipificado. O art. 10 exige dano efetivo comprovado. O art. 11 exige enquadramento em conduta prevista e requisitos específicos. Cargo, atraso isolado ou erro de sistema não bastam para concluir improbidade. Podem restar dever de corrigir, responsabilização administrativa, civil ou de contas pelos pressupostos próprios.\nhttps://www.planalto.gov.br/ccivil_03/leis/l8429.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14230.htm",
+     "tipo": "norma",
+     "fontes": [
+      "E-N10"
+     ]
+    },
+    {
+     "titulo": "Tema 6",
+     "texto": "7. Tema 6. Medicamento registrado na Agência Nacional de Vigilância Sanitária (Anvisa) e não incorporado é excepcional. Exigem-se cumulativamente negativa administrativa, ilegalidade da não incorporação pela Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec), ausência de pedido ou mora, impossibilidade de substituição, evidência científica de alto nível sobre eficácia e segurança, necessidade clínica em laudo fundamentado com tratamentos prévios e incapacidade econômica. A decisão deve examinar o ato e o apoio técnico disponível. Receita isolada é insuficiente.\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803653945#page=24",
+     "tipo": "norma",
+     "fontes": [
+      "E-N11"
+     ]
+    },
+    {
+     "titulo": "Tema 500",
+     "texto": "8. Tema 500. Medicamento experimental não é exigível pela regra. Sem registro, a exceção demanda mora irrazoável, pedido de registro no país, salvo a ressalva para órfãos de doenças raras ou ultrarraras, registro em agência estrangeira de referência e falta de substituto registrado. A demanda de medicamento sem registro deve ser dirigida contra a União.\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=766743748#page=24",
+     "tipo": "norma",
+     "fontes": [
+      "E-N11"
+     ]
+    },
+    {
+     "titulo": "Temas 698, 793 e 1033",
+     "texto": "9. Tema 698 permite intervenção diante de ausência ou deficiência grave de política pública, em regra fixando fins e exigindo plano ou meios da administração. Tema 793 reconhece solidariedade dos entes, com direcionamento judicial conforme a repartição de competências e ressarcimento. Tema 1033 aplica ao atendimento privado imposto judicialmente o critério de ressarcimento usado quando o SUS atende beneficiários de planos. Não transforma a cobrança privada unilateral em preço devido.\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=795868497#page=11\nhttps://portal.stf.jus.br/processos/downloadPeca.asp?ext=.pdf&id=15352750338#page=12\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=801732225#page=2",
+     "tipo": "norma",
+     "fontes": [
+      "E-N12"
+     ]
+    },
+    {
+     "titulo": "Tema 1234 e competência",
+     "texto": "10. Tema 1234. Primeiro identifique registro, incorporação para a indicação, política específica e data do processo. Para medicamento registrado não incorporado, a competência considera o custo anual pelo Preço Máximo de Venda ao Governo (PMVG), alíquota zero, da Câmara de Regulação do Mercado de Medicamentos (CMED). Sem indicação de marca e com alternativas do mesmo princípio, use o menor aplicável. Na cumulação, some apenas os não incorporados para esse teste. Verifique modulação antes de redirecionar processo antigo.\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803621438#page=9\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803653945#page=24",
+     "tipo": "norma",
+     "fontes": [
+      "E-N13"
+     ]
+    },
+    {
+     "titulo": "Ressarcimento e oncologia",
+     "texto": "11. Depois examine quem pagou e o desembolso. A Portaria 6.212 trata de ressarcimento administrativo e prevê hipóteses próprias para incorporados, como grupos 1A e 1B do CEAF, CESAF e hipótese delimitada do CBAF. No grupo 1B e no básico, há ressalva de ausência ou insuficiência de financiamento federal. Para oncologia incorporada, o item 6.2 reserva à Justiça Federal a aquisição centralizada pelo MS e à estadual negociação nacional e aquisição descentralizada.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6212_20_12_2024.html\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=802575913#page=12",
+     "tipo": "norma",
+     "fontes": [
+      "E-N14",
+      "E-N13"
+     ]
+    },
+    {
+     "titulo": "Súmulas Vinculantes 60 e 61",
+     "texto": "12. As Súmulas Vinculantes (SV) 60 e 61 remetem, respectivamente, aos acordos e fluxos do Tema 1234 e aos requisitos do Tema 6. Não basta selecionar o ente pagador pelo custo mensal de uma caixa.\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803653945#page=24\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=802575913#page=12",
+     "tipo": "norma",
+     "fontes": [
+      "E-N11",
+      "E-N13"
+     ]
+    },
+    {
+     "titulo": "Prática documentada",
+     "texto": "O acórdão consultado reproduz o item 3.5, que mantém 80% nos casos oncológicos posteriores até nova pactuação na CIT chancelada pelo STF. A portaria previa revisão administrativa. A redação judicial diz posteriores a 10 de junho, enquanto a administrativa inclui a própria data. Se o protocolo é exatamente desse dia, documente o enquadramento jurídico.\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=802575913#page=12\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+     "tipo": "pratica",
+     "fontes": [
+      "E-N13",
+      "E-N15"
+     ]
+    },
+    {
+     "titulo": "Interpretação e exemplo prático",
+     "texto": "Ofício sobre fila de cardiologia. 1) Registre número do expediente, recebimento, fundamento e prazo. Designe responsável e comunique a procuradoria. 2) Congele a extração com data, critérios, unidades, motivo de baixa e identificação do sistema. 3) Responda item por item com estoque, entradas, atendidos, devolvidos, prioridade, tempos, oferta e contrato. Explique divergências entre listas. 4) Anexe pactos, atas pertinentes, protocolo de risco, plano corretivo com responsáveis, indicadores e datas realistas. 5) Separe dados pessoais em anexo restrito, com fundamento e canal seguro. 6) Se faltar prova, entregue a parte disponível e peça dilação motivada antes do vencimento. Só considere prorrogado quando deferido. Guarde o protocolo.\nhttps://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm\nhttps://planalto.gov.br/ccivil_03/leis/lcp/lcp75.htm\nhttps://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477",
+     "tipo": "interpretacao",
+     "fontes": [
+      "E-N02",
+      "E-N03",
+      "C-N08",
+      "D-N01"
+     ]
+    }
+   ],
+   "perguntas": [
+    {
+     "pergunta": "A recomendação equivale ao TAC?",
+     "resposta": "Não. O TAC pode ser executado como título extrajudicial."
+    },
+    {
+     "pergunta": "É sempre possível contar dez dias corridos?",
+     "resposta": "Não. Confira a base e o ato. As duas regras tabeladas usam dias úteis."
+    },
+    {
+     "pergunta": "Exatamente sete mínimos entram nos 65%?",
+     "resposta": "Não. O limite inferior é aberto."
+    },
+    {
+     "pergunta": "Exatamente 210 mínimos entram na faixa intermediária?",
+     "resposta": "Não. Na regra geral já atingem o limiar federal."
+    },
+    {
+     "pergunta": "O prefeito responde automaticamente por uma fila longa?",
+     "resposta": "Não. É necessária análise individual, sem afastar a obrigação pública de corrigir o serviço."
+    }
+   ],
+   "lacunas": [
+    "A LC 75 traz teto e a Lei de ACP traz piso em seus respectivos âmbitos. Não combine mecanicamente os textos. Verifique também atos do MP de Minas Gerais. O art. 10 da Lei de ACP trata de recusa, atraso ou omissão de dados técnicos indispensáveis requisitados, não de qualquer atraso. Datas originais e modulações integrais de todos os julgamentos e eventual acordo posterior sobre 75% são NÃO CONFIRMADO. Os documentos do STF vinculados incluem decisões posteriores que reproduzem as teses."
+   ]
+  },
+  {
+   "id": "F",
+   "titulo": "Planejamento e prestação de contas",
+   "resumo": "O Plano de Saúde dá direção. A programação distribui metas no ano. O orçamento autoriza a despesa. Os relatórios mostram execução, oferta e resultados. Em julho de 2026 a redação dos artigos de planejamento da PRC 1 mudou. Confira a numeração antes de reutilizar um modelo municipal antigo.",
+   "secoes": [
+    {
+     "titulo": "Plano de Saúde e PPA",
+     "texto": "1. Plano de Saúde (PS). Analise território e necessidades, pactue diretrizes e escreva objetivos, metas com linha de base, indicadores, fontes e responsáveis. Alinhe ao Plano Plurianual (PPA), que organiza programas governamentais de médio prazo.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+     "tipo": "norma",
+     "fontes": [
+      "F-N05",
+      "F-N01"
+     ]
+    },
+    {
+     "titulo": "Programação e orçamento",
+     "texto": "2. Programação Anual de Saúde (PAS). Anualize metas e recursos. Encaminhe ao conselho antes do envio do projeto da Lei de Diretrizes Orçamentárias (LDO), que orienta a Lei Orçamentária Anual (LOA). A LOA estima receitas e fixa despesas. Verifique o calendário municipal na Lei Orgânica, inclusive no primeiro ano do mandato.\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+     "tipo": "norma",
+     "fontes": [
+      "F-N03",
+      "F-N05",
+      "F-N01"
+     ]
+    },
+    {
+     "titulo": "RDQA",
+     "texto": "3. Relatório Detalhado do Quadrimestre Anterior (RDQA). Mostre montante e fontes, auditorias e providências, oferta e produção de toda a rede comparadas com indicadores e resultado parcial das metas e ações da PAS. Leve à audiência no Legislativo e ao conselho. A comprovação de um ato não substitui a do outro.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
+     "tipo": "norma",
+     "fontes": [
+      "F-N05",
+      "F-N03"
+     ]
+    },
+    {
+     "titulo": "Relatório de Gestão e DigiSUS",
+     "texto": "4. Relatório Anual de Gestão (RAG), chamado Relatório de Gestão (RG) no art. 100 atualizado. Consolide resultados, explique o desvio de metas, inclua execução e recomendações. O conselho emite parecer conclusivo. O DigiSUS Gestor – Módulo Planejamento (DGMP) é obrigatório para estados, DF e municípios. Registro eletrônico não dispensa apresentação aos colegiados.\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html",
+     "tipo": "norma",
+     "fontes": [
+      "F-N04",
+      "F-N05"
+     ]
+    },
+    {
+     "titulo": "SIOPS e RREO",
+     "texto": "5. No Sistema de Informações sobre Orçamentos Públicos em Saúde (SIOPS), a contabilidade apura receitas, despesas e mínimos. A autoridade de saúde responde pela declaração e homologação. O Relatório Resumido da Execução Orçamentária (RREO) é fiscal. Guarde recibos, reconcilie divergências e retifique formalmente.\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/siops/entrega-de-dados\nhttps://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7827.htm",
+     "tipo": "norma",
+     "fontes": [
+      "F-N03",
+      "F-N06",
+      "F-N02"
+     ]
+    },
+    {
+     "titulo": "Calendário de trabalho",
+     "texto": "Momento | Entrega e responsável | Se houver atraso | Fonte\n\nInício do ciclo | Gestão de saúde prepara PS articulado ao PPA e encaminha ao conselho | Regularizar aprovação e inserção, justificar impacto no orçamento. Plano é condição relevante para repasses\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\n\nAntes do envio da LDO | Gestor submete PAS do ano seguinte ao conselho | Recompor a tramitação e documentar compatibilidade. Atraso não equivale por si só a bloqueio automático\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\n\nAté o fim de fevereiro | Gestor apresenta RDQA de setembro a dezembro anterior e envia ao conselho | Providenciar audiência, remessa e registro, sem retroagir atas\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\n\nAté 30 de março | Gestor envia RG anterior ao conselho | Formalizar pendência, regularizar e dar publicidade ao parecer, sujeito ao controle\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\n\nAté o fim de maio e de setembro | Gestor apresenta RDQA de janeiro–abril e de maio–agosto, respectivamente | Verificar lacunas e corrigir metas ou programação futura\nhttps://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\n\nApós cada bimestre | Contabilidade e autoridade responsável por RREO e SIOPS | Observar notificações e requisitos do Decreto 7.827. Regularizar transmissão e homologação\nhttps://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7827.htm\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/siops/entrega-de-dados\n\nAo receber PS e RG | Conselho aprecia, justifica e registra parecer | Providenciar pauta, eventual prorrogação motivada e ciência do gestor\nhttps://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html\n\nNo calendário da Lei Orgânica | Executivo envia projetos orçamentários, Câmara aprecia | Consultar jurídico e regras de execução provisória na LDO. Não assumir fração mensal automática\nhttps://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+     "tipo": "pratica",
+     "fontes": [
+      "F-N01",
+      "F-N02",
+      "F-N03",
+      "F-N04",
+      "F-N05",
+      "F-N06"
+     ]
+    },
+    {
+     "titulo": "Prática documentada",
+     "texto": "O MS publica aviso por versão e bimestre do SIOPS. O prazo de disponibilização do sistema, o prazo fiscal e eventual prorrogação específica precisam ser registrados em campos diferentes.\nhttps://portalfns.saude.gov.br/siops-para-transmissao-de-dados-do-sistema-para-o-5o-bimestre-de-2026-ja-esta-disponivel/\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/siops/entrega-de-dados",
+     "tipo": "pratica",
+     "fontes": [
+      "F-N06"
+     ]
+    },
+    {
+     "titulo": "Interpretação e exemplo prático",
+     "texto": "Município fictício de 30 mil habitantes. Na PAS, programe 1.200 consultas anuais, das quais 400 no primeiro quadrimestre. Se realizou 310, informe no RDQA cumprimento de 77,5% da meta do período, diferença de 90 e motivo documentado. Compare com produção aprovada e saldo de pedidos. Registre medida corretiva, responsável e data para reavaliação. Números ilustrativos.",
+     "tipo": "interpretacao",
+     "fontes": [
+      "F-N03",
+      "F-N05"
+     ]
+    }
+   ],
+   "perguntas": [
+    {
+     "pergunta": "RG de 2026 vai ao conselho quando?",
+     "resposta": "Até 30/03/2027."
+    },
+    {
+     "pergunta": "O prazo do conselho é o mesmo?",
+     "resposta": "Não. Apreciação tem prazo próprio."
+    },
+    {
+     "pergunta": "Posso usar a data federal da LDO automaticamente?",
+     "resposta": "Consulte a Lei Orgânica e o calendário local."
+    },
+    {
+     "pergunta": "DigiSUS substitui audiência?",
+     "resposta": "Não, preserve as duas evidências."
+    },
+    {
+     "pergunta": "O mínimo faltante desaparece no exercício seguinte?",
+     "resposta": "O art. 25 da LC 141 prevê acréscimo da diferença ao mínimo subsequente, sem prejuízo das medidas cabíveis."
+    }
+   ],
+   "lacunas": [
+    "Calendário legislativo de um município específico e eventuais prorrogações por indisponibilidade são NÃO CONFIRMADO. Antecipe entregas que caiam em fim de semana. O exemplo usa a data civil, sem presumir prorrogação. Não há uma penalidade única para todos os atrasos."
+   ]
+  },
+  {
+   "id": "G",
+   "titulo": "Rotina de atualização",
+   "resumo": "Seleção editorial por impacto na implantação, no orçamento e no controle. Cada linha indica um marco e uma consequência prática. A data é a do ato ou do evento indicado. A competência de aplicação pode começar depois.",
+   "secoes": [
+    {
+     "titulo": "Segunda-feira",
+     "texto": "1. Segunda-feira, consulte o Diário Oficial da União, as consolidações e as pautas da CIT. Busque por número da norma, nome do programa e expressões como altera, revoga e efeitos financeiros.\nhttps://www.in.gov.br/consulta\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/institucional/legislacao/como-consultar/normas-consolidadas\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2026/abril/resumo-executivo-4a-reuniao-ordinaria.pdf#page=6",
+     "tipo": "interpretacao",
+     "fontes": [
+      "A-N06",
+      "A-N07",
+      "A-N08",
+      "A-N09"
+     ]
+    },
+    {
+     "titulo": "Terça-feira",
+     "texto": "2. Terça-feira, compare a competência de cadastro e produção com o pagamento no FNS. Verifique notas de indicadores de APS e nova versão da tabela de procedimentos.\nhttps://portalfns.saude.gov.br/consultas/\nhttps://www.gov.br/saude/pt-br/composicao/saps/publicacoes/fichas-tecnicas/equipe-de-atencao-primaria-e-saude-da-familia\nhttps://webatendimento.saude.gov.br/faq/sigtap",
+     "tipo": "interpretacao",
+     "fontes": [
+      "B-N06",
+      "B-N08"
+     ]
+    },
+    {
+     "titulo": "Quarta-feira",
+     "texto": "3. Quarta-feira, procure deliberação da CIB mineira, resolução correspondente e anexo retificado. Teste a alteração com uma unidade e um caso limítrofe.\nhttps://www.saude.mg.gov.br/estruturacao-e-financiamento-da-atencao-primaria-a-saude/\nhttps://www.saude.mg.gov.br/operamais/atosnormativos/",
+     "tipo": "interpretacao",
+     "fontes": [
+      "B-N18",
+      "B-N19"
+     ]
+    },
+    {
+     "titulo": "Quinta-feira",
+     "texto": "4. Quinta-feira, revise temas do STF, resoluções do CNMP e achados de controle. Registre se o documento é proposta, decisão, norma publicada ou guia.\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803653945#page=24\nhttps://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=802575913#page=12\nhttps://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/auditorias/raint/relatorio-anual-de-auditoria-interna-raint-2025.pdf/%40%40download/file#page=11",
+     "tipo": "interpretacao",
+     "fontes": [
+      "E-N11",
+      "E-N13",
+      "E-N04"
+     ]
+    },
+    {
+     "titulo": "Sexta-feira",
+     "texto": "5. Sexta-feira, publique internamente uma ficha de mudança com artigo anterior e novo, vigência, competência, processo afetado, parâmetro, evidência de teste, responsável e data de revisão. Use ambiente de testes e casos fictícios.",
+     "tipo": "interpretacao",
+     "fontes": []
+    },
+    {
+     "titulo": "Prática documentada",
+     "texto": "Em MG a resolução inicial do Opera Mais foi atualizada várias vezes no mesmo exercício. A página temática permite identificar os atos posteriores, e a resolução de outubro altera o valor e os anexos. Uma busca apenas pelo texto de abril resultaria em orçamento desatualizado.\nhttps://www.saude.mg.gov.br/operamais/atosnormativos/\nhttps://www.saude.mg.gov.br/wp-content/uploads/2026/11/Res-11717-SUBRAS-Altera-Res-11.010_Opera_-1.pdf",
+     "tipo": "pratica",
+     "fontes": [
+      "B-N19"
+     ]
+    },
+    {
+     "titulo": "Interpretação e exemplo prático",
+     "texto": "Simule a mudança de quadrimestre em uma base de homologação. Para nota suficiente, preserve o pagamento de bom na transição e aplique a nota efetiva na primeira competência integral prevista. Antes de promover a versão, confira se novo ato prorrogou a regra.\nhttps://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819",
+     "tipo": "interpretacao",
+     "fontes": [
+      "B-N09"
+     ]
+    }
+   ],
+   "perguntas": [
+    {
+     "pergunta": "Uma minuta da CIT basta para alterar pagamento?",
+     "resposta": "Exija o ato aplicável e o efeito financeiro."
+    },
+    {
+     "pergunta": "Qual marco modificou a nomenclatura da APS?",
+     "resposta": "Portaria 7.799/2025."
+    },
+    {
+     "pergunta": "Qual o risco de guardar só o texto original?",
+     "resposta": "Perder alterações, anexos e efeitos posteriores."
+    },
+    {
+     "pergunta": "O que acompanhar em Minas?",
+     "resposta": "Deliberação, resolução, termos, anexos e pagamentos."
+    },
+    {
+     "pergunta": "Como fechar a semana?",
+     "resposta": "Com registro de alterações, responsáveis, testes e pendências."
+    }
+   ],
+   "lacunas": [
+    "A seleção reúne atos relacionados em alguns marcos. Para as teses judiciais de 2024 cujo dia exato não foi revalidado, informa-se o ano. Este calendário é proposta de estudo. Nenhum alerta automático foi ativado."
+   ]
+  }
+ ],
+ "normas": [
+  {
+   "id": "A-N01",
+   "norma": "CF",
+   "data": "1988-10-05",
+   "artigo": "196–200, 198 §§ 1º–3º, 7º–15",
+   "oQueDiz": "Direito, rede, financiamento, agentes, enfermagem e complementaridade",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "A-N02",
+   "norma": "Lei 8.080",
+   "data": "1990-09-19",
+   "artigo": "2º–9º, 14-A/B, 15–19, 24–26, 33, 36",
+   "oQueDiz": "Atribuições, regionalização, rede privada e planejamento ascendente",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+  },
+  {
+   "id": "A-N03",
+   "norma": "Lei 8.142",
+   "data": "1990-12-28",
+   "artigo": "1º §§ 1º–5º, 2º–4º",
+   "oQueDiz": "Participação e condições para transferências. Conferir também LC 141, art. 22",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+  },
+  {
+   "id": "A-N04",
+   "norma": "Lei Complementar (LC) 141",
+   "data": "2012-01-13",
+   "artigo": "2º–11, 14, 17–22, 24, 30–31, 36–41",
+   "oQueDiz": "Despesas elegíveis, fundos, mínimos e fiscalização",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "A-N05",
+   "norma": "Decreto 7.508",
+   "data": "2011-06-28",
+   "artigo": "2º–13, 15–19, 30–32, 33–41",
+   "oQueDiz": "Regiões, rede, planejamento, comissões e contrato organizativo",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
+  },
+  {
+   "id": "A-N06",
+   "norma": "PRC GM/MS 1",
+   "data": "2017-09-28",
+   "artigo": "1º, 97–100, 435–441",
+   "oQueDiz": "Direitos, organização, gestão e sistemas",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "A-N07",
+   "norma": "PRC GM/MS 2",
+   "data": "2017-09-28",
+   "artigo": "6º, I, anexo XXII",
+   "oQueDiz": "Políticas nacionais, incluindo a PNAB",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017h.html"
+  },
+  {
+   "id": "A-N08",
+   "norma": "PRC GM/MS 3, 4 e 5",
+   "data": "2017-09-28",
+   "artigo": "Art. 1º de cada, índice ministerial",
+   "oQueDiz": "Respectivamente redes, sistemas e ações e serviços de saúde",
+   "situacao": "vigente",
+   "lida": false,
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/institucional/legislacao/como-consultar/normas-consolidadas"
+  },
+  {
+   "id": "A-N09",
+   "norma": "PRC GM/MS 6",
+   "data": "2017-09-28",
+   "artigo": "3º, 5º, 6º, 9º–12 e desdobramentos",
+   "oQueDiz": "Financiamento e transferências",
+   "situacao": "alterada",
+   "lida": false,
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/institucional/legislacao/como-consultar/normas-consolidadas"
+  },
+  {
+   "id": "A-N10",
+   "norma": "Portaria GM/MS 2.436",
+   "data": "2017-09-21",
+   "artigo": "1º–4º, 6º–10, 12 e anexo",
+   "oQueDiz": "Atribuições da atenção básica e prioridade da Saúde da Família",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html"
+  },
+  {
+   "id": "B-N01",
+   "norma": "Lei 4.320",
+   "data": "1964-03-17",
+   "artigo": "58–65",
+   "oQueDiz": "Empenho prévio, liquidação, ordem e pagamento",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+  },
+  {
+   "id": "B-N02",
+   "norma": "LC 227",
+   "data": "2026-01-13",
+   "artigo": "170 e 182 III",
+   "oQueDiz": "Inclui distribuição do IBS na LC 141, arts. 6º e 7º",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.pdf#page=1"
+  },
+  {
+   "id": "B-N03",
+   "norma": "LC 235 e LC 239",
+   "data": "27/08/2026 e 24/11/2026",
+   "artigo": "14 II–III e §§ da primeira, 3º e 15 da segunda",
+   "oQueDiz": "Ajustes para despesas indexadas à RCL",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm"
+  },
+  {
+   "id": "B-N04",
+   "norma": "Portaria GM/MS 3.992",
+   "data": "2017-12-28",
+   "artigo": "1º, PRC 6 arts. 3º–6º",
+   "oQueDiz": "Organiza contas e vedações",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt3992_28_12_2017.html"
+  },
+  {
+   "id": "B-N05",
+   "norma": "Portaria GM/MS 828",
+   "data": "2020-04-17",
+   "artigo": "1º–2º, PRC 6 arts. 3º, 5º, 6º e 1150",
+   "oQueDiz": "Manutenção e estruturação, identificação e nomenclatura",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt0828_24_04_2020.html"
+  },
+  {
+   "id": "B-N06",
+   "norma": "Portaria GM/MS 3.493",
+   "data": "2024-04-10",
+   "artigo": "1º, PRC 6 arts. 9º–12, 12-A a 12-R, anexos XCIX, A e B, e art. 3º próprio",
+   "oQueDiz": "Componentes, equipes, parâmetros e implantação",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-N07",
+   "norma": "Portaria GM/MS 6.907",
+   "data": "2025-04-29",
+   "artigo": "1º–3º e anexos",
+   "oQueDiz": "Suspensões e transição anterior",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt6907_08_05_2025.html"
+  },
+  {
+   "id": "B-N08",
+   "norma": "Portaria GM/MS 7.799",
+   "data": "2025-08-20",
+   "artigo": "1º–7º, PRC 6 arts. 9º-A/B, 12-D/K, 84–85, 122-A/B e anexos",
+   "oQueDiz": "Equidade, novas equipes, suspensão, adicional anual",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-N09",
+   "norma": "Portaria GM/MS 10.994",
+   "data": "2026-05-13",
+   "artigo": "1º, art. 3º I–II e §§ 3º–6º da 3.493",
+   "oQueDiz": "Calendários diferentes para qualidade e vínculo",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "id": "B-N10",
+   "norma": "Portarias GM/MS 10.297 e 10.352",
+   "data": "27/02/2026 e 17/03/2026",
+   "artigo": "93 da primeira, 1º da segunda que insere art. 40-B na 8.283/2025",
+   "oQueDiz": "Veda individual e condiciona coletiva",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://portalfns.saude.gov.br/wp-content/uploads/2026/03/Portaria-GM_MS-No-10.297-DE-27-DE-fevereiro-DE-2026-Portaria-GM_MS-No-10.297-DE-27-DE-fevereiro-DE-2026-DOU-Imprensa-Nacional.pdf#page=5"
+  },
+  {
+   "id": "B-N11",
+   "norma": "Portaria GM/MS 12.252",
+   "data": "2026-09-29",
+   "artigo": "1º, 31–32, 54–56",
+   "oQueDiz": "Regras para as modalidades de 2027",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.252-de-29-de-setembro-de-2026-735410971"
+  },
+  {
+   "id": "B-N12",
+   "norma": "Lei 15.346",
+   "data": "2026-01-14",
+   "artigo": "1º–3º e anexos",
+   "oQueDiz": "Orçamento federal de 2026",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15346.htm"
+  },
+  {
+   "id": "B-N13",
+   "norma": "Portaria GM/MS 958",
+   "data": "2023-07-17",
+   "artigo": "1º, PRC 6 arts. 921 e 923 e anexos",
+   "oQueDiz": "SAMU, custeio por modalidade",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2023/prt0958_18_07_2023.html"
+  },
+  {
+   "id": "B-N14",
+   "norma": "Portaria GM/MS 7.622",
+   "data": "2025-07-17",
+   "artigo": "1º e anexo",
+   "oQueDiz": "Modificou PFVS mineiro da 6.527/2025",
+   "situacao": "nao_confirmada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7622_18_07_2025.html"
+  },
+  {
+   "id": "B-N15",
+   "norma": "Lei 14.434",
+   "data": "2022-08-04",
+   "artigo": "1º, arts. 15-A a 15-C da Lei 7.498/1986",
+   "oQueDiz": "Piso nominal da enfermagem",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14434.htm"
+  },
+  {
+   "id": "B-N16",
+   "norma": "Portaria GM/MS 12.028",
+   "data": "2026-07-24",
+   "artigo": "1º–2º, PRC 6 título IX-A, arts. 1120-A a C",
+   "oQueDiz": "Critérios de complementação",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12028_27_07_2026.html"
+  },
+  {
+   "id": "B-N17",
+   "norma": "Lei 11.350 e Decreto 12.797",
+   "data": "05/10/2006 e 23/12/2025",
+   "artigo": "9º-C §§ 3º–4º e 9º-D, decreto art. 1º, CF 198 §§ 7º–11",
+   "oQueDiz": "Agentes e mínimo nacional",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm"
+  },
+  {
+   "id": "B-N18",
+   "norma": "Resolução SES-MG 11.012",
+   "data": "2026-04-09",
+   "artigo": "1º–4º, 6º–7º, 10–11, 14–16",
+   "oQueDiz": "PEFAPS, valores e regras de aplicação",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.mpmg.mp.br/data/files/A6/E7/53/ED/C5C8D910423798D9B9A8F9C2/res_ses_11011_2026.pdf#page=2"
+  },
+  {
+   "id": "B-N19",
+   "norma": "Resoluções SES-MG 11.010 e 11.717",
+   "data": "09/04/2026 e 21/10/2026",
+   "artigo": "1º–5º da primeira, 2º–5º da segunda",
+   "oQueDiz": "Opera Mais. CIB 5.696 de 09/04/2026",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.saude.mg.gov.br/wp-content/uploads/2026/06/RESOLUCAO-CIB-11.010-2.pdf#page=1"
+  },
+  {
+   "id": "B-N20",
+   "norma": "Portaria GM/MS 10.254",
+   "data": "2026-02-23",
+   "artigo": "1º–7º e anexos I e II",
+   "oQueDiz": "Critério populacional da APS e manutenção nominal",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429"
+  },
+  {
+   "id": "B-N21",
+   "norma": "Portaria GM/MS 12.510",
+   "data": "2026-11-16",
+   "artigo": "1º–5º, anexos I–XXVII",
+   "oQueDiz": "Atualiza PFVS pela estimativa de julho de 2026",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.510-de-16-de-novembro-de-2026-744735918"
+  },
+  {
+   "id": "B-N22",
+   "norma": "Portarias GM/MS 6.942 e 9.887",
+   "data": "16/06/2025 e 29/12/2025",
+   "artigo": "PRC 6 arts. 537–539 e anexos I–II da 9.887",
+   "oQueDiz": "CBAF, valores e manutenção nominal",
+   "situacao": "vigente",
+   "lida": false,
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "C-N01",
+   "norma": "Lei 8.080",
+   "data": "1990-09-19",
+   "artigo": "18 X, 24–26 e 43",
+   "oQueDiz": "Participação complementar, contratos e gratuidade",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+  },
+  {
+   "id": "C-N02",
+   "norma": "Lei 14.133",
+   "data": "2021-04-01",
+   "artigo": "6º, 18, 23, 29, 48, 72, 74, 75, 78–79, 92, 117, 121, 140",
+   "oQueDiz": "Planejamento, seleção, terceirização, fiscalização e recebimento",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+  },
+  {
+   "id": "C-N03",
+   "norma": "Lei 9.637",
+   "data": "1998-05-15",
+   "artigo": "1º–2º, 5º–10, 17",
+   "oQueDiz": "Modelo federal de OS e controle de resultados",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm"
+  },
+  {
+   "id": "C-N04",
+   "norma": "Lei 11.107",
+   "data": "2005-04-06",
+   "artigo": "2º, 5º–6º, 8º–9º e 13",
+   "oQueDiz": "Consórcio, rateio, fiscalização e programa",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm"
+  },
+  {
+   "id": "C-N05",
+   "norma": "LC 187",
+   "data": "2021-12-16",
+   "artigo": "3º, 6º–10",
+   "oQueDiz": "Requisitos beneficentes e modalidade de prestação ao SUS",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp187.htm"
+  },
+  {
+   "id": "C-N06",
+   "norma": "Portaria GM/MS 3.410",
+   "data": "2013-12-30",
+   "artigo": "Anexo 2 do anexo XXIV da PRC 2, arts. 11–20 e 23–25",
+   "oQueDiz": "Documento descritivo, metas e financiamento",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/5858.html"
+  },
+  {
+   "id": "C-N07",
+   "norma": "Portaria GM/MS 1.606",
+   "data": "2001-09-11",
+   "artigo": "1º, PRC 6 art. 1140",
+   "oQueDiz": "Complementação de tabela diferenciada",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/4789.html"
+  },
+  {
+   "id": "C-N08",
+   "norma": "Lei 13.709",
+   "data": "2018-08-14",
+   "artigo": "5º II, 6º, 11, 23, 26, 37, 39 e 46",
+   "oQueDiz": "Lei Geral de Proteção de Dados Pessoais (LGPD), dados de saúde sensíveis",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  {
+   "id": "C-N09",
+   "norma": "Tribunal de Contas da União (TCU), Acórdão 2.057",
+   "data": "2016-08-10",
+   "artigo": "Plenário, 9.2.3 e subitens",
+   "oQueDiz": "Justificativa da OS, custo, seleção e fiscalização",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://portal.tcu.gov.br/data/files/B2/17/4C/F4/363965105F3FD1652A2818A8/__%20023.410.pdf#page=17"
+  },
+  {
+   "id": "C-N10",
+   "norma": "Controladoria-Geral da União (CGU), decisões 13 e 16",
+   "data": "2024-01-09",
+   "artigo": "Dispositivos publicados em 12/01/2024",
+   "oQueDiz": "Sanções a J T Freire e Vimed",
+   "situacao": "nao_confirmada",
+   "lida": true,
+   "url": "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/337e0a7f-4a04-4384-9b0c-69d7e3be586a/content#page=1"
+  },
+  {
+   "id": "D-N01",
+   "norma": "Portaria GM/MS 9.262",
+   "data": "2025-12-30",
+   "artigo": "1º–6º, 9º, 20–27, 29–31, 36–40, 59–61",
+   "oQueDiz": "Institui a PNR-SUS e exige gestão de listas, comunicação e publicidade",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477"
+  },
+  {
+   "id": "D-N02",
+   "norma": "Portaria GM/MS 6.656",
+   "data": "2025-03-07",
+   "artigo": "1º–6º e 9º",
+   "oQueDiz": "Regulação e compartilhamento MIRA",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-6.656-de-7-de-marco-de-2025-616482574"
+  },
+  {
+   "id": "D-N03",
+   "norma": "Portaria 55 e PRC da Secretaria de Atenção Especializada à Saúde (SAES/MS) 1",
+   "data": "24/02/1999 e 22/02/2022",
+   "artigo": "135–141 da consolidação",
+   "oQueDiz": "TFD, transporte, acompanhante e limites",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/saes/2022/prc0001_31_03_2022_comp.html"
+  },
+  {
+   "id": "D-N04",
+   "norma": "Lei 12.527",
+   "data": "2011-11-18",
+   "artigo": "7º–11 e 31",
+   "oQueDiz": "Acesso ativo, pedidos e dados pessoais",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+  },
+  {
+   "id": "D-N05",
+   "norma": "Lei 15.233",
+   "data": "2025-10-07",
+   "artigo": "1º–5º",
+   "oQueDiz": "Programa, adesão hospitalar, crédito e compensação",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15233.htm"
+  },
+  {
+   "id": "D-N06",
+   "norma": "Portaria GM/MS 12.884",
+   "data": "2026-12-23",
+   "artigo": "1º, anexo e 2º",
+   "oQueDiz": "Limites de ambulatório e cirurgia por unidade federativa",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723"
+  },
+  {
+   "id": "D-N07",
+   "norma": "Projeto de Lei (PL) 10.106/2018 → PL 418/2024",
+   "data": null,
+   "artigo": "Substitutivo da Câmara, art. 2º proposto",
+   "oQueDiz": "Amplia disciplina de publicação das listas",
+   "situacao": "nao_confirmada",
+   "lida": false,
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/162181"
+  },
+  {
+   "id": "D-N08",
+   "norma": "Conselho Nacional de Justiça (CNJ), enunciado 93",
+   "data": null,
+   "artigo": "Compilação oficial disponível em abril de 2026",
+   "oQueDiz": "Referência interpretativa para demora excessiva",
+   "situacao": "nao_confirmada",
+   "lida": true,
+   "url": "https://www.cnj.jus.br/wp-content/uploads/2026/04/enunciados-sobre-direito-da-saude-em-vigor-2.pdf#page=22"
+  },
+  {
+   "id": "E-N01",
+   "norma": "CF",
+   "data": "1988-10-05",
+   "artigo": "70–75, 127–129, 134",
+   "oQueDiz": "Controle externo, MP e Defensoria",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "E-N02",
+   "norma": "Lei 8.625 e LC 75",
+   "data": "12/02/1993 e 20/05/1993",
+   "artigo": "25–27 da lei e 6º–8º da LC",
+   "oQueDiz": "Poderes de requisição e proteção de direitos",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8625.htm"
+  },
+  {
+   "id": "E-N03",
+   "norma": "Lei 7.347",
+   "data": "1985-07-24",
+   "artigo": "5º e § 6º, 8º § 1º, 10–12",
+   "oQueDiz": "ACP, TAC, requisição, liminar e multa",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm"
+  },
+  {
+   "id": "E-N04",
+   "norma": "Conselho Nacional do Ministério Público (CNMP), Resolução 174",
+   "data": "2017-07-04",
+   "artigo": "3º–5º, 8º–12",
+   "oQueDiz": "Notícia de fato e procedimento administrativo",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3"
+  },
+  {
+   "id": "E-N05",
+   "norma": "CNMP 342",
+   "data": "2026-10-27",
+   "artigo": "1º, art. 3º da 174",
+   "oQueDiz": "Prioridade especial em medidas protetivas urgentes",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.cnmp.mp.br/portal/images/noticias/2026/Dezembro/Resolucao_342_2026.pdf#page=2"
+  },
+  {
+   "id": "E-N06",
+   "norma": "CNMP 23",
+   "data": "2007-09-17",
+   "artigo": "2º § 6º, 4º, 6º, 9º",
+   "oQueDiz": "Procedimento preparatório e inquérito civil",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.cnmp.mp.br/portal/images/Resolucoes/2021/Resoluo-0231.pdf#page=1"
+  },
+  {
+   "id": "E-N07",
+   "norma": "CNMP 164",
+   "data": "2017-03-28",
+   "artigo": "1º, 8º, 10",
+   "oQueDiz": "Recomendação e resposta fundamentada",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.cnmp.mp.br/portal/images/Resolucoes/Resolu%C3%A7%C3%A3o-164.pdf#page=4"
+  },
+  {
+   "id": "E-N08",
+   "norma": "CNMP 179",
+   "data": "2017-07-26",
+   "artigo": "1º, 3º e 4º",
+   "oQueDiz": "Compromissos, cominação e execução",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-179-alt-res-326.pdf#page=2"
+  },
+  {
+   "id": "E-N09",
+   "norma": "Lei 13.105, Código de Processo Civil",
+   "data": "2015-03-16",
+   "artigo": "139 IV, 300, 536–537",
+   "oQueDiz": "Tutela de urgência, execução e multa",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+  },
+  {
+   "id": "E-N10",
+   "norma": "Lei 8.429 e Lei 14.230",
+   "data": "02/06/1992 e 25/10/2021",
+   "artigo": "1º §§ 1º–3º, 9º–12 e 17-C",
+   "oQueDiz": "Tipicidade, dolo e individualização",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+  },
+  {
+   "id": "E-N11",
+   "norma": "STF, Recursos Extraordinários 566.471 e 657.718",
+   "data": null,
+   "artigo": "Temas 6 e 500, SV 61",
+   "oQueDiz": "Não incorporados e sem registro",
+   "situacao": "vigente",
+   "lida": false,
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803653945#page=24"
+  },
+  {
+   "id": "E-N12",
+   "norma": "STF, Recursos Extraordinários 684.612, 855.178 e 666.094",
+   "data": null,
+   "artigo": "Temas 698, 793 e 1033",
+   "oQueDiz": "Políticas públicas, repartição e ressarcimento",
+   "situacao": "vigente",
+   "lida": false,
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=795868497#page=11"
+  },
+  {
+   "id": "E-N13",
+   "norma": "STF, Recurso Extraordinário 1.366.243",
+   "data": null,
+   "artigo": "Tema 1234 itens 1, 3, 6.2 e SV 60",
+   "oQueDiz": "Competência, controle e ressarcimento",
+   "situacao": "alterada",
+   "lida": false,
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803621438#page=9"
+  },
+  {
+   "id": "E-N14",
+   "norma": "Portaria GM/MS 6.212",
+   "data": "2024-12-19",
+   "artigo": "3º–6º, 9º–11",
+   "oQueDiz": "Pedidos e faixas de ressarcimento",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6212_20_12_2024.html"
+  },
+  {
+   "id": "E-N15",
+   "norma": "Portaria GM/MS 8.477",
+   "data": "2025-10-20",
+   "artigo": "2º, 21 §§ 1º–4º, 22",
+   "oQueDiz": "Componente da Assistência Farmacêutica em Oncologia (AF-Onco)",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html"
+  },
+  {
+   "id": "E-N16",
+   "norma": "Portaria GM/MS 11.540",
+   "data": "2026-06-08",
+   "artigo": "1º–2º",
+   "oQueDiz": "Altera a organização da AF-Onco, inclusive monitoramento",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt11540_16_06_2026.html"
+  },
+  {
+   "id": "E-N17",
+   "norma": "STJ, Tema 84",
+   "data": null,
+   "artigo": "Tese reproduzida na edição 168, item 6",
+   "oQueDiz": "Bloqueio motivado em medicamentos",
+   "situacao": "vigente",
+   "lida": false,
+   "url": "https://scon.stj.jus.br/SCON/GetPDFSelecaoJT?selecao_edicao=168#page=5"
+  },
+  {
+   "id": "F-N01",
+   "norma": "CF e Ato das Disposições Constitucionais Transitórias (ADCT)",
+   "data": "1988-10-05",
+   "artigo": "165–167 e ADCT 35 § 2º I–III",
+   "oQueDiz": "Leis orçamentárias e calendário federal",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "F-N02",
+   "norma": "LC 101, Lei de Responsabilidade Fiscal",
+   "data": "2000-05-04",
+   "artigo": "4º–5º, 48, 52–53",
+   "oQueDiz": "Compatibilidade fiscal, transparência e RREO",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+  },
+  {
+   "id": "F-N03",
+   "norma": "LC 141",
+   "data": "2012-01-13",
+   "artigo": "22, 25, 30–31, 36 §§ 1º–5º, 39 e 41",
+   "oQueDiz": "PAS, audiência, RG, avaliação e mínimos",
+   "situacao": "alterada",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "F-N04",
+   "norma": "Portaria GM/MS 750",
+   "data": "2019-04-29",
+   "artigo": "PRC 1, 435–441, sobretudo 436–437",
+   "oQueDiz": "Institui DGMP e obrigações de gestão",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "F-N05",
+   "norma": "Portaria GM/MS 12.022",
+   "data": "2026-07-23",
+   "artigo": "PRC 1 arts. 97 §§ 2º–6º, 98 §§ 2º–3º, 99 §§ 1º–3º e 100 §§ 3º–5º",
+   "oQueDiz": "Reordena instrumentos e prazos de apreciação",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://digisusgmp.saude.gov.br/anexos/1670050/download"
+  },
+  {
+   "id": "F-N06",
+   "norma": "Decreto 7.827",
+   "data": "2012-10-16",
+   "artigo": "7º parágrafo único, 12, 16, 18 e 20",
+   "oQueDiz": "Condicionamento, suspensão e restabelecimento",
+   "situacao": "vigente",
+   "lida": true,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7827.htm"
+  }
+ ],
+ "valores": [
+  {
+   "id": "A-V01",
+   "item": "Conferência de Saúde",
+   "valor": 4,
+   "unidade": "anos entre reuniões ordinárias, por esfera",
+   "periodicidade": "quadrienal",
+   "ref": "Lei 8.142, art. 1º § 1º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+  },
+  {
+   "id": "A-V02",
+   "item": "Representantes dos usuários",
+   "valor": 50,
+   "unidade": "% da representação, por paridade com os demais",
+   "periodicidade": "por representação",
+   "ref": "Lei 8.142, art. 1º § 4º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+  },
+  {
+   "id": "A-V03",
+   "item": "Região de Saúde",
+   "valor": 5,
+   "unidade": "grupos mínimos de ações e serviços por região",
+   "periodicidade": "por região",
+   "ref": "Decreto 7.508, art. 5º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
+  },
+  {
+   "id": "A-V04",
+   "item": "Portas de entrada",
+   "valor": 4,
+   "unidade": "categorias expressas, admitidas outras pactuadas",
+   "periodicidade": null,
+   "ref": "Decreto 7.508, art. 9º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
+  },
+  {
+   "id": "B-V01",
+   "item": "União",
+   "valor": 15,
+   "unidade": "% mínimo anual da RCL aplicável",
+   "periodicidade": "anual",
+   "ref": "2026 e proposta 2027",
+   "status": "confirmado",
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "B-V02",
+   "item": "Estado e DF estadual",
+   "valor": 12,
+   "unidade": "% mínimo anual da base definida acima",
+   "periodicidade": "anual",
+   "ref": "2026, LC 141 art. 6º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "B-V03",
+   "item": "Município e DF municipal",
+   "valor": 15,
+   "unidade": "% mínimo anual da base definida acima",
+   "periodicidade": "anual",
+   "ref": "2026, LC 141 art. 7º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "B-V04",
+   "item": "DF inseparável",
+   "valor": 12,
+   "unidade": "% mínimo anual dos impostos não segregados",
+   "periodicidade": "anual",
+   "ref": "LC 141 art. 8º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "B-V05",
+   "item": "MS, dotação inicial",
+   "valor": 270.3,
+   "unidade": "R$ bilhões, orçamento anual total",
+   "periodicidade": "anual",
+   "ref": "2026, inicial e fim do 1º quadrimestre",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/publicacoes/1_rqpc_2026.pdf#page=7"
+  },
+  {
+   "id": "B-V05-02",
+   "item": "MS, dotação atualizada",
+   "valor": 269.9,
+   "unidade": "R$ bilhões, orçamento anual total",
+   "periodicidade": "anual",
+   "ref": "2026, inicial e fim do 1º quadrimestre",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/publicacoes/1_rqpc_2026.pdf#page=7"
+  },
+  {
+   "id": "B-V06",
+   "item": "Piso ASPS estimado",
+   "valor": 247.489,
+   "unidade": "R$ bilhões anuais",
+   "periodicidade": "anual",
+   "ref": "Lei orçamentária 2026, projeção inicial",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/publicacoes/1_rqpc_2026.pdf#page=7"
+  },
+  {
+   "id": "B-V07",
+   "item": "MS, proposta",
+   "valor": 287.9,
+   "unidade": "R$ bilhões anuais",
+   "periodicidade": "anual",
+   "ref": "2027, etapas distintas",
+   "status": "confirmado",
+   "url": "https://www.camara.leg.br/noticias/1325383-orcamento-da-saude-para-2027-tem-r-263-bilhoes-em-emendas-parlamentares"
+  },
+  {
+   "id": "B-V07-02",
+   "item": "MS, aprovado pelo Congresso",
+   "valor": 299.6,
+   "unidade": "R$ bilhões anuais",
+   "periodicidade": "anual",
+   "ref": "2027, etapas distintas",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
+  },
+  {
+   "id": "B-V08",
+   "item": "ASPS aprovadas",
+   "valor": 282.7,
+   "unidade": "R$ bilhões anuais",
+   "periodicidade": "anual",
+   "ref": "2027, comunicação oficial de dezembro de 2026",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
+  },
+  {
+   "id": "B-V08-02",
+   "item": "Mínimo estimado de ASPS",
+   "valor": 275.8,
+   "unidade": "R$ bilhões anuais",
+   "periodicidade": "anual",
+   "ref": "2027, comunicação oficial de dezembro de 2026",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes"
+  },
+  {
+   "id": "B-V09",
+   "item": "Redução do piso na proposta",
+   "valor": 6.82,
+   "unidade": "R$ bilhões anuais, cálculo do relator",
+   "periodicidade": "anual",
+   "ref": "Proposta 2027 antes da LC 239",
+   "status": "confirmado",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1401106f-adc9-45ee-acfe-0629f65a099b?disposition=inline&ts=1797971505686#page=19"
+  },
+  {
+   "id": "B-V10",
+   "item": "Equidade eSF, estrato 1",
+   "valor": 18000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B, 2024–25",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V10-02",
+   "item": "Equidade eSF, estrato 2",
+   "valor": 16000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B, 2024–25",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V10-03",
+   "item": "Equidade eSF, estrato 3",
+   "valor": 14000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B, 2024–25",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V10-04",
+   "item": "Equidade eSF, estrato 4",
+   "valor": 12000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B, 2024–25",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V11",
+   "item": "Equidade eAP 30h, estrato 1",
+   "valor": 10800,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V11-02",
+   "item": "Equidade eAP 30h, estrato 2",
+   "valor": 9600,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V11-03",
+   "item": "Equidade eAP 30h, estrato 3",
+   "valor": 8400,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V11-04",
+   "item": "Equidade eAP 30h, estrato 4",
+   "valor": 7200,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V12",
+   "item": "Equidade eAP 20h, estrato 1",
+   "valor": 7200,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V12-02",
+   "item": "Equidade eAP 20h, estrato 2",
+   "valor": 6400,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V12-03",
+   "item": "Equidade eAP 20h, estrato 3",
+   "valor": 5600,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V12-04",
+   "item": "Equidade eAP 20h, estrato 4",
+   "valor": 4800,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "Art. 9º-B",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V13",
+   "item": "Implantação eSF",
+   "valor": 30000,
+   "unidade": "R$/nova equipe elegível, parcela única",
+   "periodicidade": "parcela única",
+   "ref": "Art. 9º-C, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V13-02",
+   "item": "Implantação eAP 30h",
+   "valor": 16800,
+   "unidade": "R$/nova equipe elegível, parcela única",
+   "periodicidade": "parcela única",
+   "ref": "Art. 9º-C, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V13-03",
+   "item": "Implantação eAP 20h",
+   "valor": 10800,
+   "unidade": "R$/nova equipe elegível, parcela única",
+   "periodicidade": "parcela única",
+   "ref": "Art. 9º-C, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V13-04",
+   "item": "Implantação eSB 40h",
+   "valor": 14000,
+   "unidade": "R$/nova equipe elegível, parcela única",
+   "periodicidade": "parcela única",
+   "ref": "Art. 9º-C, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V14",
+   "item": "Implantação eMulti ampliada",
+   "valor": 36000,
+   "unidade": "R$/nova equipe elegível, parcela única",
+   "periodicidade": "parcela única",
+   "ref": "Art. 9º-C, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V14-02",
+   "item": "Implantação eMulti complementar",
+   "valor": 24000,
+   "unidade": "R$/nova equipe elegível, parcela única",
+   "periodicidade": "parcela única",
+   "ref": "Art. 9º-C, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V14-03",
+   "item": "Implantação eMulti estratégica",
+   "valor": 12000,
+   "unidade": "R$/nova equipe elegível, parcela única",
+   "periodicidade": "parcela única",
+   "ref": "Art. 9º-C, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V15",
+   "item": "Vínculo eSF, ótimo",
+   "valor": 8000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V15-02",
+   "item": "Vínculo eSF, bom",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V15-03",
+   "item": "Vínculo eSF, suficiente",
+   "valor": 4000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V15-04",
+   "item": "Vínculo eSF, regular",
+   "valor": 2000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V16",
+   "item": "Vínculo eAP 30h, ótimo",
+   "valor": 4000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V16-02",
+   "item": "Vínculo eAP 30h, bom",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V16-03",
+   "item": "Vínculo eAP 30h, suficiente",
+   "valor": 2000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V16-04",
+   "item": "Vínculo eAP 30h, regular",
+   "valor": 1000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V17",
+   "item": "Vínculo eAP 20h, ótimo",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V17-02",
+   "item": "Vínculo eAP 20h, bom",
+   "valor": 2250,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V17-03",
+   "item": "Vínculo eAP 20h, suficiente",
+   "valor": 1500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V17-04",
+   "item": "Vínculo eAP 20h, regular",
+   "valor": 750,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "XCIX-A, 2024",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V18",
+   "item": "Qualidade eSF 40h, ótimo",
+   "valor": 8000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V18-02",
+   "item": "Qualidade eSF 40h, bom",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V18-03",
+   "item": "Qualidade eSF 40h, suficiente",
+   "valor": 4000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V18-04",
+   "item": "Qualidade eSF 40h, regular",
+   "valor": 2000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V19",
+   "item": "Qualidade eSFR 40h, ótimo",
+   "valor": 8000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V19-02",
+   "item": "Qualidade eSFR 40h, bom",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V19-03",
+   "item": "Qualidade eSFR 40h, suficiente",
+   "valor": 4000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V19-04",
+   "item": "Qualidade eSFR 40h, regular",
+   "valor": 2000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V20",
+   "item": "Qualidade eAP 30h, ótimo",
+   "valor": 4000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V20-02",
+   "item": "Qualidade eAP 30h, bom",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V20-03",
+   "item": "Qualidade eAP 30h, suficiente",
+   "valor": 2000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V20-04",
+   "item": "Qualidade eAP 30h, regular",
+   "valor": 1000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V21",
+   "item": "Qualidade eAP 20h, ótimo",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V21-02",
+   "item": "Qualidade eAP 20h, bom",
+   "valor": 2250,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V21-03",
+   "item": "Qualidade eAP 20h, suficiente",
+   "valor": 1500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V21-04",
+   "item": "Qualidade eAP 20h, regular",
+   "valor": 750,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V22",
+   "item": "Qualidade eMulti Ampliada, ótimo",
+   "valor": 9000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V22-02",
+   "item": "Qualidade eMulti Ampliada, bom",
+   "valor": 6750,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V22-03",
+   "item": "Qualidade eMulti Ampliada, suficiente",
+   "valor": 4500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V22-04",
+   "item": "Qualidade eMulti Ampliada, regular",
+   "valor": 2250,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V23",
+   "item": "Qualidade eMulti Complementar, ótimo",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V23-02",
+   "item": "Qualidade eMulti Complementar, bom",
+   "valor": 4500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V23-03",
+   "item": "Qualidade eMulti Complementar, suficiente",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V23-04",
+   "item": "Qualidade eMulti Complementar, regular",
+   "valor": 1500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V24",
+   "item": "Qualidade eMulti Estratégica, ótimo",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V24-02",
+   "item": "Qualidade eMulti Estratégica, bom",
+   "valor": 2250,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V24-03",
+   "item": "Qualidade eMulti Estratégica, suficiente",
+   "valor": 1500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V24-04",
+   "item": "Qualidade eMulti Estratégica, regular",
+   "valor": 750,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V25",
+   "item": "Qualidade eSB II - Comum, ótimo",
+   "valor": 3267,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V25-02",
+   "item": "Qualidade eSB II - Comum, bom",
+   "valor": 2450.25,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V25-03",
+   "item": "Qualidade eSB II - Comum, suficiente",
+   "valor": 1633.5,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V25-04",
+   "item": "Qualidade eSB II - Comum, regular",
+   "valor": 816.75,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V26",
+   "item": "Qualidade eSB I - Comum, ótimo",
+   "valor": 2449,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V26-02",
+   "item": "Qualidade eSB I - Comum, bom",
+   "valor": 1836.75,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V26-03",
+   "item": "Qualidade eSB I - Comum, suficiente",
+   "valor": 1224.5,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V26-04",
+   "item": "Qualidade eSB I - Comum, regular",
+   "valor": 612.25,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V27",
+   "item": "Qualidade eSB II - Quil/Assent, ótimo",
+   "valor": 4900.5,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V27-02",
+   "item": "Qualidade eSB II - Quil/Assent, bom",
+   "valor": 3675.38,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V27-03",
+   "item": "Qualidade eSB II - Quil/Assent, suficiente",
+   "valor": 2450.25,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V27-04",
+   "item": "Qualidade eSB II - Quil/Assent, regular",
+   "valor": 1225.13,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V28",
+   "item": "Qualidade eSB I - Quil/Assent, ótimo",
+   "valor": 3673.5,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V28-02",
+   "item": "Qualidade eSB I - Quil/Assent, bom",
+   "valor": 2755.13,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V28-03",
+   "item": "Qualidade eSB I - Quil/Assent, suficiente",
+   "valor": 1836.75,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V28-04",
+   "item": "Qualidade eSB I - Quil/Assent, regular",
+   "valor": 918.38,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V29",
+   "item": "Qualidade eCR III, ótimo",
+   "valor": 8000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V29-02",
+   "item": "Qualidade eCR III, bom",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V29-03",
+   "item": "Qualidade eCR III, suficiente",
+   "valor": 4000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V29-04",
+   "item": "Qualidade eCR III, regular",
+   "valor": 2000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V30",
+   "item": "Qualidade eCR II, ótimo",
+   "valor": 7000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V30-02",
+   "item": "Qualidade eCR II, bom",
+   "valor": 5250,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V30-03",
+   "item": "Qualidade eCR II, suficiente",
+   "valor": 3500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V30-04",
+   "item": "Qualidade eCR II, regular",
+   "valor": 1750,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V31",
+   "item": "Qualidade eCR I, ótimo",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V31-02",
+   "item": "Qualidade eCR I, bom",
+   "valor": 4500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V31-03",
+   "item": "Qualidade eCR I, suficiente",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V31-04",
+   "item": "Qualidade eCR I, regular",
+   "valor": 1500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V32",
+   "item": "Qualidade eAPP ampliada 30h, ótimo",
+   "valor": 8000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V32-02",
+   "item": "Qualidade eAPP ampliada 30h, bom",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V32-03",
+   "item": "Qualidade eAPP ampliada 30h, suficiente",
+   "valor": 4000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V32-04",
+   "item": "Qualidade eAPP ampliada 30h, regular",
+   "valor": 2000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V33",
+   "item": "Qualidade eAPP ampliada 20h, ótimo",
+   "valor": 6000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V33-02",
+   "item": "Qualidade eAPP ampliada 20h, bom",
+   "valor": 4500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V33-03",
+   "item": "Qualidade eAPP ampliada 20h, suficiente",
+   "valor": 3000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V33-04",
+   "item": "Qualidade eAPP ampliada 20h, regular",
+   "valor": 1500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V34",
+   "item": "Qualidade eAPP essencial 30h, ótimo",
+   "valor": 7000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V34-02",
+   "item": "Qualidade eAPP essencial 30h, bom",
+   "valor": 5250,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V34-03",
+   "item": "Qualidade eAPP essencial 30h, suficiente",
+   "valor": 3500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V34-04",
+   "item": "Qualidade eAPP essencial 30h, regular",
+   "valor": 1750,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V35",
+   "item": "Qualidade eAPP essencial 20h, ótimo",
+   "valor": 5000,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V35-02",
+   "item": "Qualidade eAPP essencial 20h, bom",
+   "valor": 3750,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V35-03",
+   "item": "Qualidade eAPP essencial 20h, suficiente",
+   "valor": 2500,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V35-04",
+   "item": "Qualidade eAPP essencial 20h, regular",
+   "valor": 1250,
+   "unidade": "R$/equipe/mês",
+   "periodicidade": "mensal",
+   "ref": "20/08/2025 • XCIX-B",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V36",
+   "item": "Custeio eCR I",
+   "valor": 20000,
+   "unidade": "R$/equipe/mês, implantação igual a uma parcela",
+   "periodicidade": "mensal",
+   "ref": "2025, 84 e 84-A",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V36-02",
+   "item": "Custeio eCR II",
+   "valor": 28000,
+   "unidade": "R$/equipe/mês, implantação igual a uma parcela",
+   "periodicidade": "mensal",
+   "ref": "2025, 84 e 84-A",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V36-03",
+   "item": "Custeio eCR III",
+   "valor": 36000,
+   "unidade": "R$/equipe/mês, implantação igual a uma parcela",
+   "periodicidade": "mensal",
+   "ref": "2025, 84 e 84-A",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V37",
+   "item": "Suspensão sobre equidade, 25%",
+   "valor": 25,
+   "unidade": "% por equipe após 2 competências consecutivas do CNES",
+   "periodicidade": "por equipe após 2 competências consecutivas",
+   "ref": "2025, anexo C",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V37-02",
+   "item": "Suspensão sobre equidade, 50%",
+   "valor": 50,
+   "unidade": "% por equipe após 2 competências consecutivas do CNES",
+   "periodicidade": "por equipe após 2 competências consecutivas",
+   "ref": "2025, anexo C",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V37-03",
+   "item": "Suspensão sobre equidade, 75%",
+   "valor": 75,
+   "unidade": "% por equipe após 2 competências consecutivas do CNES",
+   "periodicidade": "por equipe após 2 competências consecutivas",
+   "ref": "2025, anexo C",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V37-04",
+   "item": "Suspensão sobre equidade, 100%",
+   "valor": 100,
+   "unidade": "% por equipe após 2 competências consecutivas do CNES",
+   "periodicidade": "por equipe após 2 competências consecutivas",
+   "ref": "2025, anexo C",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V38",
+   "item": "Produção ausente, eSF ou eAP",
+   "valor": 3,
+   "unidade": "competências consecutivas para suspensão total",
+   "periodicidade": "competências consecutivas",
+   "ref": "12-K §§ 3º e 8º",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V38-02",
+   "item": "Produção ausente, ACS",
+   "valor": 6,
+   "unidade": "competências consecutivas para suspensão total",
+   "periodicidade": "competências consecutivas",
+   "ref": "12-K §§ 3º e 8º",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V39",
+   "item": "Jornada irregular ou soma superior a 60 h semanais",
+   "valor": 2,
+   "unidade": "competências consecutivas, suspensão total",
+   "periodicidade": "competências consecutivas",
+   "ref": "12-K § 4º",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V40",
+   "item": "Equipe inativa no cadastro ou controle, art. 12-N",
+   "valor": null,
+   "unidade": "imediata",
+   "periodicidade": "imediata",
+   "ref": "12-K § 5º",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V41",
+   "item": "Descredenciamento após suspensão total continuada",
+   "valor": 12,
+   "unidade": "competências consecutivas, eSF/eAP e regra específica ACS",
+   "periodicidade": "competências consecutivas",
+   "ref": "12-K §§ 7º e 9º",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "id": "B-V42",
+   "item": "Qualidade",
+   "valor": 2,
+   "unidade": "quadrimestre de 2026",
+   "periodicidade": "quadrimestral",
+   "ref": "2º / 3º quadrimestre de 2026 • §§ 3º–4º, equipes referidas no DOU",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "id": "B-V42-02",
+   "item": "Vínculo",
+   "valor": 3,
+   "unidade": "quadrimestre de 2026",
+   "periodicidade": "quadrimestral",
+   "ref": "2º / 3º quadrimestre de 2026 • §§ 3º–4º, equipes referidas no DOU",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "id": "B-V43",
+   "item": "Classificação plena prevista",
+   "valor": 1,
+   "unidade": "quadrimestre de 2027",
+   "periodicidade": "mensal",
+   "ref": "1º quadrimestre de 2027 • Art. 3º § 6º, 13/05/2026",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "id": "B-V44",
+   "item": "Parâmetro eSF, população 20.001–50.000",
+   "valor": 2500,
+   "unidade": "pessoas/equipe, limite 50% maior",
+   "periodicidade": "por equipe",
+   "ref": "Art. 11 §§ 1º–2º",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V44-02",
+   "item": "Máximo eSF, população 20.001–50.000",
+   "valor": 3750,
+   "unidade": "pessoas/equipe, limite 50% maior",
+   "periodicidade": "por equipe",
+   "ref": "Art. 11 §§ 1º–2º",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "id": "B-V45",
+   "item": "CBAF federal, desenvolvimento humano muito baixo",
+   "valor": 9.05,
+   "unidade": "R$/habitante/ano",
+   "periodicidade": "anual",
+   "ref": "2026, PRC 6 art. 537 I, referência populacional de 2024 e exceção de manutenção nominal",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "B-V45-02",
+   "item": "CBAF federal, desenvolvimento humano baixo",
+   "valor": 8.8,
+   "unidade": "R$/habitante/ano",
+   "periodicidade": "anual",
+   "ref": "2026, PRC 6 art. 537 I, referência populacional de 2024 e exceção de manutenção nominal",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "B-V45-03",
+   "item": "CBAF federal, desenvolvimento humano médio",
+   "valor": 8.55,
+   "unidade": "R$/habitante/ano",
+   "periodicidade": "anual",
+   "ref": "2026, PRC 6 art. 537 I, referência populacional de 2024 e exceção de manutenção nominal",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "B-V45-04",
+   "item": "CBAF federal, desenvolvimento humano alto",
+   "valor": 8.3,
+   "unidade": "R$/habitante/ano",
+   "periodicidade": "anual",
+   "ref": "2026, PRC 6 art. 537 I, referência populacional de 2024 e exceção de manutenção nominal",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "B-V45-05",
+   "item": "CBAF federal, desenvolvimento humano muito alto",
+   "valor": 8.2,
+   "unidade": "R$/habitante/ano",
+   "periodicidade": "anual",
+   "ref": "2026, PRC 6 art. 537 I, referência populacional de 2024 e exceção de manutenção nominal",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "B-V46",
+   "item": "CBAF contrapartida estadual e municipal",
+   "valor": 3.01,
+   "unidade": "R$/habitante/ano por ente, mínimo do quadro",
+   "periodicidade": "anual",
+   "ref": "2026, PRC 6 art. 537 II–III",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "B-V47",
+   "item": "SAMU, suporte básico, habilitação",
+   "valor": 17062.5,
+   "unidade": "R$/unidade/mês, habilitação",
+   "periodicidade": "mensal",
+   "ref": "Tabela 958/2023",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192/publicacoes/incentivo-de-custeio#page=1"
+  },
+  {
+   "id": "B-V47-02",
+   "item": "SAMU, suporte avançado, habilitação",
+   "valor": 50050,
+   "unidade": "R$/unidade/mês, habilitação",
+   "periodicidade": "mensal",
+   "ref": "Tabela 958/2023",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192/publicacoes/incentivo-de-custeio#page=1"
+  },
+  {
+   "id": "B-V48",
+   "item": "SAMU, suporte básico, qualificação",
+   "valor": 11432.2,
+   "unidade": "R$/unidade/mês, qualificação",
+   "periodicidade": "mensal",
+   "ref": "Tabela 958/2023",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192/publicacoes/incentivo-de-custeio#page=1"
+  },
+  {
+   "id": "B-V48-02",
+   "item": "SAMU, suporte avançado, qualificação",
+   "valor": 12637.3,
+   "unidade": "R$/unidade/mês, qualificação",
+   "periodicidade": "mensal",
+   "ref": "Tabela 958/2023",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192/publicacoes/incentivo-de-custeio#page=1"
+  },
+  {
+   "id": "B-V49",
+   "item": "Enfermeiro",
+   "valor": 4750,
+   "unidade": "R$/mês nominais",
+   "periodicidade": "mensal",
+   "ref": "Base de 44 h semanais, proporcionalidade e remuneração global conforme cartilha 2026",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14434.htm"
+  },
+  {
+   "id": "B-V49-02",
+   "item": "Técnico de enfermagem",
+   "valor": 3325,
+   "unidade": "R$/mês nominais",
+   "periodicidade": "mensal",
+   "ref": "Base de 44 h semanais, proporcionalidade e remuneração global conforme cartilha 2026",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14434.htm"
+  },
+  {
+   "id": "B-V49-03",
+   "item": "Auxiliar de enfermagem e parteira",
+   "valor": 2375,
+   "unidade": "R$/mês nominais",
+   "periodicidade": "mensal",
+   "ref": "Base de 44 h semanais, proporcionalidade e remuneração global conforme cartilha 2026",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14434.htm"
+  },
+  {
+   "id": "B-V50",
+   "item": "Agentes, mínimo de vencimento",
+   "valor": 3242,
+   "unidade": "R$/profissional",
+   "periodicidade": "mensal",
+   "ref": "01/01/2026",
+   "status": "confirmado",
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "B-V50-02",
+   "item": "Vencimento mínimo de agentes em salários mínimos",
+   "valor": 2,
+   "unidade": "salários mínimos",
+   "periodicidade": "mensal",
+   "ref": "01/01/2026",
+   "status": "confirmado",
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "B-V50-03",
+   "item": "Salário mínimo de referência",
+   "valor": 1621,
+   "unidade": "R$",
+   "periodicidade": "mensal",
+   "ref": "01/01/2026",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm"
+  },
+  {
+   "id": "B-V51",
+   "item": "Assistência complementar legal ACS/ACE",
+   "valor": 95,
+   "unidade": "% do piso",
+   "periodicidade": "anual",
+   "ref": "9º-C §§ 3º–4º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm"
+  },
+  {
+   "id": "B-V51-02",
+   "item": "Assistência complementar legal ACS/ACE, parcelas",
+   "valor": 12,
+   "unidade": "parcelas",
+   "periodicidade": "anual",
+   "ref": "9º-C §§ 3º–4º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm"
+  },
+  {
+   "id": "B-V51-03",
+   "item": "Assistência complementar legal ACS/ACE, adicional",
+   "valor": 1,
+   "unidade": "parcela no último trimestre",
+   "periodicidade": "anual, último trimestre",
+   "ref": "9º-C §§ 3º–4º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm"
+  },
+  {
+   "id": "B-V52",
+   "item": "Opera Mais, previsão inicial",
+   "valor": 410498620.87,
+   "unidade": "R$/ano do programa estadual",
+   "periodicidade": "anual",
+   "ref": "Abril / outubro de 2026",
+   "status": "confirmado",
+   "url": "https://www.saude.mg.gov.br/wp-content/uploads/2026/06/RESOLUCAO-CIB-11.010-2.pdf#page=1"
+  },
+  {
+   "id": "B-V52-02",
+   "item": "Opera Mais, previsão alterada",
+   "valor": 445050427.03,
+   "unidade": "R$/ano do programa estadual",
+   "periodicidade": "anual",
+   "ref": "Abril / outubro de 2026",
+   "status": "confirmado",
+   "url": "https://www.saude.mg.gov.br/wp-content/uploads/2026/11/Res-11717-SUBRAS-Altera-Res-11.010_Opera_-1.pdf"
+  },
+  {
+   "id": "B-V53",
+   "item": "Opera Mais, bônus original",
+   "valor": 50,
+   "unidade": "% da referência SIGTAP de outubro/2025, por procedimento monitorado se meta cumprida",
+   "periodicidade": "por procedimento monitorado, se meta cumprida",
+   "ref": "Art. 4º II, abril de 2026, validar anexos novos",
+   "status": "confirmado",
+   "url": "https://www.saude.mg.gov.br/wp-content/uploads/2026/06/RESOLUCAO-CIB-11.010-2.pdf#page=1"
+  },
+  {
+   "id": "B-V54",
+   "item": "Enfermagem, repasse aos estabelecimentos contratualizados",
+   "valor": 15,
+   "unidade": "dias após crédito pelo FNS",
+   "periodicidade": "após crédito pelo FNS",
+   "ref": "PRC 6, 1120-D § 1º, julho de 2026",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12028_27_07_2026.html"
+  },
+  {
+   "id": "B-V55",
+   "item": "Enfermagem, sem atualização ou confirmação",
+   "valor": 3,
+   "unidade": "meses consecutivos, mais de 3, suspensão provisória após notificação",
+   "periodicidade": "mensal",
+   "ref": "1120-D § 2º, julho/2026",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12028_27_07_2026.html"
+  },
+  {
+   "id": "B-V56",
+   "item": "PEFAPS, valor anual",
+   "valor": 437122406.9,
+   "unidade": "R$ para MG. Não somar. Três parcelas anuais",
+   "periodicidade": "anual, três parcelas",
+   "ref": "Resolução 11.012, art. 4º e § 1º, art. 6º, regras de 2026",
+   "status": "confirmado",
+   "url": "https://www.mpmg.mp.br/data/files/A6/E7/53/ED/C5C8D910423798D9B9A8F9C2/res_ses_11011_2026.pdf#page=2"
+  },
+  {
+   "id": "B-V56-02",
+   "item": "PEFAPS, repasses do exercício",
+   "valor": 309963108.02,
+   "unidade": "R$ para MG. Não somar. Três parcelas anuais",
+   "periodicidade": "anual, três parcelas",
+   "ref": "Resolução 11.012, art. 4º e § 1º, art. 6º, regras de 2026",
+   "status": "confirmado",
+   "url": "https://www.mpmg.mp.br/data/files/A6/E7/53/ED/C5C8D910423798D9B9A8F9C2/res_ses_11011_2026.pdf#page=2"
+  },
+  {
+   "id": "B-V57",
+   "item": "Base populacional federal",
+   "valor": 5.95,
+   "unidade": "R$/habitante/ano, 12 competências",
+   "periodicidade": "anual, 12 competências",
+   "ref": "2026, art. 2º",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429"
+  },
+  {
+   "id": "B-V58",
+   "item": "Ribeirão das Neves, código 315460, anexo I",
+   "valor": 344828,
+   "unidade": "habitantes estimados",
+   "periodicidade": null,
+   "ref": "01/07/2025, referência federal para 2026",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429"
+  },
+  {
+   "id": "B-V59",
+   "item": "Ribeirão das Neves, parcela mensal publicada",
+   "valor": 172039.79,
+   "unidade": "R$",
+   "periodicidade": "mensal",
+   "ref": "2026, anexo I. Não comprova depósito",
+   "status": "divergente",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429"
+  },
+  {
+   "id": "B-V59-02",
+   "item": "Ribeirão das Neves, total anual publicado",
+   "valor": 2064477.48,
+   "unidade": "R$",
+   "periodicidade": "anual",
+   "ref": "2026, anexo I. Não comprova depósito",
+   "status": "divergente",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429"
+  },
+  {
+   "id": "B-V60",
+   "item": "Ribeirão das Neves, cálculo simples",
+   "valor": 2051726.6,
+   "unidade": "R$/ano. Recálculo próprio e diferença para o anexo",
+   "periodicidade": "anual",
+   "ref": "2026, população × art. 2º",
+   "status": "divergente",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429"
+  },
+  {
+   "id": "B-V60-02",
+   "item": "Ribeirão das Neves, diferença para o anexo",
+   "valor": 12750.88,
+   "unidade": "R$/ano. Recálculo próprio e diferença para o anexo",
+   "periodicidade": "anual",
+   "ref": "2026, população × art. 2º",
+   "status": "divergente",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.254-de-23-de-fevereiro-de-2026-688420429"
+  },
+  {
+   "id": "B-V61",
+   "item": "CBAF, adequação da farmácia, equipamentos, mobiliário e educação continuada",
+   "valor": 15,
+   "unidade": "% máximo sobre a soma definida no art. 538, vedada fonte federal para essa finalidade",
+   "periodicidade": "anual",
+   "ref": "PRC 6, art. 537 II, III e § 1º e 538, orientação 2026",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-3-2026-cgafb-daf-sctie-ms.pdf#page=1"
+  },
+  {
+   "id": "B-V62",
+   "item": "PFVS de Ribeirão das Neves, código 315460, anual",
+   "valor": 1485236.26,
+   "unidade": "R$",
+   "periodicidade": "anual",
+   "ref": "Portaria 12.510, art. 2º e anexo, novembro de 2026. Não representa o total pago em 2026",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.510-de-16-de-novembro-de-2026-744735918"
+  },
+  {
+   "id": "B-V62-02",
+   "item": "PFVS de Ribeirão das Neves, código 315460, mensal",
+   "valor": 123769.68,
+   "unidade": "R$",
+   "periodicidade": "mensal",
+   "ref": "Portaria 12.510, art. 2º e anexo, novembro de 2026. Não representa o total pago em 2026",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.510-de-16-de-novembro-de-2026-744735918"
+  },
+  {
+   "id": "C-V01",
+   "item": "CEBAS, prestação ao SUS",
+   "valor": 60,
+   "unidade": "% mínimo de serviços anuais pela via do art. 9º II, observadas regras de apuração",
+   "periodicidade": "anual",
+   "ref": "LC 187/2021",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp187.htm"
+  },
+  {
+   "id": "C-V02",
+   "item": "Auditorias do Departamento Nacional de Auditoria do SUS (DenaSUS)",
+   "valor": 155,
+   "unidade": "auditorias realizadas no ano",
+   "periodicidade": "anual",
+   "ref": "Relatório de gestão 2025",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/auditorias/2025/relatorio-de-gestao-integrado#page=25"
+  },
+  {
+   "id": "C-V03",
+   "item": "Ação de auditoria em oncologia",
+   "valor": 53,
+   "unidade": "auditorias da ação nacional, sem somar novamente ao total",
+   "periodicidade": "ação nacional de 2025",
+   "ref": "Relatório anual de auditoria 2025, seção 3.2.1",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/auditorias/raint/relatorio-anual-de-auditoria-interna-raint-2025.pdf/%40%40download/file#page=11"
+  },
+  {
+   "id": "C-V04",
+   "item": "Multa à Vimed",
+   "valor": 2019052.45,
+   "unidade": "R$, decisão individual, não comprova recolhimento",
+   "periodicidade": "decisão individual",
+   "ref": "Decisão 16, janeiro de 2024",
+   "status": "confirmado",
+   "url": "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/337e0a7f-4a04-4384-9b0c-69d7e3be586a/content#page=1"
+  },
+  {
+   "id": "D-V01",
+   "item": "Plano Operativo",
+   "valor": 180,
+   "unidade": "dias, limite desde a publicação para pactuar",
+   "periodicidade": null,
+   "ref": "Art. 59, pactuado na 4ª reunião ordinária de abril/2026, item 2.1",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477"
+  },
+  {
+   "id": "D-V02",
+   "item": "Sistemas próprios, contratados ou prontuário integrado",
+   "valor": null,
+   "unidade": "diária, até o dia anterior, conforme sistema",
+   "periodicidade": "diária, automática para SISREG e e-SUS Regulação",
+   "ref": "Arts. 4º–5º, 2025",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-6.656-de-7-de-marco-de-2025-616482574"
+  },
+  {
+   "id": "D-V03",
+   "item": "TFD federal",
+   "valor": 50,
+   "unidade": "km, vedado abaixo do limite ou em região metropolitana",
+   "periodicidade": "por deslocamento",
+   "ref": "PRC SAES 1/2022",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/saes/2022/prc0001_31_03_2022_comp.html"
+  },
+  {
+   "id": "D-V04",
+   "item": "LAI, resposta se acesso imediato inviável",
+   "valor": 20,
+   "unidade": "dias por pedido",
+   "periodicidade": "por pedido",
+   "ref": "Art. 11 §§ 1º–2º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+  },
+  {
+   "id": "D-V04-02",
+   "item": "LAI, prorrogação expressamente justificada",
+   "valor": 10,
+   "unidade": "dias, até",
+   "periodicidade": "por pedido",
+   "ref": "Art. 11 §§ 1º–2º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+  },
+  {
+   "id": "D-V05",
+   "item": "Enunciado 93, consultas e exames",
+   "valor": 100,
+   "unidade": "dias de espera eletiva, superior a",
+   "periodicidade": null,
+   "ref": "Compilação de abril de 2026",
+   "status": "confirmado",
+   "url": "https://www.cnj.jus.br/wp-content/uploads/2026/04/enunciados-sobre-direito-da-saude-em-vigor-2.pdf#page=22"
+  },
+  {
+   "id": "D-V05-02",
+   "item": "Enunciado 93, cirurgias e tratamentos",
+   "valor": 180,
+   "unidade": "dias de espera eletiva, superior a",
+   "periodicidade": null,
+   "ref": "Compilação de abril de 2026",
+   "status": "confirmado",
+   "url": "https://www.cnj.jus.br/wp-content/uploads/2026/04/enunciados-sobre-direito-da-saude-em-vigor-2.pdf#page=22"
+  },
+  {
+   "id": "D-V06",
+   "item": "OCI avaliação cardiológica 09.02.01.002-6",
+   "valor": 200,
+   "unidade": "R$/oferta conforme tabela, não por item",
+   "periodicidade": "por oferta",
+   "ref": "Tabela ministerial com atualizações de 2026",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/composicao/saes/agora-tem-especialistas/componente-ambulatorial/tabelas-de-valoracao/tabela-de-valoracao-oci.pdf#page=2"
+  },
+  {
+   "id": "D-V07",
+   "item": "Créditos financeiros",
+   "valor": 2000000000,
+   "unidade": "R$/ano, limite nacional legal, apuração mensal",
+   "periodicidade": "anual, apuração mensal",
+   "ref": "Lei 15.233, art. 4º § 2º e 5º",
+   "status": "confirmado",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15233.htm"
+  },
+  {
+   "id": "D-V08",
+   "item": "Ambulatorial e cirúrgico, Brasil",
+   "valor": 3600000000,
+   "unidade": "R$/ano, limite agregado",
+   "periodicidade": "anual",
+   "ref": "2026, anexo de 29/12",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723"
+  },
+  {
+   "id": "D-V09",
+   "item": "Minas Gerais",
+   "valor": 979346507.18,
+   "unidade": "R$/ano, mesmos componentes",
+   "periodicidade": "anual",
+   "ref": "2026, linha MG",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723"
+  },
+  {
+   "id": "D-V10",
+   "item": "Mato Grosso",
+   "valor": 0,
+   "unidade": "R$/ano, mesmos componentes",
+   "periodicidade": "anual",
+   "ref": "2026, linha MT",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723"
+  },
+  {
+   "id": "D-V11",
+   "item": "Cirurgias eletivas no SUS, Brasil, dado divulgado em 2025",
+   "valor": 14.9,
+   "unidade": "milhões de cirurgias",
+   "periodicidade": "anual",
+   "ref": "2025 / 2026, balanço ministerial",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/balancos/2026/agora-tem-especialistas/agora-tem-especialistas"
+  },
+  {
+   "id": "D-V11-02",
+   "item": "Cirurgias eletivas no SUS, Brasil, projeção de 2026",
+   "valor": 15.9,
+   "unidade": "milhões de cirurgias",
+   "periodicidade": "anual",
+   "ref": "2025 / 2026, balanço ministerial",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/balancos/2026/agora-tem-especialistas/agora-tem-especialistas"
+  },
+  {
+   "id": "D-V12",
+   "item": "Combos de cuidado",
+   "valor": 1.8,
+   "unidade": "milhão de pessoas beneficiadas, acumulado divulgado",
+   "periodicidade": "acumulado divulgado",
+   "ref": "Balanço MS 2026, janela exata NÃO CONFIRMADO",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/balancos/2026/agora-tem-especialistas/agora-tem-especialistas"
+  },
+  {
+   "id": "D-V13",
+   "item": "Captação de Filas",
+   "valor": 5,
+   "unidade": "dia útil do mês, se alimentação mensal cobre mês anterior",
+   "periodicidade": "preferencialmente diária ou mensal",
+   "ref": "Art. 6º, 2025",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-6.656-de-7-de-marco-de-2025-616482574"
+  },
+  {
+   "id": "E-V01",
+   "item": "Notícia de fato ordinária",
+   "valor": 30,
+   "unidade": "dias do recebimento",
+   "periodicidade": "por notícia de fato",
+   "ref": "CNMP 174 art. 3º",
+   "status": "confirmado",
+   "url": "https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3"
+  },
+  {
+   "id": "E-V01-02",
+   "item": "Notícia de fato ordinária, uma prorrogação motivada",
+   "valor": 90,
+   "unidade": "dias, até",
+   "periodicidade": "por notícia de fato",
+   "ref": "CNMP 174 art. 3º",
+   "status": "confirmado",
+   "url": "https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3"
+  },
+  {
+   "id": "E-V02",
+   "item": "Recurso de arquivamento da notícia",
+   "valor": 10,
+   "unidade": "dias da ciência, na hipótese aplicável",
+   "periodicidade": "por recurso",
+   "ref": "CNMP 174 art. 4º",
+   "status": "confirmado",
+   "url": "https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3"
+  },
+  {
+   "id": "E-V03",
+   "item": "Procedimento administrativo",
+   "valor": 1,
+   "unidade": "ano, prorrogações por igual período justificadas",
+   "periodicidade": "por procedimento",
+   "ref": "CNMP 174 art. 11",
+   "status": "confirmado",
+   "url": "https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3"
+  },
+  {
+   "id": "E-V04",
+   "item": "Procedimento preparatório",
+   "valor": 90,
+   "unidade": "dias",
+   "periodicidade": "por procedimento",
+   "ref": "CNMP 23 art. 2º § 6º",
+   "status": "confirmado",
+   "url": "https://www.cnmp.mp.br/portal/images/Resolucoes/2021/Resoluo-0231.pdf#page=1"
+  },
+  {
+   "id": "E-V04-02",
+   "item": "Procedimento preparatório, uma prorrogação motivada",
+   "valor": 90,
+   "unidade": "dias",
+   "periodicidade": "por procedimento",
+   "ref": "CNMP 23 art. 2º § 6º",
+   "status": "confirmado",
+   "url": "https://www.cnmp.mp.br/portal/images/Resolucoes/2021/Resoluo-0231.pdf#page=1"
+  },
+  {
+   "id": "E-V05",
+   "item": "Inquérito civil comum",
+   "valor": 1,
+   "unidade": "ano, prorrogações motivadas por igual período",
+   "periodicidade": "por inquérito civil",
+   "ref": "CNMP 23 art. 9º, ressalvar regimes especiais",
+   "status": "confirmado",
+   "url": "https://www.cnmp.mp.br/portal/images/Resolucoes/2021/Resoluo-0231.pdf#page=1"
+  },
+  {
+   "id": "E-V06",
+   "item": "Requisição da Lei de ACP",
+   "valor": 10,
+   "unidade": "dias úteis, mínimo para resposta",
+   "periodicidade": "por requisição",
+   "ref": "Art. 8º § 1º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm"
+  },
+  {
+   "id": "E-V07",
+   "item": "Requisição da lei do MP da União",
+   "valor": 10,
+   "unidade": "dias úteis, até, prorrogável mediante pedido justificado",
+   "periodicidade": "por requisição",
+   "ref": "LC 75 art. 8º § 5º",
+   "status": "confirmado",
+   "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp75.htm"
+  },
+  {
+   "id": "E-V08",
+   "item": "Recomendação / TAC / ACP / multa e bloqueio",
+   "valor": null,
+   "unidade": "prazo razoável / pactuado / judicial, conforme ato, ordem e rito",
+   "periodicidade": null,
+   "ref": "Sem calendário nacional único por fila",
+   "status": "confirmado",
+   "url": "https://www.cnmp.mp.br/portal/images/Resolucoes/Resolu%C3%A7%C3%A3o-164.pdf#page=4"
+  },
+  {
+   "id": "E-V09",
+   "item": "Não incorporado registrado, sem regra especial",
+   "valor": 7,
+   "unidade": "salários mínimos, até 7 inclusive, estado salvo pacto CIB diverso",
+   "periodicidade": "tratamento anual",
+   "ref": "Acordo e decisão STF",
+   "status": "confirmado",
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803621438#page=9"
+  },
+  {
+   "id": "E-V10",
+   "item": "Faixa intermediária comum, acima de 7 e abaixo de 210 salários mínimos",
+   "valor": 65,
+   "unidade": "% de ressarcimento federal sobre despesa elegível",
+   "periodicidade": "tratamento anual",
+   "ref": "Art. 9º II, salário da época do desembolso",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6212_20_12_2024.html"
+  },
+  {
+   "id": "E-V11",
+   "item": "Limiar superior, 210 salários mínimos ou mais",
+   "valor": 100,
+   "unidade": "% de custeio da União no regime aplicável",
+   "periodicidade": "tratamento anual",
+   "ref": "Art. 9º I e Tema 1234",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6212_20_12_2024.html"
+  },
+  {
+   "id": "E-V12",
+   "item": "Equivalente ilustrativo de 7 mínimos",
+   "valor": 11347,
+   "unidade": "R$/tratamento anual com salário mínimo de 2026",
+   "periodicidade": "tratamento anual",
+   "ref": "Cálculo, data-base 01/01/2026",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm"
+  },
+  {
+   "id": "E-V12-02",
+   "item": "Equivalente ilustrativo de 210 mínimos",
+   "valor": 340410,
+   "unidade": "R$/tratamento anual com salário mínimo de 2026",
+   "periodicidade": "tratamento anual",
+   "ref": "Cálculo, data-base 01/01/2026",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm"
+  },
+  {
+   "id": "E-V13",
+   "item": "Oncologia, casos abrangidos",
+   "valor": 80,
+   "unidade": "% do total elegível pago por estados e municípios. Até 09/06/2024, independe de trânsito, e a partir de 10/06 pela regra administrativa",
+   "periodicidade": "por caso abrangido",
+   "ref": "Art. 21 §§ 2º–4º e itens 3.4–3.5",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html"
+  },
+  {
+   "id": "E-V14",
+   "item": "Prazo administrativo original de revisão",
+   "valor": 12,
+   "unidade": "meses desde a publicação em 22/10/2025",
+   "periodicidade": null,
+   "ref": "Art. 21 §§ 3º–4º. Não extingue sozinho o acordo judicial",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html"
+  },
+  {
+   "id": "E-V14-02",
+   "item": "Revisão após o primeiro intervalo",
+   "valor": 60,
+   "unidade": "dias, até",
+   "periodicidade": null,
+   "ref": "Art. 21 §§ 3º–4º. Não extingue sozinho o acordo judicial",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html"
+  },
+  {
+   "id": "E-V15",
+   "item": "Modulação oncológicos incorporados",
+   "valor": null,
+   "unidade": "22/10/2025, competência modificada para ações ajuizadas após essa data, item 6.2",
+   "periodicidade": null,
+   "ref": "22/10/2025 • Referendo de 2026",
+   "status": "confirmado",
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=802575913#page=12"
+  },
+  {
+   "id": "E-V16",
+   "item": "Ressarcimento genérico de 75%",
+   "valor": null,
+   "unidade": null,
+   "periodicidade": null,
+   "ref": "Corte 31/12/2026",
+   "status": "nao_confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6212_20_12_2024.html"
+  },
+  {
+   "id": "F-V01",
+   "item": "PS",
+   "valor": 4,
+   "unidade": "anos",
+   "periodicidade": "quadrienal",
+   "ref": "PRC 1 atualizada em julho/2026",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "F-V01-02",
+   "item": "PAS",
+   "valor": 1,
+   "unidade": "ano",
+   "periodicidade": "anual",
+   "ref": "PRC 1 atualizada em julho/2026",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "F-V01-03",
+   "item": "RDQA",
+   "valor": 4,
+   "unidade": "meses",
+   "periodicidade": "quadrimestral",
+   "ref": "PRC 1 atualizada em julho/2026",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "F-V01-04",
+   "item": "RG",
+   "valor": 1,
+   "unidade": "ano",
+   "periodicidade": "anual",
+   "ref": "PRC 1 atualizada em julho/2026",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "F-V02",
+   "item": "Plano e relatório de gestão, apreciação",
+   "valor": 120,
+   "unidade": "dias para apreciação de cada um",
+   "periodicidade": "por apreciação",
+   "ref": "97 §§ 4º–5º e 100 §§ 3º–5º",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "F-V02-02",
+   "item": "Plano e relatório de gestão, extensão excepcional justificada pelo conselho",
+   "valor": 60,
+   "unidade": "dias, até",
+   "periodicidade": "por apreciação",
+   "ref": "97 §§ 4º–5º e 100 §§ 3º–5º",
+   "status": "confirmado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html"
+  },
+  {
+   "id": "F-V03",
+   "item": "RDQA de 2026",
+   "valor": null,
+   "unidade": "limites de calendário para os três quadrimestres",
+   "periodicidade": "quadrimestral",
+   "ref": "31/05/2026, 30/09/2026 e 28/02/2027 • LC 141 art. 36 § 5º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "F-V04",
+   "item": "Modelo simplificado",
+   "valor": 50000,
+   "unidade": "habitantes, população inferior a esse limite",
+   "periodicidade": "quadrimestral",
+   "ref": "LC 141 art. 36 § 4º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "F-V05",
+   "item": "RG de 2026",
+   "valor": null,
+   "unidade": "data limite de envio, anual",
+   "periodicidade": "anual",
+   "ref": "30/03/2027 • LC 141 art. 36 § 1º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"
+  },
+  {
+   "id": "F-V06",
+   "item": "RREO e referência SIOPS",
+   "valor": 30,
+   "unidade": "dias após cada bimestre",
+   "periodicidade": "bimestral",
+   "ref": "LC 101 art. 52 e orientação MS",
+   "status": "confirmado",
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/siops/entrega-de-dados"
+  },
+  {
+   "id": "F-V07",
+   "item": "Último bimestre de 2026",
+   "valor": null,
+   "unidade": "marco ordinário para evitar presunção de descumprimento, verificar avisos",
+   "periodicidade": "último bimestre",
+   "ref": "30/01/2027 • Decreto 7.827 art. 7º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7827.htm"
+  },
+  {
+   "id": "F-V08",
+   "item": "Falta de homologação após notificação",
+   "valor": 30,
+   "unidade": "dias da notificação automática na hipótese de suspensão",
+   "periodicidade": "após notificação automática",
+   "ref": "Decreto 7.827 arts. 16 II e 18",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7827.htm"
+  },
+  {
+   "id": "F-V09",
+   "item": "PPA e LOA da União",
+   "valor": null,
+   "unidade": "envio federal, PPA no primeiro exercício e LOA anual",
+   "periodicidade": "PPA no primeiro exercício e LOA anual",
+   "ref": "31 de agosto • ADCT 35 § 2º I e III",
+   "status": "confirmado",
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "F-V10",
+   "item": "LDO da União",
+   "valor": null,
+   "unidade": "envio federal anual",
+   "periodicidade": "anual",
+   "ref": "15 de abril • ADCT 35 § 2º II",
+   "status": "confirmado",
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+  },
+  {
+   "id": "G-V01",
+   "item": "Primeiro marco parcial de qualidade",
+   "valor": null,
+   "unidade": "quadrimestre",
+   "periodicidade": "quadrimestre",
+   "ref": "maio–agosto • 2026",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "id": "G-V02",
+   "item": "Primeiro marco parcial de vínculo",
+   "valor": null,
+   "unidade": "quadrimestre",
+   "periodicidade": "quadrimestre",
+   "ref": "setembro–dezembro • 2026",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "id": "G-V03",
+   "item": "Aplicação plena prevista",
+   "valor": null,
+   "unidade": "quadrimestre",
+   "periodicidade": "quadrimestre",
+   "ref": "janeiro–abril • 2027",
+   "status": "confirmado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "id": "G-V04",
+   "item": "Fim do intervalo na nova redação fiscal",
+   "valor": 2030,
+   "unidade": "exercício financeiro, inclusive",
+   "periodicidade": null,
+   "ref": "LC 239, art. 3º",
+   "status": "confirmado",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+  }
+ ],
+ "atualizacoes": [
+  {
+   "data": "2024-03-01",
+   "norma": "GM/MS 3.232",
+   "mudanca": "SUS Digital. Inventariar conectividade e interoperabilidade",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3232_04_03_2024.html"
+  },
+  {
+   "data": "2024-04-08",
+   "norma": "GM/MS 3.492",
+   "mudanca": "Expansão ambulatorial. Planejar percurso diagnóstico integrado",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3492_11_04_2024.html"
+  },
+  {
+   "data": "2024-04-10",
+   "norma": "GM/MS 3.493",
+   "mudanca": "Novo financiamento da APS. Separar estrato e desempenho",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3493_11_04_2024.html"
+  },
+  {
+   "data": "2024-06-11",
+   "norma": "CNMP 296",
+   "mudanca": "Registrar acompanhamento de acordos de não persecução cível e de autocomposição",
+   "url": "https://www2.cnmp.mp.br/portal/images/CALJ/resolucoes/Resoluo-174-alterada-p-res-302-de--13-11-2024-verso-completa.pdf#page=3"
+  },
+  {
+   "data": "2024",
+   "norma": "STF Tema 1234",
+   "mudanca": "Calcular custo anual e identificar compra, competência e ressarcimento",
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803621438#page=9"
+  },
+  {
+   "data": "2024",
+   "norma": "STF Tema 6 e SV 61",
+   "mudanca": "Guardar análise técnica e indeferimento de medicamento não incorporado",
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803653945#page=24"
+  },
+  {
+   "data": "2024-11-25",
+   "norma": "LC 210",
+   "mudanca": "Emendas de bancada e projetos estruturantes. Identificar objeto e autoria",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+  },
+  {
+   "data": "2024-12-19",
+   "norma": "GM/MS 6.212",
+   "mudanca": "Organizar ressarcimento por processo e comprovantes",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6212_20_12_2024.html"
+  },
+  {
+   "data": "2025-03-07",
+   "norma": "GM/MS 6.656",
+   "mudanca": "Enviar dados regulatórios e monitorar rejeições",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-6.656-de-7-de-marco-de-2025-616482574"
+  },
+  {
+   "data": "2025-04-29",
+   "norma": "GM/MS 6.907",
+   "mudanca": "Revisar alertas de cadastro e transição",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt6907_08_05_2025.html"
+  },
+  {
+   "data": "2025-07-17",
+   "norma": "GM/MS 7.622",
+   "mudanca": "Reconciliar parcelas de MG. Para o novo piso, ver 12.510 de 16/11/2026, arts. 1º–2º",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7622_18_07_2025.html"
+  },
+  {
+   "data": "2025-08-20",
+   "norma": "GM/MS 7.799",
+   "mudanca": "Equidade, eCR, eAPP e suspensões. Atualizar simulador",
+   "url": "https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-7.799-de-20-de-agosto-de-2025-649872356"
+  },
+  {
+   "data": "2025-10-07",
+   "norma": "Lei 15.233",
+   "mudanca": "Agora Tem Especialistas. Distinguir crédito financeiro para compensar tributos e repasse",
+   "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15233.htm"
+  },
+  {
+   "data": "2025-10-20",
+   "norma": "GM/MS 8.477",
+   "mudanca": "AF-Onco. Classificar aquisição e rastrear atendimento",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html"
+  },
+  {
+   "data": "2025-12-30",
+   "norma": "GM/MS 9.262",
+   "mudanca": "Publicidade e gestão de listas. Revisar perfis e tempos de espera",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477"
+  },
+  {
+   "data": "2026-01-13",
+   "norma": "LC 227",
+   "mudanca": "Mapear distribuição do IBS no SIOPS e na contabilidade",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.pdf#page=1"
+  },
+  {
+   "data": "fevereiro/2026",
+   "norma": "STF Tema 1234",
+   "mudanca": "Separar oncologia centralizada e descentralizada",
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=802575913#page=12"
+  },
+  {
+   "data": "27/02/2026 e 17/03/2026",
+   "norma": "GM/MS 10.297 e 10.352",
+   "mudanca": "Separar emendas antes de vincular folha",
+   "url": "https://portalfns.saude.gov.br/wp-content/uploads/2026/03/Portaria-GM_MS-No-10.297-DE-27-DE-fevereiro-DE-2026-Portaria-GM_MS-No-10.297-DE-27-DE-fevereiro-DE-2026-DOU-Imprensa-Nacional.pdf#page=5"
+  },
+  {
+   "data": "2026-04-09",
+   "norma": "SES-MG 11.010",
+   "mudanca": "Atualizar metas do Opera Mais e conferir anexos por município",
+   "url": "https://www.saude.mg.gov.br/wp-content/uploads/2026/06/RESOLUCAO-CIB-11.010-2.pdf#page=1"
+  },
+  {
+   "data": "2026-05-13",
+   "norma": "GM/MS 10.994",
+   "mudanca": "Implementar duas transições com datas distintas",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "data": "2026-06-08",
+   "norma": "GM/MS 11.540",
+   "mudanca": "Rever registro e distribuição em oncologia",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt11540_16_06_2026.html"
+  },
+  {
+   "data": "23/07/2026 e 24/07/2026",
+   "norma": "GM/MS 12.022 e 12.028",
+   "mudanca": "Atualizar calendário do conselho e comprovação da folha de enfermagem",
+   "url": "https://digisusgmp.saude.gov.br/anexos/1670050/download"
+  },
+  {
+   "data": "27/08/2026 e 24/11/2026",
+   "norma": "LC 235 e 239",
+   "mudanca": "Recalcular base ajustada do mínimo federal",
+   "url": "https://planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm"
+  },
+  {
+   "data": "2026-09-29",
+   "norma": "GM/MS 12.252",
+   "mudanca": "Preparar folha, conta e dados abertos por emenda para 2027",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.252-de-29-de-setembro-de-2026-735410971"
+  },
+  {
+   "data": "2026-12-23",
+   "norma": "GM/MS 12.884",
+   "mudanca": "Reconciliar limites de 2026 de cirurgia e ambulatório por estado",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723"
+  }
+ ],
+ "verificacoes": [
+  {
+   "numero": 1,
+   "status": "confirmado",
+   "resposta": "Valores da eSF e transições. O nome atual é equidade. Em 2026, qualidade parcial a partir do segundo quadrimestre e vínculo a partir do terceiro. Plena prevista no primeiro de 2027. Veja B-N06 a B-N09.",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-10.994-de-13-de-maio-de-2026-705373819"
+  },
+  {
+   "numero": 2,
+   "status": "confirmado",
+   "resposta": "A Portaria 9.262 instituiu a PNR-SUS. O Plano Operativo foi pactuado em abril de 2026, item 2.1 da reunião da CIT. O MS informa substituição gradual do SISREG. Prazo único nacional para desligamento NÃO CONFIRMADO.",
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2026/abril/resumo-executivo-4a-reuniao-ordinaria.pdf#page=6"
+  },
+  {
+   "numero": 3,
+   "status": "confirmado",
+   "resposta": "As alterações da 828 estão na PRC GM/MS 6, especialmente arts. 3º, 5º, 6º e 1150. Use a redação consolidada com a regra específica de cada transferência.",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt0828_24_04_2020.html"
+  },
+  {
+   "numero": 4,
+   "status": "confirmado",
+   "resposta": "Art. 170 da LC 227 altera os arts. 6º e 7º da LC 141. Distribuição do IBS nas bases estaduais e municipais. Efeito pelo art. 182 III.",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.pdf#page=1"
+  },
+  {
+   "numero": 5,
+   "status": "confirmado",
+   "resposta": "O art. 14 II da LC 235 alterou o cálculo efetivo da base. A LC 239, art. 3º, modificou a regra até 2030 e acrescentou o inciso III. A alíquota constitucional de 15% foi preservada.",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"
+  },
+  {
+   "numero": 6,
+   "status": "corrigido",
+   "resposta": "A PNAB continua identificada na PRC 2, art. 6º I e anexo XXII. Mudaram regras específicas, inclusive financeiras. Substituição integral NÃO CONFIRMADO.",
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017h.html"
+  },
+  {
+   "numero": 7,
+   "status": "corrigido",
+   "resposta": "A matéria seguiu como PL 418/2024 no Senado e consta em tramitação. Já existem deveres de publicidade pelos arts. 26, 38 e 39 da PNR-SUS.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/162181"
+  },
+  {
+   "numero": 8,
+   "status": "nao_confirmado",
+   "resposta": "Na versão de abril, o enunciado 93 usa espera superior a 100 dias para consultas e exames e a 180 para cirurgias e tratamentos. Não foi possível confirmar redação final posterior à VIII Jornada de junho. Não trate como prazo legal universal.",
+   "url": "https://www.cnj.jus.br/wp-content/uploads/2026/04/enunciados-sobre-direito-da-saude-em-vigor-2.pdf#page=22"
+  },
+  {
+   "numero": 9,
+   "status": "corrigido",
+   "resposta": "Regra comum de não incorporado registrado, acima de 7 e abaixo de 210, ressarcimento federal de 65%. A partir de 210, regra federal integral. Até 7, estado salvo pacto. Oncologia tem acordo de 80% e competência especial para incorporados. Os 75% são NÃO CONFIRMADO.",
+   "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=802575913#page=12"
+  },
+  {
+   "numero": 10,
+   "status": "confirmado",
+   "resposta": "Individual não paga pessoal. Bancada e comissão, nas hipóteses e condições estritas de B-N10 e B-N11, podem remunerar ativos diretamente envolvidos. Rastreio por emenda obrigatório.",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.252-de-29-de-setembro-de-2026-735410971"
+  },
+  {
+   "numero": 11,
+   "status": "confirmado",
+   "resposta": "Mato Grosso, MT, R$ 0,00 no anexo da Portaria 12.884 para ambulatório e cirurgia de 2026. Ver D-V10.",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-12.884-de-23-de-dezembro-de-2026-753066723"
+  },
+  {
+   "numero": 12,
+   "status": "corrigido",
+   "resposta": "Orçamento 2027 aprovado pelo Congresso e enviado à sanção. O MS divulgou R$ 299,6 bilhões para a pasta, R$ 282,7 bilhões em ASPS. Sanção e valor final sancionado até o corte são NÃO CONFIRMADO.",
+   "url": "https://www.congressonacional.leg.br/pt_BR/sessoes/agenda-do-congresso-nacional/-/pauta/609730"
+  }
+ ]
+}
